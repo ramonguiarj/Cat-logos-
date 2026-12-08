@@ -128,6 +128,24 @@ window.RG_DATA = {
       inc: ["guide", "insurance", "firstAid", "safetyGear", "photoCoverage"], extra: "rappel",
       rows: [["1", 249.90, null], ["2-3", 189.90, null], ["4-6", 149.90, null]] }
   ],
+
+  // ===== Seções que aparecem sozinhas quando tiverem conteúdo =====
+  // Depoimentos reais (copie das avaliações do Google). stars = 1 a 5.
+  reviews: [
+    { name: "Lorena Veloso", stars: 5, text: "Sem palavras para agradecer ao Ramon pelo passeio. Ele atendeu exatamente como precisávamos, e nos proporcionou uma ótima experiência. As fotos são um show à parte, ficaram lindíssimas. Indico de olhos fechados." }
+  ],
+  // Fotos suas na seção "Me chamo Ramon Viana" (arquivos em img/, sem .jpg)
+  aboutPhotos: ["ramon"],
+  // Vídeo do topo (arquivo .mp4 no GitHub, pasta img). Deixe "" para usar as fotos.
+  heroVideo: "",
+  // Números reais para a faixa de confiança, ex.: { pt: "+500 clientes", en: "500+ guests", es: "+500 clientes" }
+  stats: [],
+  // Antes e depois da edição: pares de arquivos em img/, ex.: { before: "ba-1-antes", after: "ba-1-depois" }
+  beforeAfter: [],
+  // Pacotes combinados: { name: {pt,en,es}, ids: ["dmarta","cristo"], price: 0, img: "g-cristo-1" }
+  combos: [],
+  // Passeios que existem nas duas versões, para a comparação câmera x celular
+  compare: [["umdia", "umdia-cel"], ["dmarta", "dmarta-cel"], ["cristo", "cristo-cel"], ["pao", "pao-cel"], ["jb", "jb-cel"], ["aqua", "aqua-cel"], ["selaron", "selaron-cel"], ["premium", "essencial"]],
   // Fotos de cada galeria (arquivos img/g-NOME-1.jpg, -2, -3)
   galleries: { premium: 3, umdia: 2, dmarta: 2, pao: 2, cristo: 3, jb: 2, aquario: 2, selaron: 2, vidigal: 2, rocinha: 2, arraial: 2, angra: 2, doisirmaos: 3, gavea: 3, telegrafo: 3, bonita: 3, descubra: 3 },
   // Fotos que passam no topo da página

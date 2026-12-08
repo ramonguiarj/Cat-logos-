@@ -8,6 +8,22 @@
       howD: ["Compare roteiros, fotos e valores no catálogo.", "Data, pessoas e hotel já vão prontos na mensagem.", "O restante você paga no dia do passeio.", "Busco você no hotel e cuido das fotos."],
       moments: "Momentos reais dos nossos passeios", badges: { breakfast: "☕ Café da manhã", cristoVan: "🎟️ Ingresso do Cristo", camPhotos: "📷 Câmera profissional", sunrise: "🌅 Nascer do sol", iphonePhotos: "📱 iPhone 17 Pro Max", transfer: "🚐 Busca no hotel" },
       fromShort: "a partir de", seeTours: "Ver passeios",
+      tagline: "Tours privativos com guia credenciado e fotos profissionais no Rio de Janeiro",
+      trust: ["✅ Guia credenciado no Ministério do Turismo", "🎓 Formado em guia de turismo pelo Cieth", "📸 Fotografando desde 2008", "🚐 Busca no hotel (Centro e Zona Sul)"],
+      cmpT: "Câmera ou celular?", cmpL: "Mesmo roteiro, dois estilos de foto. Valores por pessoa para grupos de 2 a 3 pessoas.",
+      cmpCam: "📷 Câmera profissional", cmpCel: "📱 Celular", cmpCamD: "Fotos de câmera profissional, editadas com cuidado. Ideal para quem quer fotos para guardar e imprimir.", cmpCelD: "Fotos e vídeos com iPhone 17 Pro Max. Prontos para postar e mais em conta.",
+      revT: "O que dizem os clientes", combosT: "Pacotes combinados", baT: "Antes e depois da edição", baL: "Arraste para comparar",
+      faqT: "Perguntas frequentes",
+      faq: [["E se chover?", "Se o clima impedir o passeio com segurança, você escolhe entre remarcar ou receber o reembolso integral. Chuva leve ou tempo nublado não impedem o passeio."],
+        ["Como faço para reservar?", "Envie o pedido pelo WhatsApp e confirme com 40% de sinal no Pix (ou pagamento integral). O restante é pago no dia. Você recebe o voucher por e-mail."],
+        ["Qual é a política de cancelamento?", "Mais de 30 dias antes: 90% de reembolso. De 21 a 30 dias: 50%. De 7 a 21 dias: 30%. Menos de 7 dias ou não comparecimento: sem reembolso. Remarcação sujeita à disponibilidade."],
+        ["Quantas fotos eu recebo?", "Não há um número fixo: depende da luz e das condições do dia (não é um ensaio fotográfico). As fotos são entregues editadas, sem arquivos RAW, em até 7 dias úteis, com link de download disponível por 3 dias."],
+        ["Os ingressos estão inclusos?", "Só o do Cristo Redentor (de van), nos passeios em que isso aparece. Os outros ingressos são comprados à parte, no horário que eu indicar."],
+        ["Vocês buscam no hotel?", "Sim, nos passeios com transporte, para hospedagem no Centro ou na Zona Sul. Para bairros mais distantes, consulte o valor."],
+        ["Quem conduz o passeio?", "Eu ou outro profissional qualificado da minha equipe, mantendo o mesmo padrão."],
+        ["E se eu me atrasar?", "Há 15 minutos de tolerância. Depois disso, o passeio pode ser reduzido ou cancelado sem reembolso."],
+        ["Dá para garantir céu azul e lugares vazios?", "Não. É um serviço ao ar livre: não dá para garantir céu azul, nascer do sol perfeito ou pontos turísticos vazios."],
+        ["Vocês usam as minhas fotos?", "Posso usar no meu portfólio. Se preferir que não, é só avisar antes do passeio."]],
       h1: 'Já pensou<br><em>aproveitar o máximo</em><br>da sua viagem?', insta: "Instagram", reviews: "Avaliações no Google",
       opts: "Conheça as opções disponíveis", optsLead: "Toque para ver roteiros, valores e reservar.",
       optCam: "Rio Premium Tour", optCamS: "Fotos com câmera profissional",
@@ -39,6 +55,22 @@
       howD: ["Compare itineraries, photos and prices.", "Date, group and hotel go ready in the message.", "Pay the rest on the day of the tour.", "Hotel pick-up and I take care of the photos."],
       moments: "Real moments from our tours", badges: { breakfast: "☕ Breakfast", cristoVan: "🎟️ Christ ticket", camPhotos: "📷 Pro camera", sunrise: "🌅 Sunrise", iphonePhotos: "📱 iPhone 17 Pro Max", transfer: "🚐 Hotel pick-up" },
       fromShort: "from", seeTours: "See tours",
+      tagline: "Private tours with a licensed guide and professional photos in Rio de Janeiro",
+      trust: ["✅ Licensed by Brazil's Ministry of Tourism", "🎓 Certified tour guide (Cieth)", "📸 Photographer since 2008", "🚐 Hotel pick-up (Downtown & South Zone)"],
+      cmpT: "Camera or phone?", cmpL: "Same itinerary, two photo styles. Prices per person for groups of 2–3.",
+      cmpCam: "📷 Professional camera", cmpCel: "📱 Phone", cmpCamD: "Professional camera photos, carefully edited. Great for keeping and printing.", cmpCelD: "Photos and videos with iPhone 17 Pro Max. Ready to post and more affordable.",
+      revT: "What guests say", combosT: "Combo packages", baT: "Before and after editing", baL: "Drag to compare",
+      faqT: "FAQ",
+      faq: [["What if it rains?", "If the weather makes the tour unsafe, you choose between rescheduling or a full refund. Light rain or cloudy skies don't stop the tour."],
+        ["How do I book?", "Send your request on WhatsApp and confirm with a 40% Pix deposit (or full payment). The rest is paid on the day. You get a voucher by email."],
+        ["What is the cancellation policy?", "More than 30 days before: 90% refund. 21–30 days: 50%. 7–21 days: 30%. Less than 7 days or no-show: no refund. Rescheduling subject to availability."],
+        ["How many photos do I get?", "There's no fixed number — it depends on light and conditions (it's not a photo shoot). Photos are delivered edited, no RAW files, within 7 business days, with a download link valid for 3 days."],
+        ["Are tickets included?", "Only Christ the Redeemer (by van), on tours that say so. Other tickets are bought separately, at the time I indicate."],
+        ["Do you pick up at the hotel?", "Yes, on tours with transport, for stays Downtown or in the South Zone. Farther areas on request."],
+        ["Who leads the tour?", "Me or another qualified professional from my team, with the same standard."],
+        ["What if I'm late?", "There's a 15-minute tolerance. After that the tour may be shortened or cancelled without refund."],
+        ["Can you guarantee blue skies and empty spots?", "No — it's an outdoor service, so blue skies, a perfect sunrise or empty attractions can't be guaranteed."],
+        ["Do you use my photos?", "I may use them in my portfolio. If you'd rather I didn't, just tell me before the tour."]],
       h1: 'Ready to make<br><em>the most</em><br>of your trip?', insta: "Instagram", reviews: "Google reviews",
       opts: "Choose your experience", optsLead: "Tap to see itineraries, prices and book.",
       optCam: "Rio Premium Tour", optCamS: "Professional camera photos",
@@ -70,6 +102,22 @@
       howD: ["Compara itinerarios, fotos y precios.", "Fecha, personas y hotel van listos en el mensaje.", "El resto lo pagas el día del paseo.", "Te busco en el hotel y me encargo de las fotos."],
       moments: "Momentos reales de nuestros paseos", badges: { breakfast: "☕ Desayuno", cristoVan: "🎟️ Entrada al Cristo", camPhotos: "📷 Cámara profesional", sunrise: "🌅 Amanecer", iphonePhotos: "📱 iPhone 17 Pro Max", transfer: "🚐 Te busco en el hotel" },
       fromShort: "desde", seeTours: "Ver paseos",
+      tagline: "Tours privados con guía acreditado y fotos profesionales en Río de Janeiro",
+      trust: ["✅ Guía acreditado por el Ministerio de Turismo", "🎓 Guía de turismo formado en Cieth", "📸 Fotógrafo desde 2008", "🚐 Te busco en el hotel (Centro y Zona Sur)"],
+      cmpT: "¿Cámara o celular?", cmpL: "Mismo itinerario, dos estilos de foto. Precios por persona para grupos de 2 a 3.",
+      cmpCam: "📷 Cámara profesional", cmpCel: "📱 Celular", cmpCamD: "Fotos con cámara profesional, editadas con cuidado. Ideal para guardar e imprimir.", cmpCelD: "Fotos y videos con iPhone 17 Pro Max. Listas para publicar y más económicas.",
+      revT: "Lo que dicen los clientes", combosT: "Paquetes combinados", baT: "Antes y después de la edición", baL: "Desliza para comparar",
+      faqT: "Preguntas frecuentes",
+      faq: [["¿Y si llueve?", "Si el clima impide el paseo con seguridad, eliges entre reprogramar o el reembolso total. Lluvia leve o nublado no impiden el paseo."],
+        ["¿Cómo reservo?", "Envía el pedido por WhatsApp y confirma con una seña del 40% por Pix (o pago total). El resto se paga el día. Recibes el voucher por e-mail."],
+        ["¿Cuál es la política de cancelación?", "Más de 30 días antes: 90% de reembolso. De 21 a 30 días: 50%. De 7 a 21 días: 30%. Menos de 7 días o no presentarse: sin reembolso. Reprogramación sujeta a disponibilidad."],
+        ["¿Cuántas fotos recibo?", "No hay un número fijo: depende de la luz y las condiciones del día (no es una sesión de fotos). Se entregan editadas, sin RAW, en hasta 7 días hábiles, con enlace de descarga por 3 días."],
+        ["¿Las entradas están incluidas?", "Solo la del Cristo Redentor (en van), en los paseos que lo indican. Las demás se compran aparte, en el horario que yo indique."],
+        ["¿Me buscan en el hotel?", "Sí, en los paseos con transporte, para alojamiento en el Centro o la Zona Sur. Barrios más lejanos, consultar."],
+        ["¿Quién guía el paseo?", "Yo u otro profesional calificado de mi equipo, con el mismo estándar."],
+        ["¿Y si llego tarde?", "Hay 15 minutos de tolerancia. Después, el paseo puede acortarse o cancelarse sin reembolso."],
+        ["¿Pueden garantizar cielo azul y lugares vacíos?", "No: es un servicio al aire libre y no se puede garantizar cielo azul, amanecer perfecto ni lugares vacíos."],
+        ["¿Usan mis fotos?", "Puedo usarlas en mi portafolio. Si prefieres que no, avísame antes del paseo."]],
       h1: '¿Ya pensaste en<br><em>aprovechar al máximo</em><br>tu viaje?', insta: "Instagram", reviews: "Reseñas en Google",
       opts: "Conoce las opciones", optsLead: "Toca para ver itinerarios, precios y reservar.",
       optCam: "Rio Premium Tour", optCamS: "Fotos con cámara profesional",
@@ -127,6 +175,12 @@
     return [q, s, n].filter(function (x) { return x && T[x]; })[0] || "pt";
   })();
   var tab = "camera";
+  // de onde veio o cliente (?ref=instagram, ?utm_source=...): vai junto na mensagem do WhatsApp
+  var REF = (function () {
+    var q = new URLSearchParams(location.search), r = q.get("ref") || q.get("utm_source");
+    try { if (r) sessionStorage.setItem("rg-ref", r); else r = sessionStorage.getItem("rg-ref"); } catch (e) {}
+    return r ? "\n(via " + r.replace(/[^\w .-]/g, "").slice(0, 30) + ")" : "";
+  })();
 
   function t(k) { return T[lang][k]; }
   function L(o) { return o && typeof o === "object" ? (o[lang] || o.pt) : o; }
@@ -193,7 +247,7 @@
 
     document.getElementById("app").innerHTML =
       '<div class="lang">' + ["pt", "en", "es"].map(function (l) { return '<button data-lang="' + l + '" class="' + (l === lang ? "on" : "") + '">' + l.toUpperCase() + "</button>"; }).join("") + "</div>" +
-      '<header class="hero"><div class="slides">' + D.heroSlides.map(function (x, i) { return '<img class="' + (i ? "" : "on") + '" ' + (i ? 'loading="lazy" ' : "") + 'src="' + IMG + x + '.jpg" alt="">'; }).join("") + '</div><div class="wrap"><img class="logo" src="' + IMG + 'logo.png" alt="Ramon Guia RJ"><h1>' + t("h1") + '</h1><a class="btn" href="' + wa(t("hiMsg")) + '">' + waIcon + ' (21) 96662-6398</a><div class="social"><a href="https://www.instagram.com/ramonguiarj/">' + t("insta") + '</a><a href="https://g.co/kgs/GFY3wLH">' + t("reviews") + "</a></div></div></header>" +
+      '<header class="hero">' + (D.heroVideo ? '<video class="hv" autoplay muted loop playsinline poster="' + IMG + 'hero.jpg" src="' + IMG + D.heroVideo + '"></video>' : "") + '<div class="slides">' + D.heroSlides.map(function (x, i) { return '<img class="' + (i ? "" : "on") + '" ' + (i ? 'loading="lazy" ' : "") + 'src="' + IMG + x + '.jpg" alt="">'; }).join("") + '</div><div class="wrap"><img class="logo" src="' + IMG + 'logo.png" alt="Ramon Guia RJ"><h1>' + t("h1") + '</h1><p class="tagline">' + t("tagline") + '</p><a class="btn" href="' + wa(t("hiMsg")) + '">' + waIcon + ' (21) 96662-6398</a><div class="social"><a href="https://www.instagram.com/ramonguiarj/">' + t("insta") + '</a><a href="https://g.co/kgs/GFY3wLH">' + t("reviews") + "</a></div></div></header>" + extras() +
       '<section><div class="wrap"><h2>' + t("opts") + '</h2><p class="lead">' + t("optsLead") + '</p><div class="opts">' +
       '<a class="opt" href="#catalogo" data-tab="camera"><img loading="lazy" src="' + IMG + 'umdia.jpg" alt=""><span>' + t("optCam") + "<small>" + t("optCamS") + "</small></span></a>" +
       '<a class="opt" href="#catalogo" data-tab="trilhas"><img loading="lazy" src="' + IMG + 'aventura.jpg" alt=""><span>' + t("optTr") + "<small>" + t("optTrS") + "</small></span></a>" +
@@ -201,16 +255,52 @@
       '<a class="opt" href="' + wa(t("ensaioMsg")) + '"><img loading="lazy" src="' + IMG + 'ensaio.jpg" alt=""><span>' + t("optEn") + "<small>" + t("optEnS") + "</small></span></a>" +
       "</div></div></section>" +
       '<section class="how"><div class="wrap"><h2>' + t("how") + '</h2><div class="steps">' + t("howS").map(function (x, i) { return '<div class="step rv"><b>' + (i + 1) + "</b><h4>" + x + "</h4><p>" + t("howD")[i] + "</p></div>"; }).join("") + "</div></div></section>" +
+      compareSection() + combosSection() +
       '<section><div class="wrap">' + feat + "</div></section>" +
       '<section id="catalogo"><div class="wrap"><h2>' + t("catalog") + '</h2><p class="lead">' + t("catalogLead") + '</p><div class="tabs">' + tabs + '</div><div class="grid-t">' + cards + "</div>" +
       '<div class="pay">' + t("pay") + "<br><br>" + t("payNote") + '</div><p class="pdfs">' + t("pdfs") + ' <a href="/tour-camera">' + L(D.cats.camera) + '</a> · <a href="/tour-celular">' + L(D.cats.celular) + '</a> · <a href="/trilhas-celular">' + L(D.cats.trilhas) + "</a></p></div></section>" +
+      baSection() +
       '<section class="mq"><div class="wrap"><h2>' + t("moments") + '</h2></div><div class="track">' + (function () { var a = ["g-premium-1", "g-dmarta-2", "g-telegrafo-2", "g-cristo-2", "g-selaron-1", "g-arraial-1", "g-bonita-3", "g-jb-2", "g-angra-2", "g-doisirmaos-1", "g-pao-2", "g-gavea-2"]; return a.concat(a).map(function (x) { return '<img loading="lazy" src="' + IMG + x + '.jpg" alt="">'; }).join(""); })() + "</div></section>" +
-      '<section class="about"><div class="wrap grid"><div class="pic"><img loading="lazy" src="' + IMG + 'ramon.jpg" alt=""></div><div><h2>' + t("aboutT") + "</h2><p>" + t("about1") + "</p><p>" + t("about2") + '</p><p class="cad">' + t("cad") + "</p></div></div></section>" +
-      '<section><div class="wrap review"><div class="stars">★★★★★</div><blockquote>' + t("quote") + '</blockquote><p>— Lorena Veloso</p><p style="margin-top:24px"><a class="btn ghost" href="https://g.co/kgs/GFY3wLH">' + t("moreRev") + "</a></p></div></section>" +
+      '<section class="about"><div class="wrap grid"><div class="pic">' + (function () { var p = D.aboutPhotos || ["ramon"]; return '<div class="car" data-car>' + p.map(function (x) { return '<img loading="lazy" src="' + IMG + x + '.jpg" alt="Ramon Viana">'; }).join("") + "</div>" + (p.length > 1 ? '<div class="dots">' + p.map(function (_, i) { return "<i" + (i ? "" : ' class="on"') + "></i>"; }).join("") + "</div>" : ""); })() + '</div><div><h2>' + t("aboutT") + "</h2><p>" + t("about1") + "</p><p>" + t("about2") + '</p><p class="cad">' + t("cad") + "</p></div></div></section>" +
+      reviewsSection() + faqSection() +
       '<footer><img src="' + IMG + 'logo.png" alt=""><p>Ramon Guia RJ · Rio de Janeiro<br><a href="https://www.instagram.com/ramonguiarj/">@ramonguiarj</a> · <a href="' + wa(t("hiMsg")) + '">(21) 96662-6398</a></p></footer>' +
       '<div class="sbar"><a class="btn" href="#catalogo">' + t("seeTours") + '</a><a class="btn wa" href="' + wa(t("hiMsg")) + '">' + waIcon + ' WhatsApp</a></div>' +
       '<a class="wa-float" href="' + wa(t("hiMsg")) + '" aria-label="WhatsApp">' + waIcon.replace(/22/g, "30") + "</a>" +
       '<div class="modal" id="m"><div class="sheet" id="sheet"></div></div>';
+  }
+
+  function extras() {
+    return '<div class="trust">' + t("trust").concat((D.stats || []).map(L)).map(function (x) { return "<span>" + x + "</span>"; }).join("") + "</div>";
+  }
+  function compareSection() {
+    var rows = (D.compare || []).map(function (p) {
+      var a = byId(p[0]), b = byId(p[1]); if (!a || !b) return "";
+      function pr(tr) { var r = rowsOf(tr).filter(function (x) { return x[0] === "2-3"; })[0] || rowsOf(tr)[0]; return money(r[1]); }
+      return "<tr><td>" + esc(a.name === b.name ? a.name : a.name + " / " + b.name) + '</td><td class="v">' + pr(a) + '</td><td class="v">' + pr(b) + "</td></tr>";
+    }).join("");
+    return '<section class="cmp"><div class="wrap"><h2>' + t("cmpT") + '</h2><p class="lead">' + t("cmpL") + '</p><div class="cmpcards"><div class="rv"><h4>' + t("cmpCam") + "</h4><p>" + t("cmpCamD") + '</p></div><div class="rv"><h4>' + t("cmpCel") + "</h4><p>" + t("cmpCelD") + '</p></div></div><div class="tw"><table class="pr cmpt"><tr><th></th><th>' + t("cmpCam") + "</th><th>" + t("cmpCel") + "</th></tr>" + rows + "</table></div></div></section>";
+  }
+  function reviewsSection() {
+    var r = D.reviews || []; if (!r.length) return "";
+    return '<section><div class="wrap review"><h2>' + t("revT") + '</h2><div class="car revs" data-car>' + r.map(function (x) {
+      return '<div class="rc"><div class="stars">' + "★★★★★".slice(0, x.stars || 5) + "</div><blockquote>“" + esc(x.text) + "”</blockquote><p>— " + esc(x.name) + "</p></div>";
+    }).join("") + "</div>" + (r.length > 1 ? '<div class="dots static">' + r.map(function (_, i) { return "<i" + (i ? "" : ' class="on"') + "></i>"; }).join("") + "</div>" : "") +
+      '<p style="margin-top:24px"><a class="btn ghost" href="https://g.co/kgs/GFY3wLH">' + t("moreRev") + "</a></p></div></section>";
+  }
+  function combosSection() {
+    var c = D.combos || []; if (!c.length) return "";
+    return '<section><div class="wrap"><h2>' + t("combosT") + '</h2><div class="grid-t">' + c.map(function (x, i) {
+      return '<article class="tc rv"><div class="ph"><img loading="lazy" src="' + IMG + x.img + '.jpg" alt=""><div class="pt"><b>' + money(x.price) + "</b> " + t("perPerson") + '</div></div><div class="bd"><h3>' + esc(L(x.name)) + "</h3><ul>" + x.ids.map(function (id) { return "<li>" + esc(byId(id).name) + "</li>"; }).join("") + '</ul><div class="row"><button class="btn sm" data-combo="' + i + '">' + t("book") + "</button></div></div></article>";
+    }).join("") + "</div></div></section>";
+  }
+  function baSection() {
+    var b = D.beforeAfter || []; if (!b.length) return "";
+    return '<section><div class="wrap"><h2>' + t("baT") + '</h2><p class="lead">' + t("baL") + '</p><div class="grid-t">' + b.map(function (x) {
+      return '<div class="ba"><img src="' + IMG + x.after + '.jpg" alt=""><div class="bb"><img src="' + IMG + x.before + '.jpg" alt=""></div><input type="range" min="0" max="100" value="50" aria-label="' + t("baL") + '"></div>';
+    }).join("") + "</div></div></section>";
+  }
+  function faqSection() {
+    return '<section class="faq"><div class="wrap"><h2>' + t("faqT") + "</h2>" + t("faq").map(function (q) { return "<details><summary>" + q[0] + "</summary><p>" + q[1] + "</p></details>"; }).join("") + "</div></section>";
   }
 
   var timers = [];
@@ -229,6 +319,7 @@
         c.scrollTo({ left: ((i + 1) % n) * c.clientWidth, behavior: "smooth" });
       }, 3500 + (idx % 4) * 600));
     });
+    document.querySelectorAll(".ba input").forEach(function (r) { r.oninput = function () { r.parentNode.querySelector(".bb").style.width = r.value + "%"; }; });
     // aparecer ao rolar
     var els = document.querySelectorAll(".rv");
     if ("IntersectionObserver" in window) {
@@ -276,19 +367,20 @@
       var msg = [t("waHi"), "", t("waTour") + ": " + name, d ? t("waDate") + ": " + d : "",
         t("waPeople") + ": " + (v("fa") || 0) + " " + t("waAd") + (+v("fk") ? " + " + v("fk") + " " + t("waKid") : ""),
         v("fh") ? t("waHotel") + ": " + v("fh") : "", e != null ? t("waEst") + ": " + money(e) : "",
-        v("fo") ? t("waObs") + ": " + v("fo") : "", v("fn") ? t("waName") + ": " + v("fn") : ""].filter(Boolean).join("\n");
+        v("fo") ? t("waObs") + ": " + v("fo") : "", v("fn") ? t("waName") + ": " + v("fn") : ""].filter(Boolean).join("\n") + REF;
       try { if (window.va) window.va("event", { name: "reserva_whatsapp", data: { tour: tr.id } }); } catch (x) {}
       location.href = wa(msg);
     };
   }
 
   document.addEventListener("click", function (ev) {
-    var el = ev.target.closest("[data-lang],[data-tab],[data-book],[data-close],[data-tabfor],#m");
+    var el = ev.target.closest("[data-lang],[data-tab],[data-book],[data-combo],[data-close],[data-tabfor],#m");
     if (!el) return;
     if (el.id === "m" && ev.target === el) { el.classList.remove("open"); return; }
     if (el.hasAttribute("data-close")) { document.getElementById("m").classList.remove("open"); return; }
     if (el.dataset.lang) { lang = el.dataset.lang; try { localStorage.setItem("rg-lang", lang); } catch (x) {} render(); return; }
     if (el.dataset.book) { openBook(el.dataset.book); return; }
+    if (el.dataset.combo) { var cb = D.combos[+el.dataset.combo]; location.href = wa(t("waHi") + "\n\n" + L(cb.name) + " (" + cb.ids.map(function (i) { return byId(i).name; }).join(" + ") + ")" + REF); return; }
     if (el.dataset.tab) { tab = el.dataset.tab; render(); ev.preventDefault(); document.getElementById("catalogo").scrollIntoView({ behavior: "smooth" }); return; }
     if (el.dataset.tabfor) { var tr = byId(el.dataset.tabfor); tab = tr.cat; render(); ev.preventDefault(); var c = document.getElementById("t-" + tr.id); if (c) c.scrollIntoView({ behavior: "smooth", block: "center" }); }
   });
