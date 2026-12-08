@@ -126,10 +126,7 @@ window.RG_DATA = {
               en: "Estrada da Pedra Bonita, 755 – São Conrado · 7:30 am · 2.5 km round trip · ~90 min hike · easy-plus · ~3 h tour",
               es: "Estrada da Pedra Bonita, 755 – São Conrado · 07:30 · 2,5 km ida y vuelta · ~90 min · fácil+ · paseo de ~3 h" },
       inc: ["guide", "insurance", "firstAid", "safetyGear", "photoCoverage"], extra: "rappel",
-      rows: [["1", 249.90, null], ["2-3", 189.90, null], ["4-6", 149.90, null]] },
-    { id: "voo", cat: "trilhas", name: "Voo de asa delta ou parapente", img: "t-voo",
-      inc: ["hotelTransfer", "photosVideos"],
-      rows: [["1", 1155.90, null]] }
+      rows: [["1", 249.90, null], ["2-3", 189.90, null], ["4-6", 149.90, null]] }
   ],
   // Destaques da landing: o "a partir de" é calculado sozinho a partir dos passeios listados.
   featured: [
