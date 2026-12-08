@@ -138,8 +138,8 @@ header.hero h1{animation-delay:.15s}header.hero .btn{animation-delay:.3s}
 @media (prefers-reduced-motion:reduce){.slides img.on,.track,header.hero *{animation:none!important}.rv{opacity:1;transform:none}}
 /* ===== confiança, comparação, depoimentos, FAQ ===== */
 .tagline{font-size:17px;margin:-8px 0 20px;max-width:520px;color:var(--cream);opacity:.92}
-.hv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
-.hv~.slides{display:none}
+.hv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;display:none}
+@media(max-width:720px){.hv{display:block}.hv~.slides{display:none}}
 .trust{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:14px 20px;max-width:1040px;margin:0 auto}
 .trust::-webkit-scrollbar{display:none}
 .trust span{flex:0 0 auto;background:var(--bg2);border:1px solid rgba(155,255,31,.25);padding:8px 14px;border-radius:999px;font-size:13px;font-weight:600}
@@ -169,3 +169,4 @@ header.hero h1{animation-delay:.15s}header.hero .btn{animation-delay:.3s}
 @media(max-width:720px){.cmpcards{grid-template-columns:1fr}}
 
 .vpp{font-size:12px;font-weight:700;color:var(--lime);text-transform:uppercase;letter-spacing:.5px;margin-top:6px}
+@media(max-width:720px){.about .pic{aspect-ratio:4/5}}
