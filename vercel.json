@@ -1,0 +1,7 @@
+{ "cleanUrls": true,
+  "rewrites": [
+    {"source":"/trilhas","destination":"/trilhas.pdf"},
+    {"source":"/tour","destination":"/tour.pdf"},
+    {"source":"/tour2","destination":"/tour2.pdf"}],
+  "headers":[{"source":"/(.*).pdf","headers":[{"key":"Content-Disposition","value":"inline"},{"key":"Cache-Control","value":"public, max-age=3600"}]}]
+}
