@@ -4,6 +4,10 @@
   var IMG = "/img/";
   var T = {
     pt: {
+      how: "Como funciona", howS: ["Escolha o passeio", "Envie o pedido pelo WhatsApp", "Garanta com 40% de sinal no Pix", "Receba o voucher e curta o Rio"],
+      howD: ["Compare roteiros, fotos e valores no catálogo.", "Data, pessoas e hotel já vão prontos na mensagem.", "O restante você paga no dia do passeio.", "Busco você no hotel e cuido das fotos."],
+      moments: "Momentos reais dos nossos passeios", badges: { breakfast: "☕ Café da manhã", cristoVan: "🎟️ Ingresso do Cristo", camPhotos: "📷 Câmera profissional", sunrise: "🌅 Nascer do sol", iphonePhotos: "📱 iPhone 17 Pro Max", transfer: "🚐 Busca no hotel" },
+      fromShort: "a partir de", seeTours: "Ver passeios",
       h1: 'Já pensou<br><em>aproveitar o máximo</em><br>da sua viagem?', insta: "Instagram", reviews: "Avaliações no Google",
       opts: "Conheça as opções disponíveis", optsLead: "Toque para ver roteiros, valores e reservar.",
       optCam: "Rio Premium Tour", optCamS: "Fotos com câmera profissional",
@@ -31,6 +35,10 @@
       spots: "Pontos à escolha: Cristo Redentor, Escadaria Selarón, Museu do Amanhã, Mirante Dona Marta, Jardim Botânico, Bondinho Pão de Açúcar, AquaRio e Maracanã."
     },
     en: {
+      how: "How it works", howS: ["Pick your tour", "Send your request on WhatsApp", "Secure it with a 40% Pix deposit", "Get your voucher and enjoy Rio"],
+      howD: ["Compare itineraries, photos and prices.", "Date, group and hotel go ready in the message.", "Pay the rest on the day of the tour.", "Hotel pick-up and I take care of the photos."],
+      moments: "Real moments from our tours", badges: { breakfast: "☕ Breakfast", cristoVan: "🎟️ Christ ticket", camPhotos: "📷 Pro camera", sunrise: "🌅 Sunrise", iphonePhotos: "📱 iPhone 17 Pro Max", transfer: "🚐 Hotel pick-up" },
+      fromShort: "from", seeTours: "See tours",
       h1: 'Ready to make<br><em>the most</em><br>of your trip?', insta: "Instagram", reviews: "Google reviews",
       opts: "Choose your experience", optsLead: "Tap to see itineraries, prices and book.",
       optCam: "Rio Premium Tour", optCamS: "Professional camera photos",
@@ -58,6 +66,10 @@
       spots: "Spots to choose from: Christ the Redeemer, Selarón Steps, Museum of Tomorrow, Dona Marta lookout, Botanical Garden, Sugarloaf cable car, AquaRio and Maracanã."
     },
     es: {
+      how: "Cómo funciona", howS: ["Elige el paseo", "Envía el pedido por WhatsApp", "Asegura con 40% de seña por Pix", "Recibe el voucher y disfruta Río"],
+      howD: ["Compara itinerarios, fotos y precios.", "Fecha, personas y hotel van listos en el mensaje.", "El resto lo pagas el día del paseo.", "Te busco en el hotel y me encargo de las fotos."],
+      moments: "Momentos reales de nuestros paseos", badges: { breakfast: "☕ Desayuno", cristoVan: "🎟️ Entrada al Cristo", camPhotos: "📷 Cámara profesional", sunrise: "🌅 Amanecer", iphonePhotos: "📱 iPhone 17 Pro Max", transfer: "🚐 Te busco en el hotel" },
+      fromShort: "desde", seeTours: "Ver paseos",
       h1: '¿Ya pensaste en<br><em>aprovechar al máximo</em><br>tu viaje?', insta: "Instagram", reviews: "Reseñas en Google",
       opts: "Conoce las opciones", optsLead: "Toca para ver itinerarios, precios y reservar.",
       optCam: "Rio Premium Tour", optCamS: "Fotos con cámara profesional",
@@ -130,6 +142,21 @@
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   var waIcon = '<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.4.1.1.1.7-.1 1.3z"/></svg>';
 
+  function gallery(key, alt) {
+    var n = (D.galleries || {})[key] || 1, h = '<div class="car" data-car>';
+    for (var i = 1; i <= n; i++) h += '<img ' + (i > 1 ? 'loading="lazy" ' : "") + 'src="' + IMG + "g-" + key + "-" + i + '.jpg" alt="' + esc(alt) + '">';
+    h += "</div>";
+    if (n > 1) { h += '<div class="dots">'; for (var j = 0; j < n; j++) h += "<i" + (j ? "" : ' class="on"') + "></i>"; h += "</div>"; }
+    return h;
+  }
+  function badges(tr) {
+    var b = t("badges"), out = [];
+    ["breakfast", "cristoVan", "camPhotos", "iphonePhotos"].forEach(function (k) { if (tr.inc.indexOf(k) >= 0) out.push(b[k]); });
+    if (tr.sub && /sol/.test(tr.sub.pt)) out.unshift(b.sunrise);
+    if (tr.inc.indexOf("transfer") >= 0 || tr.inc.indexOf("hotelTransfer") >= 0) out.push(b.transfer);
+    return out.length ? '<div class="bdg">' + out.slice(0, 4).map(function (x) { return "<span>" + x + "</span>"; }).join("") + "</div>" : "";
+  }
+
   function priceTable(rows, hasChild) {
     var h = '<table class="pr"><tr><th>' + t("qty") + "</th><th>" + t("adult") + "</th>" + (hasChild ? "<th>" + t("child") + "</th>" : "") + "</tr>";
     rows.forEach(function (r) {
@@ -140,8 +167,9 @@
 
   function tourCard(tr) {
     var hasChild = rowsOf(tr).some(function (r) { return r[2] != null; });
-    var h = '<article class="tc" id="t-' + tr.id + '"><div class="ph"><img loading="lazy" src="' + IMG + tr.img + '.jpg" alt="' + esc(tr.name) + '"></div><div class="bd">';
-    h += "<h3>" + esc(tr.name) + "</h3>";
+    var mp = minPrice([tr.id]);
+    var h = '<article class="tc rv" id="t-' + tr.id + '"><div class="ph">' + gallery(tr.gal, tr.name) + (mp < Infinity ? '<div class="pt">' + t("fromShort") + " <b>" + money(mp) + "</b></div>" : "") + '</div><div class="bd">';
+    h += "<h3>" + esc(tr.name) + "</h3>" + badges(tr);
     if (tr.sub) h += '<p class="sub">' + esc(L(tr.sub)) + "</p>";
     if (tr.info) h += '<p class="info">' + esc(L(tr.info)) + "</p>";
     h += "<ul>" + tr.inc.map(function (k) { return "<li>" + INC[k][LI[lang]] + "</li>"; }).join("") + "</ul>";
@@ -154,10 +182,10 @@
     return h;
   }
 
-  function render() {
+  function render() { setTimeout(function () { if (typeof effects === "function") effects(); }, 0);
     document.documentElement.lang = lang === "pt" ? "pt-BR" : lang;
     var feat = D.featured.map(function (f) {
-      return '<div class="feat"><div class="pic"><img loading="lazy" src="' + IMG + f.img + '.jpg" alt="' + esc(f.name) + '"></div><div><h3>' + esc(f.name) + '</h3><p class="sub">' + esc(L(f.sub)) + "</p><ul>" +
+      return '<div class="feat rv"><div class="pic">' + gallery(f.gal, f.name) + '</div><div><h3>' + esc(f.name) + '</h3><p class="sub">' + esc(L(f.sub)) + "</p><ul>" +
         f.inc.map(function (k) { return "<li>" + INC[k][LI[lang]] + "</li>"; }).join("") + '</ul><p class="price">' + t("from") + " <b>" + money(minPrice(f.ids)) + "</b> " + t("perPerson") + '</p><div class="row"><button class="btn" data-book="' + f.open + '">' + t("book") + '</button><a class="btn ghost" href="#t-' + f.open + '" data-tabfor="' + f.open + '">' + t("more") + "</a></div></div></div>";
     }).join("");
     var tabs = Object.keys(D.cats).map(function (c) { return '<button data-tab="' + c + '" class="' + (c === tab ? "on" : "") + '">' + L(D.cats[c]) + "</button>"; }).join("");
@@ -165,21 +193,48 @@
 
     document.getElementById("app").innerHTML =
       '<div class="lang">' + ["pt", "en", "es"].map(function (l) { return '<button data-lang="' + l + '" class="' + (l === lang ? "on" : "") + '">' + l.toUpperCase() + "</button>"; }).join("") + "</div>" +
-      '<header class="hero"><img src="' + IMG + 'hero.jpg" alt=""><div class="wrap"><img class="logo" src="' + IMG + 'logo.png" alt="Ramon Guia RJ"><h1>' + t("h1") + '</h1><a class="btn" href="' + wa(t("hiMsg")) + '">' + waIcon + ' (21) 96662-6398</a><div class="social"><a href="https://www.instagram.com/ramonguiarj/">' + t("insta") + '</a><a href="https://g.co/kgs/GFY3wLH">' + t("reviews") + "</a></div></div></header>" +
+      '<header class="hero"><div class="slides">' + D.heroSlides.map(function (x, i) { return '<img class="' + (i ? "" : "on") + '" ' + (i ? 'loading="lazy" ' : "") + 'src="' + IMG + x + '.jpg" alt="">'; }).join("") + '</div><div class="wrap"><img class="logo" src="' + IMG + 'logo.png" alt="Ramon Guia RJ"><h1>' + t("h1") + '</h1><a class="btn" href="' + wa(t("hiMsg")) + '">' + waIcon + ' (21) 96662-6398</a><div class="social"><a href="https://www.instagram.com/ramonguiarj/">' + t("insta") + '</a><a href="https://g.co/kgs/GFY3wLH">' + t("reviews") + "</a></div></div></header>" +
       '<section><div class="wrap"><h2>' + t("opts") + '</h2><p class="lead">' + t("optsLead") + '</p><div class="opts">' +
       '<a class="opt" href="#catalogo" data-tab="camera"><img loading="lazy" src="' + IMG + 'umdia.jpg" alt=""><span>' + t("optCam") + "<small>" + t("optCamS") + "</small></span></a>" +
       '<a class="opt" href="#catalogo" data-tab="trilhas"><img loading="lazy" src="' + IMG + 'aventura.jpg" alt=""><span>' + t("optTr") + "<small>" + t("optTrS") + "</small></span></a>" +
       '<a class="opt" href="#catalogo" data-tab="celular"><img loading="lazy" src="' + IMG + 'favela.jpg" alt=""><span>' + t("optCel") + "<small>" + t("optCelS") + "</small></span></a>" +
       '<a class="opt" href="' + wa(t("ensaioMsg")) + '"><img loading="lazy" src="' + IMG + 'ensaio.jpg" alt=""><span>' + t("optEn") + "<small>" + t("optEnS") + "</small></span></a>" +
       "</div></div></section>" +
+      '<section class="how"><div class="wrap"><h2>' + t("how") + '</h2><div class="steps">' + t("howS").map(function (x, i) { return '<div class="step rv"><b>' + (i + 1) + "</b><h4>" + x + "</h4><p>" + t("howD")[i] + "</p></div>"; }).join("") + "</div></div></section>" +
       '<section><div class="wrap">' + feat + "</div></section>" +
       '<section id="catalogo"><div class="wrap"><h2>' + t("catalog") + '</h2><p class="lead">' + t("catalogLead") + '</p><div class="tabs">' + tabs + '</div><div class="grid-t">' + cards + "</div>" +
       '<div class="pay">' + t("pay") + "<br><br>" + t("payNote") + '</div><p class="pdfs">' + t("pdfs") + ' <a href="/tour-camera">' + L(D.cats.camera) + '</a> · <a href="/tour-celular">' + L(D.cats.celular) + '</a> · <a href="/trilhas-celular">' + L(D.cats.trilhas) + "</a></p></div></section>" +
+      '<section class="mq"><div class="wrap"><h2>' + t("moments") + '</h2></div><div class="track">' + (function () { var a = ["g-premium-1", "g-dmarta-2", "g-telegrafo-2", "g-cristo-2", "g-selaron-1", "g-arraial-1", "g-bonita-3", "g-jb-2", "g-angra-2", "g-doisirmaos-1", "g-pao-2", "g-gavea-2"]; return a.concat(a).map(function (x) { return '<img loading="lazy" src="' + IMG + x + '.jpg" alt="">'; }).join(""); })() + "</div></section>" +
       '<section class="about"><div class="wrap grid"><div class="pic"><img loading="lazy" src="' + IMG + 'ramon.jpg" alt=""></div><div><h2>' + t("aboutT") + "</h2><p>" + t("about1") + "</p><p>" + t("about2") + '</p><p class="cad">' + t("cad") + "</p></div></div></section>" +
       '<section><div class="wrap review"><div class="stars">★★★★★</div><blockquote>' + t("quote") + '</blockquote><p>— Lorena Veloso</p><p style="margin-top:24px"><a class="btn ghost" href="https://g.co/kgs/GFY3wLH">' + t("moreRev") + "</a></p></div></section>" +
       '<footer><img src="' + IMG + 'logo.png" alt=""><p>Ramon Guia RJ · Rio de Janeiro<br><a href="https://www.instagram.com/ramonguiarj/">@ramonguiarj</a> · <a href="' + wa(t("hiMsg")) + '">(21) 96662-6398</a></p></footer>' +
+      '<div class="sbar"><a class="btn" href="#catalogo">' + t("seeTours") + '</a><a class="btn wa" href="' + wa(t("hiMsg")) + '">' + waIcon + ' WhatsApp</a></div>' +
       '<a class="wa-float" href="' + wa(t("hiMsg")) + '" aria-label="WhatsApp">' + waIcon.replace(/22/g, "30") + "</a>" +
       '<div class="modal" id="m"><div class="sheet" id="sheet"></div></div>';
+  }
+
+  var timers = [];
+  function effects() {
+    timers.forEach(clearInterval); timers = [];
+    // fotos do topo passando
+    var sl = document.querySelectorAll(".slides img"), k = 0;
+    if (sl.length > 1) timers.push(setInterval(function () { sl[k].classList.remove("on"); k = (k + 1) % sl.length; sl[k].classList.add("on"); }, 5000));
+    // carrosséis com bolinhas e troca automática
+    document.querySelectorAll("[data-car]").forEach(function (c, idx) {
+      var dots = c.parentNode.querySelectorAll(".dots i"); if (!dots.length) return;
+      c.addEventListener("scroll", function () { var i = Math.round(c.scrollLeft / c.clientWidth); dots.forEach(function (d, j) { d.classList.toggle("on", j === i); }); }, { passive: true });
+      timers.push(setInterval(function () {
+        var r = c.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight || c.matches(":hover")) return;
+        var n = c.children.length, i = Math.round(c.scrollLeft / c.clientWidth);
+        c.scrollTo({ left: ((i + 1) % n) * c.clientWidth, behavior: "smooth" });
+      }, 3500 + (idx % 4) * 600));
+    });
+    // aparecer ao rolar
+    var els = document.querySelectorAll(".rv");
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }); }, { rootMargin: "0px 0px -8% 0px" });
+      els.forEach(function (e) { io.observe(e); });
+    } else els.forEach(function (e) { e.classList.add("in"); });
   }
 
   function openBook(id) {
@@ -238,7 +293,7 @@
     if (el.dataset.tabfor) { var tr = byId(el.dataset.tabfor); tab = tr.cat; render(); ev.preventDefault(); var c = document.getElementById("t-" + tr.id); if (c) c.scrollIntoView({ behavior: "smooth", block: "center" }); }
   });
 
-  render();
+  render(); effects();
   // Atalhos: /catalogo, /catalogo?cat=trilhas, #catalogo
   var p = new URLSearchParams(location.search).get("cat");
   if (p && D.cats[p]) { tab = p; render(); }
