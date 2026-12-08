@@ -24,6 +24,7 @@
         ["E se eu me atrasar?", "Há 15 minutos de tolerância. Depois disso, o passeio pode ser reduzido ou cancelado sem reembolso."],
         ["Dá para garantir céu azul e lugares vazios?", "Não. É um serviço ao ar livre: não dá para garantir céu azul, nascer do sol perfeito ou pontos turísticos vazios."],
         ["Vocês usam as minhas fotos?", "Posso usar no meu portfólio. Se preferir que não, é só avisar antes do passeio."]],
+      pp: "por pessoa", ppShort: "/pessoa", vpp: "Valores por pessoa", total: "Total do grupo",
       h1: 'Já pensou<br><em>aproveitar o máximo</em><br>da sua viagem?', insta: "Instagram", reviews: "Avaliações no Google",
       opts: "Conheça as opções disponíveis", optsLead: "Toque para ver roteiros, valores e reservar.",
       optCam: "Rio Premium Tour", optCamS: "Fotos com câmera profissional",
@@ -71,6 +72,7 @@
         ["What if I'm late?", "There's a 15-minute tolerance. After that the tour may be shortened or cancelled without refund."],
         ["Can you guarantee blue skies and empty spots?", "No — it's an outdoor service, so blue skies, a perfect sunrise or empty attractions can't be guaranteed."],
         ["Do you use my photos?", "I may use them in my portfolio. If you'd rather I didn't, just tell me before the tour."]],
+      pp: "per person", ppShort: "/person", vpp: "Prices per person", total: "Group total",
       h1: 'Ready to make<br><em>the most</em><br>of your trip?', insta: "Instagram", reviews: "Google reviews",
       opts: "Choose your experience", optsLead: "Tap to see itineraries, prices and book.",
       optCam: "Rio Premium Tour", optCamS: "Professional camera photos",
@@ -118,6 +120,7 @@
         ["¿Y si llego tarde?", "Hay 15 minutos de tolerancia. Después, el paseo puede acortarse o cancelarse sin reembolso."],
         ["¿Pueden garantizar cielo azul y lugares vacíos?", "No: es un servicio al aire libre y no se puede garantizar cielo azul, amanecer perfecto ni lugares vacíos."],
         ["¿Usan mis fotos?", "Puedo usarlas en mi portafolio. Si prefieres que no, avísame antes del paseo."]],
+      pp: "por persona", ppShort: "/persona", vpp: "Precios por persona", total: "Total del grupo",
       h1: '¿Ya pensaste en<br><em>aprovechar al máximo</em><br>tu viaje?', insta: "Instagram", reviews: "Reseñas en Google",
       opts: "Conoce las opciones", optsLead: "Toca para ver itinerarios, precios y reservar.",
       optCam: "Rio Premium Tour", optCamS: "Fotos con cámara profesional",
@@ -212,7 +215,7 @@
   }
 
   function priceTable(rows, hasChild) {
-    var h = '<table class="pr"><tr><th>' + t("qty") + "</th><th>" + t("adult") + "</th>" + (hasChild ? "<th>" + t("child") + "</th>" : "") + "</tr>";
+    var h = '<div class="vpp">' + t("vpp") + '</div><table class="pr"><tr><th>' + t("qty") + "</th><th>" + t("adult") + "</th>" + (hasChild ? "<th>" + t("child") + "</th>" : "") + "</tr>";
     rows.forEach(function (r) {
       h += "<tr><td>" + t("q")[r[0]] + '</td><td class="v">' + money(r[1]) + "</td>" + (hasChild ? '<td class="v">' + (r[2] == null ? "—" : money(r[2])) + "</td>" : "") + "</tr>";
     });
@@ -222,7 +225,7 @@
   function tourCard(tr) {
     var hasChild = rowsOf(tr).some(function (r) { return r[2] != null; });
     var mp = minPrice([tr.id]);
-    var h = '<article class="tc rv" id="t-' + tr.id + '"><div class="ph">' + gallery(tr.gal, tr.name) + (mp < Infinity ? '<div class="pt">' + t("fromShort") + " <b>" + money(mp) + "</b></div>" : "") + '</div><div class="bd">';
+    var h = '<article class="tc rv" id="t-' + tr.id + '"><div class="ph">' + gallery(tr.gal, tr.name) + (mp < Infinity ? '<div class="pt">' + t("fromShort") + " <b>" + money(mp) + "</b> " + t("ppShort") + "</div>" : "") + '</div><div class="bd">';
     h += "<h3>" + esc(tr.name) + "</h3>" + badges(tr);
     if (tr.sub) h += '<p class="sub">' + esc(L(tr.sub)) + "</p>";
     if (tr.info) h += '<p class="info">' + esc(L(tr.info)) + "</p>";
@@ -354,9 +357,10 @@
         return n === +q;
       })[0];
       if (!r || r[1] == null) return null;
-      return a * r[1] + k * (r[2] == null ? r[1] : r[2]);
+      return { a: r[1], k: k ? (r[2] == null ? r[1] : r[2]) : null, total: a * r[1] + k * (r[2] == null ? r[1] : r[2]) };
     }
-    function upd() { var e = estimate(); document.getElementById("fe").innerHTML = e == null ? "" : t("est") + ": <b>" + money(e) + "</b>"; }
+    function pp(e) { return money(e.a) + " " + t("pp") + " (" + t("adult").toLowerCase() + ")" + (e.k != null ? " · " + money(e.k) + " " + t("pp") + " (" + t("child").toLowerCase() + ")" : ""); }
+    function upd() { var e = estimate(); document.getElementById("fe").innerHTML = e == null ? "" : "<b>" + money(e.a) + "</b> " + t("pp") + (e.k != null ? '<br><span class="cad">' + t("child") + ": " + money(e.k) + " " + t("pp") + "</span>" : "") + '<br><span class="cad">' + t("total") + ": " + money(e.total) + "</span>"; }
     ["fa", "fk", "fv"].forEach(function (i) { var el = document.getElementById(i); if (el) el.addEventListener("input", upd); });
     upd();
     document.getElementById("fs").onclick = function () {
@@ -366,7 +370,7 @@
       var d = v("fd") ? v("fd").split("-").reverse().join("/") : "";
       var msg = [t("waHi"), "", t("waTour") + ": " + name, d ? t("waDate") + ": " + d : "",
         t("waPeople") + ": " + (v("fa") || 0) + " " + t("waAd") + (+v("fk") ? " + " + v("fk") + " " + t("waKid") : ""),
-        v("fh") ? t("waHotel") + ": " + v("fh") : "", e != null ? t("waEst") + ": " + money(e) : "",
+        v("fh") ? t("waHotel") + ": " + v("fh") : "", e != null ? t("waEst") + ": " + pp(e) + " — " + t("total").toLowerCase() + " " + money(e.total) : "",
         v("fo") ? t("waObs") + ": " + v("fo") : "", v("fn") ? t("waName") + ": " + v("fn") : ""].filter(Boolean).join("\n") + REF;
       try { if (window.va) window.va("event", { name: "reserva_whatsapp", data: { tour: tr.id } }); } catch (x) {}
       location.href = wa(msg);
