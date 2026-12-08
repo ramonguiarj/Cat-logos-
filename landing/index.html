@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ramon Guia RJ | Tours, trilhas e fotos no Rio de Janeiro</title>
+<meta name="description" content="Guia de turismo credenciado e fotógrafo no Rio de Janeiro. Tours privativos com fotos profissionais, trilhas, nascer do sol no Mirante Dona Marta e ensaios fotográficos.">
+<meta property="og:title" content="Ramon Guia RJ">
+<meta property="og:description" content="Aproveite o máximo da sua viagem ao Rio: tours com fotos profissionais, trilhas e ensaios.">
+<meta property="og:image" content="https://ramonguiarj.com/img/hero.jpg">
+<meta name="theme-color" content="#0a2620">
+<link rel="icon" href="/img/logo.png">
+<style>
+:root{--bg:#0a2620;--bg2:#0f332b;--cream:#f2ecd6;--lime:#9bff1f;--muted:#b9c7bd}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Montserrat",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--cream);line-height:1.5}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;overflow:hidden}
+header.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+header.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,38,32,.15) 0%,rgba(10,38,32,.55) 55%,var(--bg) 100%)}
+.hero .wrap{position:relative;z-index:1;padding-bottom:48px;width:100%}
+.logo{width:120px;margin-bottom:18px}
+h1{font-size:clamp(34px,8vw,60px);line-height:1.05;margin:0 0 22px;font-weight:800}
+h1 em{font-style:normal;color:var(--lime)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--lime);color:#06241c;font-weight:800;text-decoration:none;padding:15px 24px;border-radius:999px;font-size:17px}
+.btn.ghost{background:transparent;color:var(--cream);border:2px solid var(--lime)}
+.social{display:flex;gap:18px;margin-top:22px;font-weight:600}
+.social a{text-decoration:none;border-bottom:1px solid var(--lime)}
+section{padding:64px 0}
+h2{font-size:clamp(26px,5vw,38px);margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 28px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.opt{position:relative;border-radius:18px;overflow:hidden;min-height:220px;display:flex;align-items:flex-end;text-decoration:none}
+.opt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.opt:hover img{transform:scale(1.05)}
+.opt::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(6,36,28,.9))}
+.opt span{position:relative;z-index:1;padding:18px;font-weight:800;font-size:21px}
+.opt small{display:block;font-weight:500;font-size:14px;color:var(--lime)}
+.tour{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding:28px 0;border-top:1px solid rgba(242,236,214,.12)}
+.tour:nth-of-type(even) .pic{order:2}
+.pic{border-radius:20px;overflow:hidden;aspect-ratio:4/5}
+.pic img{width:100%;height:100%;object-fit:cover}
+.tour h3{font-size:30px;margin:0}
+.tour .sub{color:var(--lime);font-weight:700;margin:0 0 12px}
+.tour ul{padding-left:20px;margin:0 0 14px}
+.price{font-size:18px;margin:0 0 18px}
+.price b{color:var(--lime);font-size:24px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.about{background:var(--bg2)}
+.about .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:center}
+.about p{margin:0 0 14px}
+.cad{font-size:14px;color:var(--muted)}
+.review{text-align:center;max-width:680px;margin:0 auto}
+.stars{color:var(--lime);font-size:28px;letter-spacing:4px}
+blockquote{font-size:20px;margin:14px 0;font-style:italic}
+footer{padding:40px 0 100px;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid rgba(242,236,214,.12)}
+footer img{width:90px;margin:0 auto 14px}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:10;background:#25d366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+@media(max-width:720px){
+ .tour,.about .grid{grid-template-columns:1fr}
+ .tour:nth-of-type(even) .pic{order:0}
+ .pic{aspect-ratio:4/3}
+ section{padding:48px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="/img/hero.jpg" alt="Cliente com vestido vermelho no mirante com vista para o Pão de Açúcar">
+  <div class="wrap">
+    <img class="logo" src="/img/logo.png" alt="Ramon Guia RJ">
+    <h1>Já pensou<br><em>aproveitar o máximo</em><br>da sua viagem?</h1>
+    <a class="btn" href="https://wa.me/5521966626398?text=Ol%C3%A1%20Ramon!%20Quero%20saber%20mais%20sobre%20os%20passeios">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.4.1.1.1.7-.1 1.3z"/></svg>
+      (21) 96662-6398
+    </a>
+    <div class="social">
+      <a href="https://www.instagram.com/ramonguiarj/">Instagram</a>
+      <a href="https://g.co/kgs/GFY3wLH">Avaliações no Google</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Conheça as opções disponíveis</h2>
+    <p class="lead">Toque para abrir o catálogo com roteiros, valores e formas de pagamento.</p>
+    <div class="opts">
+      <a class="opt" href="/tour"><img src="/img/umdia.jpg" alt="" loading="lazy"><span>Rio Premium Tour<small>Cristo, Pão de Açúcar, Dona Marta e mais</small></span></a>
+      <a class="opt" href="/trilhas"><img src="/img/aventura.jpg" alt="" loading="lazy"><span>Tour de Aventura<small>Trilhas, asa delta e parapente</small></span></a>
+      <a class="opt" href="/tour2"><img src="/img/favela.jpg" alt="" loading="lazy"><span>Rio Essencial<small>Um dia no Rio e Favela Tour</small></span></a>
+      <a class="opt" href="https://wa.me/5521966626398?text=Ol%C3%A1%20Ramon!%20Quero%20saber%20sobre%20os%20ensaios%20fotogr%C3%A1ficos"><img src="/img/ensaio.jpg" alt="" loading="lazy"><span>Ensaios<small>Ensaio fotográfico no Rio</small></span></a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="tour">
+      <div class="pic"><img src="/img/umdia.jpg" alt="Cliente em frente ao Cristo Redentor" loading="lazy"></div>
+      <div>
+        <h3>Um dia no Rio</h3>
+        <p class="sub">Monte seu tour: escolha três pontos para curtir o seu dia!</p>
+        <ul>
+          <li>Café da manhã</li>
+          <li>Fotos e vídeos profissionais</li>
+          <li>Transporte exclusivo ida e volta</li>
+          <li>Ingresso do Cristo Redentor (van)</li>
+        </ul>
+        <p class="price">Preços a partir de <b>R$ 539,90</b></p>
+        <div class="row"><a class="btn" href="https://wa.me/5521966626398?text=Ol%C3%A1%20Ramon!%20Quero%20reservar%20o%20Um%20dia%20no%20Rio">Reservar</a><a class="btn ghost" href="/tour">Ver mais</a></div>
+      </div>
+    </div>
+
+    <div class="tour">
+      <div class="pic"><img src="/img/dmarta.jpg" alt="Cliente no Mirante Dona Marta ao nascer do sol" loading="lazy"></div>
+      <div>
+        <h3>Mirante Dona Marta</h3>
+        <p class="sub">Nascer do Sol</p>
+        <ul>
+          <li>Fotos e vídeos profissionais</li>
+          <li>Transporte exclusivo de ida e volta até a hospedagem</li>
+        </ul>
+        <p class="price">Preços a partir de <b>R$ 349,90</b></p>
+        <div class="row"><a class="btn" href="https://wa.me/5521966626398?text=Ol%C3%A1%20Ramon!%20Quero%20reservar%20o%20Mirante%20Dona%20Marta">Reservar</a><a class="btn ghost" href="/tour">Ver mais</a></div>
+      </div>
+    </div>
+
+    <div class="tour">
+      <div class="pic"><img src="/img/doisirmaos.jpg" alt="Vista do Morro Dois Irmãos ao nascer do sol" loading="lazy"></div>
+      <div>
+        <h3>Morro Dois Irmãos</h3>
+        <p class="sub">Trilha</p>
+        <ul>
+          <li>Guia de turismo</li>
+          <li>Seguro aventura</li>
+          <li>Cobertura fotográfica</li>
+          <li>Kit de primeiros socorros</li>
+        </ul>
+        <p class="price">Preços a partir de <b>R$ 199,90</b></p>
+        <div class="row"><a class="btn" href="https://wa.me/5521966626398?text=Ol%C3%A1%20Ramon!%20Quero%20reservar%20a%20trilha%20do%20Morro%20Dois%20Irm%C3%A3os">Reservar</a><a class="btn ghost" href="/trilhas">Ver mais</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap grid">
+    <div class="pic"><img src="/img/ramon.jpg" alt="Ramon fotografando o pôr do sol no Rio" loading="lazy"></div>
+    <div>
+      <h2>Me chamo Ramon Viana</h2>
+      <p>Em julho de 2023, me formei em guia de turismo pelo Cieth. A fotografia, que já era um hobby desde a faculdade de publicidade e propaganda na Unigranrio, se tornou uma paixão. Em 2008, comprei minha primeira câmera e comecei a registrar experiências e momentos únicos.</p>
+      <p>Após longos anos de CLT, decidi perseguir meus sonhos e trabalhar com o que me traz felicidade. Essa paixão me faz levantar da cama, mesmo às 2 da manhã, com um sorriso no rosto.</p>
+      <p class="cad">N° do cadastro do Ministério do Turismo: 199.042.633-81</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap review">
+    <div class="stars">★★★★★</div>
+    <blockquote>“Sem palavras para agradecer ao Ramon pelo passeio. Ele atendeu exatamente como precisávamos, e nos proporcionou uma ótima experiência. As fotos são um show à parte, ficaram lindíssimas. Indico de olhos fechados.”</blockquote>
+    <p>— Lorena Veloso</p>
+    <p style="margin-top:24px"><a class="btn ghost" href="https://g.co/kgs/GFY3wLH">Ver mais avaliações</a></p>
+  </div>
+</section>
+
+<footer>
+  <img src="/img/logo.png" alt="Ramon Guia RJ">
+  <p>Ramon Guia RJ · Rio de Janeiro<br>
+  <a href="https://www.instagram.com/ramonguiarj/">@ramonguiarj</a> · <a href="https://wa.me/5521966626398">(21) 96662-6398</a> · <a href="https://catalogo.ramonguiarj.com">Catálogos</a></p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5521966626398?text=Ol%C3%A1%20Ramon!" aria-label="Falar no WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.4.1.1.1.7-.1 1.3z"/></svg>
+</a>
+</body>
+</html>
