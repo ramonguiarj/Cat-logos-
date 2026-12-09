@@ -2,6 +2,8 @@
   var D = window.RG_DATA;
   var WA = D.whatsapp;
   var IMG = "/img/";
+  // vídeo direto do CDN (o iPhone precisa receber o vídeo em partes)
+  var VCDN = "https://cdn.jsdelivr.net/gh/ramonguiarj/cat-logos-@8494079158d8608d5aa0946e39ae0d21d84b0629/img/";
   var T = {
     pt: {
       how: "Como funciona", howS: ["Escolha o passeio", "Envie o pedido pelo WhatsApp", "Garanta com 40% de sinal no Pix", "Receba o voucher e curta o Rio"],
@@ -250,7 +252,7 @@
 
     document.getElementById("app").innerHTML =
       '<div class="lang">' + ["pt", "en", "es"].map(function (l) { return '<button data-lang="' + l + '" class="' + (l === lang ? "on" : "") + '">' + l.toUpperCase() + "</button>"; }).join("") + "</div>" +
-      '<header class="hero">' + (D.heroVideo && matchMedia("(max-width:720px)").matches ? '<video class="hv" autoplay muted loop playsinline preload="auto" poster="' + IMG + 'g-cristo-3.jpg" src="' + IMG + D.heroVideo + '"></video>' : "") + '<div class="slides">' + D.heroSlides.map(function (x, i) { return '<img class="' + (i ? "" : "on") + '" ' + (i ? 'loading="lazy" ' : "") + 'src="' + IMG + x + '.jpg" alt="">'; }).join("") + '</div><div class="wrap"><img class="logo" src="' + IMG + 'logo.png" alt="Ramon Guia RJ"><h1>' + t("h1") + '</h1><p class="tagline">' + t("tagline") + '</p><a class="btn" href="' + wa(t("hiMsg")) + '">' + waIcon + ' (21) 96662-6398</a><div class="social"><a href="https://www.instagram.com/ramonguiarj/">' + t("insta") + '</a><a href="https://g.co/kgs/GFY3wLH">' + t("reviews") + "</a></div></div></header>" + extras() +
+      '<header class="hero">' + (D.heroVideo && matchMedia("(max-width:720px)").matches ? '<video class="hv" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="' + IMG + 'ramon-cristo.jpg"><source src="' + VCDN + D.heroVideo + '" type="video/mp4"></video>' : "") + '<div class="slides">' + D.heroSlides.map(function (x, i) { return '<img class="' + (i ? "" : "on") + '" ' + (i ? 'loading="lazy" ' : "") + 'src="' + IMG + x + '.jpg" alt="">'; }).join("") + '</div><div class="wrap"><img class="logo" src="' + IMG + 'logo.png" alt="Ramon Guia RJ"><h1>' + t("h1") + '</h1><p class="tagline">' + t("tagline") + '</p><a class="btn" href="' + wa(t("hiMsg")) + '">' + waIcon + ' (21) 96662-6398</a><div class="social"><a href="https://www.instagram.com/ramonguiarj/">' + t("insta") + '</a><a href="https://g.co/kgs/GFY3wLH">' + t("reviews") + "</a></div></div></header>" + extras() +
       '<section><div class="wrap"><h2>' + t("opts") + '</h2><p class="lead">' + t("optsLead") + '</p><div class="opts">' +
       '<a class="opt" href="#catalogo" data-tab="camera"><img loading="lazy" src="' + IMG + 'umdia.jpg" alt=""><span>' + t("optCam") + "<small>" + t("optCamS") + "</small></span></a>" +
       '<a class="opt" href="#catalogo" data-tab="trilhas"><img loading="lazy" src="' + IMG + 'aventura.jpg" alt=""><span>' + t("optTr") + "<small>" + t("optTrS") + "</small></span></a>" +
@@ -309,6 +311,15 @@
   var timers = [];
   function effects() {
     timers.forEach(clearInterval); timers = [];
+    // vídeo do topo: se o celular não deixar tocar (ex.: modo economia), volta para as fotos
+    var v = document.querySelector(".hv");
+    if (v) {
+      var fallback = function () { if (v.parentNode) v.parentNode.removeChild(v); };
+      v.muted = true;
+      var pr = v.play(); if (pr && pr.catch) pr.catch(fallback);
+      v.addEventListener("error", fallback, true);
+      setTimeout(function () { if (v.paused || v.readyState < 2) fallback(); }, 4000);
+    }
     // fotos do topo passando
     var sl = document.querySelectorAll(".slides img"), k = 0;
     if (sl.length > 1) timers.push(setInterval(function () { sl[k].classList.remove("on"); k = (k + 1) % sl.length; sl[k].classList.add("on"); }, 5000));
