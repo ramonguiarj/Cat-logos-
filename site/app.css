@@ -170,3 +170,16 @@ header.hero h1{animation-delay:.15s}header.hero .btn{animation-delay:.3s}
 
 .vpp{font-size:12px;font-weight:700;color:var(--lime);text-transform:uppercase;letter-spacing:.5px;margin-top:6px}
 @media(max-width:720px){.about .pic{aspect-ratio:4/5}}
+/* links dos passeios, rodapé e páginas próprias (passeio, ensaio, transfer) */
+.tl{text-decoration:none;color:inherit}.tl:hover{color:var(--lime)}
+.flinks{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin:18px auto 0;max-width:760px;font-size:13px}
+.flinks a{color:var(--muted);text-decoration:none}.flinks a:hover{color:var(--lime)}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px;max-width:1040px;margin:0 auto}
+.topbar img{width:64px}.topbar a{color:var(--cream);font-weight:700;text-decoration:none}
+.topbar .lg{display:flex;gap:4px}.topbar .lg a{font-size:13px;padding:6px 10px;border-radius:999px}.topbar .lg a.on{background:var(--lime);color:var(--ink)}
+.crumb{font-size:13px;color:var(--muted);margin:0 0 10px}.crumb a{color:var(--muted)}
+.page h1{font-size:clamp(30px,7vw,52px)}.intro{font-size:18px;max-width:720px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:26px 0}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px}
+.page .tc h2{font-size:22px;margin:0 0 8px}
+.incl{padding-left:20px;margin:18px 0;line-height:1.7}

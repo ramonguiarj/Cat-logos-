@@ -32,7 +32,7 @@
       optCam: "Rio Premium Tour", optCamS: "Fotos com câmera profissional",
       optTr: "Tour de Aventura", optTrS: "Trilhas com fotos de celular",
       optCel: "Rio Essencial", optCelS: "Tour com fotos de celular",
-      optEn: "Ensaios", optEnS: "Ensaio fotográfico no Rio",
+      optEn: "Ensaios", optEnS: "Ensaio fotográfico no Rio", optTrfS: "Aeroporto ↔ hotel",
       from: "Preços a partir de", perPerson: "por pessoa", book: "Reservar", more: "Ver valores",
       catalog: "Catálogo de passeios", catalogLead: "Valores por pessoa. Escolha o passeio e toque em Reservar.",
       qty: "Pessoas", adult: "Adulto", child: "Criança 5–11 e idosos", ask: "A consultar",
@@ -80,7 +80,7 @@
       optCam: "Rio Premium Tour", optCamS: "Professional camera photos",
       optTr: "Adventure Tour", optTrS: "Hikes with phone photos",
       optCel: "Rio Essencial", optCelS: "Tours with phone photos",
-      optEn: "Photo shoots", optEnS: "Photo shoot in Rio",
+      optEn: "Photo shoots", optEnS: "Photo shoot in Rio", optTrfS: "Airport ↔ hotel",
       from: "From", perPerson: "per person", book: "Book", more: "See prices",
       catalog: "Tour catalog", catalogLead: "Prices per person (BRL). Pick a tour and tap Book.",
       qty: "Group", adult: "Adult", child: "Child 5–11 & seniors", ask: "On request",
@@ -128,7 +128,7 @@
       optCam: "Rio Premium Tour", optCamS: "Fotos con cámara profesional",
       optTr: "Tour de Aventura", optTrS: "Senderos con fotos de celular",
       optCel: "Rio Essencial", optCelS: "Tours con fotos de celular",
-      optEn: "Sesiones de fotos", optEnS: "Sesión de fotos en Río",
+      optEn: "Sesiones de fotos", optEnS: "Sesión de fotos en Río", optTrfS: "Aeropuerto ↔ hotel",
       from: "Desde", perPerson: "por persona", book: "Reservar", more: "Ver precios",
       catalog: "Catálogo de paseos", catalogLead: "Precios por persona (R$). Elige el paseo y toca Reservar.",
       qty: "Personas", adult: "Adulto", child: "Niño 5–11 y mayores", ask: "A consultar",
@@ -177,7 +177,7 @@
     var q = new URLSearchParams(location.search).get("lang");
     var s; try { s = localStorage.getItem("rg-lang"); } catch (e) {}
     var n = (navigator.language || "pt").slice(0, 2);
-    return [q, s, n].filter(function (x) { return x && T[x]; })[0] || "pt";
+    return [q, window.RG_LANG, s, n].filter(function (x) { return x && T[x]; })[0] || "pt";
   })();
   var tab = "camera";
   // de onde veio o cliente (?ref=instagram, ?utm_source=...): vai junto na mensagem do WhatsApp
@@ -187,6 +187,13 @@
     return r ? "\n(via " + r.replace(/[^\w .-]/g, "").slice(0, 30) + ")" : "";
   })();
 
+  function slug(n) { return n.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
+  // Endereços das páginas próprias em cada idioma
+  var PATHS = { pt: { tour: "/passeios/", shoot: "/ensaio-fotografico/", transfer: "/transfer/", home: "/" },
+    en: { tour: "/en/tours/", shoot: "/en/photo-shoot/", transfer: "/en/transfer/", home: "/en/" },
+    es: { tour: "/es/tours/", shoot: "/es/sesion-de-fotos/", transfer: "/es/transfer/", home: "/es/" } };
+  function P(k) { return PATHS[lang][k]; }
+  function tourUrl(n) { return P("tour") + slug(n) + "/"; }
   function t(k) { return T[lang][k]; }
   function L(o) { return o && typeof o === "object" ? (o[lang] || o.pt) : o; }
   function money(v) { return v == null ? t("ask") : "R$ " + v.toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
@@ -228,7 +235,7 @@
     var hasChild = rowsOf(tr).some(function (r) { return r[2] != null; });
     var mp = minPrice([tr.id]);
     var h = '<article class="tc rv" id="t-' + tr.id + '"><div class="ph">' + gallery(tr.gal, tr.name) + (mp < Infinity ? '<div class="pt">' + t("fromShort") + " <b>" + money(mp) + "</b> " + t("ppShort") + "</div>" : "") + '</div><div class="bd">';
-    h += "<h3>" + esc(tr.name) + "</h3>" + badges(tr);
+    h += '<h3><a class="tl" href="' + tourUrl(tr.name) + '">' + esc(tr.name) + "</a></h3>" + badges(tr);
     if (tr.sub) h += '<p class="sub">' + esc(L(tr.sub)) + "</p>";
     if (tr.info) h += '<p class="info">' + esc(L(tr.info)) + "</p>";
     h += "<ul>" + tr.inc.map(function (k) { return "<li>" + INC[k][LI[lang]] + "</li>"; }).join("") + "</ul>";
@@ -257,7 +264,8 @@
       '<a class="opt" href="#catalogo" data-tab="camera"><img loading="lazy" src="' + IMG + 'umdia.jpg" alt=""><span>' + t("optCam") + "<small>" + t("optCamS") + "</small></span></a>" +
       '<a class="opt" href="#catalogo" data-tab="trilhas"><img loading="lazy" src="' + IMG + 'aventura.jpg" alt=""><span>' + t("optTr") + "<small>" + t("optTrS") + "</small></span></a>" +
       '<a class="opt" href="#catalogo" data-tab="celular"><img loading="lazy" src="' + IMG + 'favela.jpg" alt=""><span>' + t("optCel") + "<small>" + t("optCelS") + "</small></span></a>" +
-      '<a class="opt" href="' + wa(t("ensaioMsg")) + '"><img loading="lazy" src="' + IMG + 'ensaio.jpg" alt=""><span>' + t("optEn") + "<small>" + t("optEnS") + "</small></span></a>" +
+      '<a class="opt" href="' + P("shoot") + '"><img loading="lazy" src="' + IMG + 'ensaio.jpg" alt=""><span>' + t("optEn") + "<small>" + t("optEnS") + "</small></span></a>" +
+      '<a class="opt" href="' + P("transfer") + '"><img loading="lazy" src="' + IMG + (D.transferImg || "g-descubra-1") + '.jpg" alt=""><span>Transfer<small>' + t("optTrfS") + "</small></span></a>" +
       "</div></div></section>" +
       '<section class="how"><div class="wrap"><h2>' + t("how") + '</h2><div class="steps">' + t("howS").map(function (x, i) { return '<div class="step rv"><b>' + (i + 1) + "</b><h4>" + x + "</h4><p>" + t("howD")[i] + "</p></div>"; }).join("") + "</div></div></section>" +
       compareSection() + combosSection() +
@@ -268,7 +276,7 @@
       '<section class="mq"><div class="wrap"><h2>' + t("moments") + '</h2></div><div class="track">' + (function () { var a = ["g-premium-1", "g-dmarta-2", "g-telegrafo-2", "g-cristo-2", "g-selaron-1", "g-arraial-1", "g-bonita-3", "g-jb-2", "g-angra-2", "g-doisirmaos-1", "g-pao-2", "g-gavea-2"]; return a.concat(a).map(function (x) { return '<img loading="lazy" src="' + IMG + x + '.jpg" alt="">'; }).join(""); })() + "</div></section>" +
       '<section class="about"><div class="wrap grid"><div class="pic">' + (function () { var p = D.aboutPhotos || ["ramon"]; return '<div class="car" data-car>' + p.map(function (x) { return '<img loading="lazy" src="' + IMG + x + '.jpg" alt="Ramon Viana">'; }).join("") + "</div>" + (p.length > 1 ? '<div class="dots">' + p.map(function (_, i) { return "<i" + (i ? "" : ' class="on"') + "></i>"; }).join("") + "</div>" : ""); })() + '</div><div><h2>' + t("aboutT") + "</h2><p>" + t("about1") + "</p><p>" + t("about2") + '</p><p class="cad">' + t("cad") + "</p></div></div></section>" +
       reviewsSection() + faqSection() +
-      '<footer><img src="' + IMG + 'logo.png" alt=""><p>Ramon Guia RJ · Rio de Janeiro<br><a href="https://www.instagram.com/ramonguiarj/">@ramonguiarj</a> · <a href="' + wa(t("hiMsg")) + '">(21) 96662-6398</a></p></footer>' +
+      '<footer><img src="' + IMG + 'logo.png" alt=""><p>Ramon Guia RJ · Rio de Janeiro<br><a href="https://www.instagram.com/ramonguiarj/">@ramonguiarj</a> · <a href="' + wa(t("hiMsg")) + '">(21) 96662-6398</a></p><nav class="flinks">' + D.tours.filter(function (x, i, a) { return a.map(function (y) { return y.name; }).indexOf(x.name) === i; }).map(function (x) { return '<a href="' + tourUrl(x.name) + '">' + esc(x.name) + "</a>"; }).join("") + '<a href="' + P("shoot") + '">' + t("optEn") + '</a><a href="' + P("transfer") + '">Transfer</a></nav></footer>' +
       '<div class="sbar"><a class="btn" href="#catalogo">' + t("seeTours") + '</a><a class="btn wa" href="' + wa(t("hiMsg")) + '">' + waIcon + ' WhatsApp</a></div>' +
       '<a class="wa-float" href="' + wa(t("hiMsg")) + '" aria-label="WhatsApp">' + waIcon.replace(/22/g, "30") + "</a>" +
       '<div class="modal" id="m"><div class="sheet" id="sheet"></div></div>';
@@ -393,7 +401,7 @@
     if (!el) return;
     if (el.id === "m" && ev.target === el) { el.classList.remove("open"); return; }
     if (el.hasAttribute("data-close")) { document.getElementById("m").classList.remove("open"); return; }
-    if (el.dataset.lang) { lang = el.dataset.lang; try { localStorage.setItem("rg-lang", lang); } catch (x) {} render(); return; }
+    if (el.dataset.lang) { lang = el.dataset.lang; window.RG_LANG = lang; try { localStorage.setItem("rg-lang", lang); history.replaceState(null, "", P("home") + location.hash); } catch (x) {} render(); return; }
     if (el.dataset.book) { openBook(el.dataset.book); return; }
     if (el.dataset.combo) { var cb = D.combos[+el.dataset.combo]; location.href = wa(t("waHi") + "\n\n" + L(cb.name) + " (" + cb.ids.map(function (i) { return byId(i).name; }).join(" + ") + ")" + REF); return; }
     if (el.dataset.tab) { tab = el.dataset.tab; render(); ev.preventDefault(); document.getElementById("catalogo").scrollIntoView({ behavior: "smooth" }); return; }
