@@ -183,3 +183,10 @@ header.hero h1{animation-delay:.15s}header.hero .btn{animation-delay:.3s}
 .gal img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px}
 .page .tc h2{font-size:22px;margin:0 0 8px}
 .incl{padding-left:20px;margin:18px 0;line-height:1.7}
+
+/* um cartão por passeio com as versões câmera e celular */
+.fam .vv{display:flex;flex-direction:column;flex:1}.fam .vv.off{display:none}
+.vtog{display:flex;gap:6px;margin:4px 0 6px;flex-wrap:wrap}
+.vtog button{flex:1;min-width:130px;border:2px solid var(--lime);background:transparent;color:var(--cream);font-weight:700;font-size:13px;padding:8px 10px;border-radius:12px}
+.vtog button.on{background:var(--lime);color:var(--ink)}
+.vtog small{display:block;font-weight:500;font-size:12px;opacity:.85}

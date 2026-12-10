@@ -6,7 +6,7 @@
   var VCDN = "https://cdn.jsdelivr.net/gh/ramonguiarj/cat-logos-@8494079158d8608d5aa0946e39ae0d21d84b0629/img/";
   var T = {
     pt: {
-      how: "Como funciona", howS: ["Escolha o passeio", "Envie o pedido pelo WhatsApp", "Garanta com 40% de sinal no Pix", "Receba o voucher e curta o Rio"],
+      vCam: "📷 Câmera", vCel: "📱 Celular", g_passeios: "Passeios", g_pacotes: "Pacotes", g_trilhas: "Trilhas", optPasS: "Um ponto turístico, câmera ou celular", optPacS: "Vários pontos em um dia", how: "Como funciona", howS: ["Escolha o passeio", "Envie o pedido pelo WhatsApp", "Garanta com 40% de sinal no Pix", "Receba o voucher e curta o Rio"],
       howD: ["Compare roteiros, fotos e valores no catálogo.", "Data, pessoas e hotel já vão prontos na mensagem.", "O restante você paga no dia do passeio.", "Busco você no hotel e cuido das fotos."],
       moments: "Momentos reais dos nossos passeios", badges: { breakfast: "☕ Café da manhã", cristoVan: "🎟️ Ingresso do Cristo", camPhotos: "📷 Câmera profissional", sunrise: "🌅 Nascer do sol", iphonePhotos: "📱 iPhone 17 Pro Max", transfer: "🚐 Busca no hotel" },
       fromShort: "a partir de", seeTours: "Ver passeios",
@@ -34,7 +34,7 @@
       optCel: "Rio Essencial", optCelS: "Tour com fotos de celular",
       optEn: "Ensaios", optEnS: "Ensaio fotográfico no Rio", optTrfS: "Aeroporto ↔ hotel",
       from: "Preços a partir de", perPerson: "por pessoa", book: "Reservar", more: "Ver valores",
-      catalog: "Catálogo de passeios", catalogLead: "Valores por pessoa. Escolha o passeio e toque em Reservar.",
+      catalog: "Catálogo de passeios", catalogLead: "Valores por pessoa. Em cada passeio, escolha 📷 câmera profissional ou 📱 celular e toque em Reservar.",
       qty: "Pessoas", adult: "Adulto", child: "Criança 5–11 e idosos", ask: "A consultar",
       q: { "1": "1 pessoa", "2": "2 pessoas", "3": "3 pessoas", "4": "4 pessoas", "4+": "4 ou mais", "2-3": "2 a 3 pessoas", "4-6": "4 a 6 pessoas", "min2": "Mínimo 2 pessoas" },
       pay: "<b>Formas de pagamento:</b> Pix integral · Pix sinal (40% para reservar e 60% no dia do passeio) · cartão de crédito. Nas trilhas: 10% de desconto no Pix integral e cartão em até 6x sem juros.",
@@ -54,7 +54,7 @@
       spots: "Pontos à escolha: Cristo Redentor, Escadaria Selarón, Museu do Amanhã, Mirante Dona Marta, Jardim Botânico, Bondinho Pão de Açúcar, AquaRio e Maracanã."
     },
     en: {
-      how: "How it works", howS: ["Pick your tour", "Send your request on WhatsApp", "Secure it with a 40% Pix deposit", "Get your voucher and enjoy Rio"],
+      vCam: "📷 Camera", vCel: "📱 Phone", g_passeios: "Tours", g_pacotes: "Packages", g_trilhas: "Hikes", optPasS: "One attraction, camera or phone photos", optPacS: "Several spots in one day", how: "How it works", howS: ["Pick your tour", "Send your request on WhatsApp", "Secure it with a 40% Pix deposit", "Get your voucher and enjoy Rio"],
       howD: ["Compare itineraries, photos and prices.", "Date, group and hotel go ready in the message.", "Pay the rest on the day of the tour.", "Hotel pick-up and I take care of the photos."],
       moments: "Real moments from our tours", badges: { breakfast: "☕ Breakfast", cristoVan: "🎟️ Christ ticket", camPhotos: "📷 Pro camera", sunrise: "🌅 Sunrise", iphonePhotos: "📱 iPhone 17 Pro Max", transfer: "🚐 Hotel pick-up" },
       fromShort: "from", seeTours: "See tours",
@@ -82,7 +82,7 @@
       optCel: "Rio Essencial", optCelS: "Tours with phone photos",
       optEn: "Photo shoots", optEnS: "Photo shoot in Rio", optTrfS: "Airport ↔ hotel",
       from: "From", perPerson: "per person", book: "Book", more: "See prices",
-      catalog: "Tour catalog", catalogLead: "Prices per person (BRL). Pick a tour and tap Book.",
+      catalog: "Tour catalog", catalogLead: "Prices per person (BRL). On each tour, choose 📷 professional camera or 📱 phone photos, then tap Book.",
       qty: "Group", adult: "Adult", child: "Child 5–11 & seniors", ask: "On request",
       q: { "1": "1 person", "2": "2 people", "3": "3 people", "4": "4 people", "4+": "4 or more", "2-3": "2–3 people", "4-6": "4–6 people", "min2": "Minimum 2 people" },
       pay: "<b>Payment:</b> full Pix · Pix deposit (40% to book, 60% on the day) · credit card. Hikes: 10% off with full Pix and up to 6 interest-free card installments.",
@@ -102,7 +102,7 @@
       spots: "Spots to choose from: Christ the Redeemer, Selarón Steps, Museum of Tomorrow, Dona Marta lookout, Botanical Garden, Sugarloaf cable car, AquaRio and Maracanã."
     },
     es: {
-      how: "Cómo funciona", howS: ["Elige el paseo", "Envía el pedido por WhatsApp", "Asegura con 40% de seña por Pix", "Recibe el voucher y disfruta Río"],
+      vCam: "📷 Cámara", vCel: "📱 Celular", g_passeios: "Paseos", g_pacotes: "Paquetes", g_trilhas: "Senderos", optPasS: "Un punto turístico, cámara o celular", optPacS: "Varios puntos en un día", how: "Cómo funciona", howS: ["Elige el paseo", "Envía el pedido por WhatsApp", "Asegura con 40% de seña por Pix", "Recibe el voucher y disfruta Río"],
       howD: ["Compara itinerarios, fotos y precios.", "Fecha, personas y hotel van listos en el mensaje.", "El resto lo pagas el día del paseo.", "Te busco en el hotel y me encargo de las fotos."],
       moments: "Momentos reales de nuestros paseos", badges: { breakfast: "☕ Desayuno", cristoVan: "🎟️ Entrada al Cristo", camPhotos: "📷 Cámara profesional", sunrise: "🌅 Amanecer", iphonePhotos: "📱 iPhone 17 Pro Max", transfer: "🚐 Te busco en el hotel" },
       fromShort: "desde", seeTours: "Ver paseos",
@@ -130,7 +130,7 @@
       optCel: "Rio Essencial", optCelS: "Tours con fotos de celular",
       optEn: "Sesiones de fotos", optEnS: "Sesión de fotos en Río", optTrfS: "Aeropuerto ↔ hotel",
       from: "Desde", perPerson: "por persona", book: "Reservar", more: "Ver precios",
-      catalog: "Catálogo de paseos", catalogLead: "Precios por persona (R$). Elige el paseo y toca Reservar.",
+      catalog: "Catálogo de paseos", catalogLead: "Precios por persona (R$). En cada paseo, elige 📷 cámara profesional o 📱 celular y toca Reservar.",
       qty: "Personas", adult: "Adulto", child: "Niño 5–11 y mayores", ask: "A consultar",
       q: { "1": "1 persona", "2": "2 personas", "3": "3 personas", "4": "4 personas", "4+": "4 o más", "2-3": "2 a 3 personas", "4-6": "4 a 6 personas", "min2": "Mínimo 2 personas" },
       pay: "<b>Formas de pago:</b> Pix total · seña por Pix (40% para reservar y 60% el día) · tarjeta de crédito. Senderos: 10% de descuento con Pix total y hasta 6 cuotas sin interés.",
@@ -179,7 +179,16 @@
     var n = (navigator.language || "pt").slice(0, 2);
     return [q, window.RG_LANG, s, n].filter(function (x) { return x && T[x]; })[0] || "pt";
   })();
-  var tab = "camera";
+  var tab = "passeios";
+  // Abas do catálogo: passeios avulsos, pacotes (vários pontos) e trilhas
+  var GROUPS = ["passeios", "pacotes", "trilhas"];
+  function groupOf(tr) { return tr.cat === "trilhas" ? "trilhas" : (tr.spots || tr.id === "descubra" ? "pacotes" : "passeios"); }
+  // Um cartão por passeio: as versões câmera e celular do mesmo nome ficam juntas
+  function families(g) {
+    var out = [], seen = {};
+    D.tours.forEach(function (x) { if (groupOf(x) !== g) return; var k = slug(x.name); if (!seen[k]) { seen[k] = []; out.push(seen[k]); } seen[k].push(x); });
+    return out;
+  }
   // de onde veio o cliente (?ref=instagram, ?utm_source=...): vai junto na mensagem do WhatsApp
   var REF = (function () {
     var q = new URLSearchParams(location.search), r = q.get("ref") || q.get("utm_source");
@@ -231,11 +240,16 @@
     return h + "</table>";
   }
 
-  function tourCard(tr) {
+  function famCard(list) {
+    if (list.length === 1) return tourCard(list[0]);
+    return '<article class="tc rv fam" id="f-' + slug(list[0].name) + '">' + list.map(function (tr, i) { return tourCard(tr, { list: list, on: i === 0 }); }).join("") + "</article>";
+  }
+  function tourCard(tr, fam) {
     var hasChild = rowsOf(tr).some(function (r) { return r[2] != null; });
     var mp = minPrice([tr.id]);
-    var h = '<article class="tc rv" id="t-' + tr.id + '"><div class="ph">' + gallery(tr.gal, tr.name) + (mp < Infinity ? '<div class="pt">' + t("fromShort") + " <b>" + money(mp) + "</b> " + t("ppShort") + "</div>" : "") + '</div><div class="bd">';
-    h += '<h3><a class="tl" href="' + tourUrl(tr.name) + '">' + esc(tr.name) + "</a></h3>" + badges(tr);
+    var tog = fam ? '<div class="vtog">' + fam.list.map(function (x) { return '<button type="button" data-var="' + x.id + '" class="' + (x.id === tr.id ? "on" : "") + '">' + t(x.cat === "camera" ? "vCam" : "vCel") + "<small>" + t("fromShort") + " " + money(minPrice([x.id])) + "</small>" + "</button>"; }).join("") + "</div>" : "";
+    var h = (fam ? '<div class="vv' + (fam.on ? "" : " off") + '" id="t-' + tr.id + '"><div class="ph">' : '<article class="tc rv" id="t-' + tr.id + '"><div class="ph">') + gallery(tr.gal, tr.name) + (mp < Infinity ? '<div class="pt">' + t("fromShort") + " <b>" + money(mp) + "</b> " + t("ppShort") + "</div>" : "") + '</div><div class="bd">';
+    h += '<h3><a class="tl" href="' + tourUrl(tr.name) + '">' + esc(tr.name) + "</a></h3>" + tog + badges(tr);
     if (tr.sub) h += '<p class="sub">' + esc(L(tr.sub)) + "</p>";
     if (tr.info) h += '<p class="info">' + esc(L(tr.info)) + "</p>";
     h += "<ul>" + tr.inc.map(function (k) { return "<li>" + INC[k][LI[lang]] + "</li>"; }).join("") + "</ul>";
@@ -244,7 +258,7 @@
     else h += priceTable(tr.rows, hasChild);
     if (tr.extra) h += '<p class="info">' + t("extras")[tr.extra] + "</p>";
     if (tr.note) h += '<p class="note">' + t("notes")[tr.note] + "</p>";
-    h += '<div class="row"><button class="btn sm" data-book="' + tr.id + '">' + t("book") + "</button></div></div></article>";
+    h += '<div class="row"><button class="btn sm" data-book="' + tr.id + '">' + t("book") + "</button></div></div>" + (fam ? "</div>" : "</article>");
     return h;
   }
 
@@ -254,16 +268,16 @@
       return '<div class="feat rv"><div class="pic">' + gallery(f.gal, f.name) + '</div><div><h3>' + esc(f.name) + '</h3><p class="sub">' + esc(L(f.sub)) + "</p><ul>" +
         f.inc.map(function (k) { return "<li>" + INC[k][LI[lang]] + "</li>"; }).join("") + '</ul><p class="price">' + t("from") + " <b>" + money(minPrice(f.ids)) + "</b> " + t("perPerson") + '</p><div class="row"><button class="btn" data-book="' + f.open + '">' + t("book") + '</button><a class="btn ghost" href="#t-' + f.open + '" data-tabfor="' + f.open + '">' + t("more") + "</a></div></div></div>";
     }).join("");
-    var tabs = Object.keys(D.cats).map(function (c) { return '<button data-tab="' + c + '" class="' + (c === tab ? "on" : "") + '">' + L(D.cats[c]) + "</button>"; }).join("");
-    var cards = D.tours.filter(function (x) { return x.cat === tab; }).map(tourCard).join("");
+    var tabs = GROUPS.map(function (c) { return '<button data-tab="' + c + '" class="' + (c === tab ? "on" : "") + '">' + t("g_" + c) + "</button>"; }).join("");
+    var cards = families(tab).map(famCard).join("");
 
     document.getElementById("app").innerHTML =
       '<div class="lang">' + ["pt", "en", "es"].map(function (l) { return '<button data-lang="' + l + '" class="' + (l === lang ? "on" : "") + '">' + l.toUpperCase() + "</button>"; }).join("") + "</div>" +
       '<header class="hero">' + (D.heroVideo && matchMedia("(max-width:720px)").matches ? '<video class="hv" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="' + IMG + 'ramon-cristo.jpg"><source src="' + VCDN + D.heroVideo + '" type="video/mp4"></video>' : "") + '<div class="slides">' + D.heroSlides.map(function (x, i) { return '<img class="' + (i ? "" : "on") + '" ' + (i ? 'loading="lazy" ' : "") + 'src="' + IMG + x + '.jpg" alt="">'; }).join("") + '</div><div class="wrap"><img class="logo" src="' + IMG + 'logo.png" alt="Ramon Guia RJ"><h1>' + t("h1") + '</h1><p class="tagline">' + t("tagline") + '</p><a class="btn" href="' + wa(t("hiMsg")) + '">' + waIcon + ' (21) 96662-6398</a><div class="social"><a href="https://www.instagram.com/ramonguiarj/">' + t("insta") + '</a><a href="https://g.co/kgs/GFY3wLH">' + t("reviews") + "</a></div></div></header>" + extras() +
       '<section><div class="wrap"><h2>' + t("opts") + '</h2><p class="lead">' + t("optsLead") + '</p><div class="opts">' +
-      '<a class="opt" href="#catalogo" data-tab="camera"><img loading="lazy" src="' + IMG + 'umdia.jpg" alt=""><span>' + t("optCam") + "<small>" + t("optCamS") + "</small></span></a>" +
+      '<a class="opt" href="#catalogo" data-tab="passeios"><img loading="lazy" src="' + IMG + 'favela.jpg" alt=""><span>' + t("g_passeios") + "<small>" + t("optPasS") + "</small></span></a>" +
+      '<a class="opt" href="#catalogo" data-tab="pacotes"><img loading="lazy" src="' + IMG + 'umdia.jpg" alt=""><span>' + t("g_pacotes") + "<small>" + t("optPacS") + "</small></span></a>" +
       '<a class="opt" href="#catalogo" data-tab="trilhas"><img loading="lazy" src="' + IMG + 'aventura.jpg" alt=""><span>' + t("optTr") + "<small>" + t("optTrS") + "</small></span></a>" +
-      '<a class="opt" href="#catalogo" data-tab="celular"><img loading="lazy" src="' + IMG + 'favela.jpg" alt=""><span>' + t("optCel") + "<small>" + t("optCelS") + "</small></span></a>" +
       '<a class="opt" href="' + P("shoot") + '"><img loading="lazy" src="' + IMG + 'ensaio.jpg" alt=""><span>' + t("optEn") + "<small>" + t("optEnS") + "</small></span></a>" +
       '<a class="opt" href="' + P("transfer") + '"><img loading="lazy" src="' + IMG + (D.transferImg || "g-descubra-1") + '.jpg" alt=""><span>Transfer<small>' + t("optTrfS") + "</small></span></a>" +
       "</div></div></section>" +
@@ -397,6 +411,8 @@
   }
 
   document.addEventListener("click", function (ev) {
+    var vb = ev.target.closest("[data-var]");
+    if (vb) { var card = vb.closest(".fam"); card.querySelectorAll(".vv").forEach(function (v) { v.classList.toggle("off", v.id !== "t-" + vb.dataset.var); }); return; }
     var el = ev.target.closest("[data-lang],[data-tab],[data-book],[data-combo],[data-close],[data-tabfor],#m");
     if (!el) return;
     if (el.id === "m" && ev.target === el) { el.classList.remove("open"); return; }
@@ -405,12 +421,12 @@
     if (el.dataset.book) { openBook(el.dataset.book); return; }
     if (el.dataset.combo) { var cb = D.combos[+el.dataset.combo]; location.href = wa(t("waHi") + "\n\n" + L(cb.name) + " (" + cb.ids.map(function (i) { return byId(i).name; }).join(" + ") + ")" + REF); return; }
     if (el.dataset.tab) { tab = el.dataset.tab; render(); ev.preventDefault(); document.getElementById("catalogo").scrollIntoView({ behavior: "smooth" }); return; }
-    if (el.dataset.tabfor) { var tr = byId(el.dataset.tabfor); tab = tr.cat; render(); ev.preventDefault(); var c = document.getElementById("t-" + tr.id); if (c) c.scrollIntoView({ behavior: "smooth", block: "center" }); }
+    if (el.dataset.tabfor) { var tr = byId(el.dataset.tabfor); tab = groupOf(tr); render(); ev.preventDefault(); var c = document.getElementById("t-" + tr.id); if (c && c.classList.contains("off")) { var b = c.closest(".fam").querySelector('[data-var="' + tr.id + '"]'); if (b) b.click(); c = c.closest(".fam"); } if (c) c.scrollIntoView({ behavior: "smooth", block: "center" }); }
   });
 
   render(); effects();
   // Atalhos: /catalogo, /catalogo?cat=trilhas, #catalogo
   var p = new URLSearchParams(location.search).get("cat");
-  if (p && D.cats[p]) { tab = p; render(); }
+  if (p === "trilhas" || p === "pacotes" || p === "passeios") { tab = p; render(); } else if (p === "camera" || p === "celular") { tab = "passeios"; render(); }
   if (/catalogo/.test(location.pathname) || location.hash === "#catalogo" || p) setTimeout(function () { document.getElementById("catalogo").scrollIntoView(); }, 50);
 })();

@@ -64,11 +64,14 @@ const D = run("pt").window.RG_DATA;
 const R = {};
 for (const lang of LANGS) {
   const dom = run(lang), doc = dom.window.document, cards = {};
-  for (const c of Object.keys(D.cats)) {
+  for (const c of ["passeios", "pacotes", "trilhas"]) {
     doc.querySelector('[data-tab="' + c + '"]').click();
-    doc.querySelectorAll(".tc[id^='t-']").forEach(el => { cards[el.id.slice(2)] = clean(el.outerHTML); });
+    doc.querySelectorAll("[id^='t-']").forEach(el => {
+      const html = el.classList.contains("vv") ? '<article class="tc rv in">' + el.innerHTML + "</article>" : clean(el.outerHTML);
+      cards[el.id.slice(2)] = html.replace(/<div class="vtog">[\s\S]*?<\/div>/, "");
+    });
   }
-  doc.querySelector('[data-tab="camera"]').click();
+  doc.querySelector('[data-tab="passeios"]').click();
   R[lang] = {
     cards,
     pay: doc.querySelector(".pay").innerHTML,
