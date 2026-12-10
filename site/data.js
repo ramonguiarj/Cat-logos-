@@ -42,12 +42,6 @@ window.RG_DATA = {
     { id: "selaron", cat: "camera", gal: "selaron", name: "Escadaria Selarón e Arcos da Lapa", img: "t-selaron",
       inc: ["guide", "proMedia", "transfer"],
       rows: [["1", 349.90, null], ["2-3", 279.90, 179.90], ["4-6", 229.90, 129.90]] },
-    { id: "vidigal", cat: "camera", gal: "vidigal", name: "Favela Tour Vidigal", img: "t-vidigal",
-      inc: ["guide", "proMedia"],
-      rows: [["1", 249.90, null], ["2-3", 229.90, 179.90], ["4-6", 199.90, 129.90]] },
-    { id: "rocinha", cat: "camera", gal: "rocinha", name: "Favela Tour Rocinha", img: "t-rocinha",
-      inc: ["guide", "proMedia"],
-      rows: [["1", 249.90, null], ["2-3", 249.90, 179.90], ["4", 249.90, 129.90]] },
     { id: "arraial", cat: "camera", gal: "arraial", name: "Arraial do Cabo", img: "t-arraial",
       inc: ["guidePhoto", "hotelTransfer", "schooner", "photosVideos"], note: "weather",
       rows: [["1", null, null], ["2", 899.90, null], ["3", 729.90, null], ["4+", 599.90, null]] },
@@ -152,7 +146,7 @@ window.RG_DATA = {
   // Fotos de cada galeria (arquivos img/g-NOME-1.jpg, -2, -3)
   galleries: { premium: 3, umdia: 2, dmarta: 2, pao: 2, cristo: 3, jb: 2, aquario: 2, selaron: 2, vidigal: 2, rocinha: 2, arraial: 2, angra: 2, doisirmaos: 3, gavea: 3, telegrafo: 3, bonita: 3, descubra: 3,
     // fotos de iPhone dos passeios de celular
-    "essencial-cel": 3, "umdia-cel": 4, "pao-cel": 4, "aqua-cel": 3, "lage-cel": 1, "dmarta-cel": 2, "cristo-cel": 4, "selaron-cel": 3, "vidigal-cel": 1, "rocinha-cel": 4 },
+    "essencial-cel": 3, "umdia-cel": 4, "pao-cel": 4, "aqua-cel": 3, "lage-cel": 1, "dmarta-cel": 2, "cristo-cel": 4, "selaron-cel": 3, "vidigal-cel": 3, "rocinha-cel": 4 },
   // Fotos que passam no topo da página
   heroSlides: ["hero", "ramon-cristo", "g-dmarta-2", "g-cristo-1", "g-telegrafo-1", "g-selaron-1", "g-arraial-1"],
   // Destaques da landing: o "a partir de" é calculado sozinho a partir dos passeios listados.
