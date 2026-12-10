@@ -118,7 +118,7 @@ for (const [s, tours] of Object.entries(groups)) {
   const prices = tours.flatMap(t => (t.variants ? t.variants.flatMap(v => v.rows) : t.rows)).map(r => r[1]).filter(v => v != null);
   const low = Math.min(...prices), high = Math.max(...prices);
   const isTrail = tours[0].cat === "trilhas";
-  const galKey = tours[0].gal, nImg = (D.galleries || {})[galKey] || 1;
+  const galKey = tours[0].gal, galKeys = [...new Set(tours.map(t => t.gal))];
   const paths = {};
   LANGS.forEach(l => (paths[l] = PATHS[l].tour + s + "/"));
   for (const lang of LANGS) {
@@ -134,7 +134,8 @@ for (const [s, tours] of Object.entries(groups)) {
         .replace(/<button class="btn sm" data-book="[^"]*">[^<]*<\/button>/, () => '<a class="btn sm" href="' + esc(wa(L.bookMsg.replace("{n}", nm + label.replace(" — ", " · ")))) + '">' + waIcon + " " + L.book + "</a>");
     }).join("");
     let gal = "";
-    for (let i = 1; i <= nImg; i++) gal += '<img loading="' + (i > 1 ? "lazy" : "eager") + '" src="/img/g-' + galKey + "-" + i + '.jpg" alt="' + esc(nm) + " — " + L.photo + " " + i + '">';
+    let k = 0;
+    for (const g of galKeys) for (let i = 1; i <= ((D.galleries || {})[g] || 1); i++) gal += '<img loading="' + (k++ ? "lazy" : "eager") + '" src="/img/g-' + g + "-" + i + '.jpg" alt="' + esc(nm) + " — " + L.photo + " " + k + '">';
     const canonical = SITE + paths[lang];
     const body = topbar(lang, paths) +
       '<section class="page" style="padding-top:20px"><div class="wrap"><p class="crumb"><a href="' + PATHS[lang].home + '">' + L.home + '</a> › <a href="' + PATHS[lang].home + '#catalogo">' + L.tours + "</a> › " + esc(nm) + "</p>" +
