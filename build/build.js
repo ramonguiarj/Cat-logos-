@@ -147,7 +147,7 @@ for (const [s, tours] of Object.entries(groups)) {
       '<div class="row"><a class="btn" href="' + esc(wa(msg)) + '">' + waIcon + " " + L.bookWa + '</a><a class="btn ghost" href="https://g.co/kgs/GFY3wLH">' + L.reviews + "</a></div>" +
       '<div class="gal">' + gal + "</div>" +
       '<div class="grid-t">' + cardsHtml + "</div>" +
-      '<div class="pay">' + R[lang].pay + "<br><br>" + esc(R[lang].cad) + ' · <a href="' + PATHS[lang].home + '">' + L.faq + "</a></div>" +
+      '<div class="pay">' + R[lang].pay + "<br><br>" + esc(R[lang].cad) + ' · <a href="https://cadastur.turismo.gov.br/" target="_blank" rel="noopener">Cadastur ↗</a> · <a href="' + PATHS[lang].home + '">' + L.faq + "</a></div>" +
       "</div></section>" + footer(lang, msg);
     const trip = {
       "@type": "TouristTrip", name: nm, description: intro || desc, url: canonical, image: SITE + "/img/g-" + galKey + "-1.jpg", inLanguage: HTML_LANG[lang], provider,

@@ -190,3 +190,4 @@ header.hero h1{animation-delay:.15s}header.hero .btn{animation-delay:.3s}
 .vtog button{flex:1;min-width:130px;border:2px solid var(--lime);background:transparent;color:var(--cream);font-weight:700;font-size:13px;padding:8px 10px;border-radius:12px}
 .vtog button.on{background:var(--lime);color:var(--ink)}
 .vtog small{display:block;font-weight:500;font-size:12px;opacity:.85}
+.safe{margin-top:16px;background:var(--card);border:1px solid rgba(155,255,31,.35);border-radius:16px;padding:16px}.safe b{color:var(--lime);font-size:17px}.safe p{margin:8px 0}.safe .btn{margin-top:6px}
