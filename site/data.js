@@ -80,7 +80,7 @@ window.RG_DATA = {
     { id: "lage-cel", cat: "celular", gal: "jb", name: "Parque Lage", img: "t-jb",
       inc: ["guide", "photosVideos", "transfer"],
       rows: [["1", 349.90, null], ["2-3", 279.90, 179.90], ["4-6", 229.90, 129.90]] },
-    { id: "pao-cel", cat: "celular", gal: "pao", name: "Pão de Açúcar", img: "t-pao",
+    { id: "pao-cel", cat: "celular", gal: "pao-cel", name: "Pão de Açúcar", img: "t-pao",
       inc: ["guide", "photosVideos", "transfer"], note: "bondinho",
       rows: [["1", 299.90, null], ["2-3", 249.90, 129.90], ["4-6", 199.90, 99.90]] },
     { id: "cristo-cel", cat: "celular", gal: "cristo-cel", name: "Cristo Redentor", img: "t-cristo",
@@ -149,7 +149,7 @@ window.RG_DATA = {
   // Fotos de cada galeria (arquivos img/g-NOME-1.jpg, -2, -3)
   galleries: { premium: 3, umdia: 2, dmarta: 2, pao: 2, cristo: 3, jb: 2, aquario: 2, selaron: 2, vidigal: 2, rocinha: 2, arraial: 2, angra: 2, doisirmaos: 3, gavea: 3, telegrafo: 3, bonita: 3, descubra: 3,
     // fotos de iPhone dos passeios de celular
-    "essencial-cel": 3, "umdia-cel": 3, "dmarta-cel": 2, "cristo-cel": 4, "selaron-cel": 3, "vidigal-cel": 1, "rocinha-cel": 4 },
+    "essencial-cel": 3, "umdia-cel": 4, "pao-cel": 4, "dmarta-cel": 2, "cristo-cel": 4, "selaron-cel": 3, "vidigal-cel": 1, "rocinha-cel": 4 },
   // Fotos que passam no topo da página
   heroSlides: ["hero", "ramon-cristo", "g-dmarta-2", "g-cristo-1", "g-telegrafo-1", "g-selaron-1", "g-arraial-1"],
   // Destaques da landing: o "a partir de" é calculado sozinho a partir dos passeios listados.
