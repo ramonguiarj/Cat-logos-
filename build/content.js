@@ -51,7 +51,7 @@ module.exports = {
     "pedra-bonita": { pt: "A Pedra Bonita, em São Conrado, é uma trilha curta com vista para a Pedra da Gávea e as praias de São Conrado e da Barra.", en: "Pedra Bonita, in São Conrado, is a short hike with views of Pedra da Gávea and the beaches of São Conrado and Barra.", es: "La Pedra Bonita, en São Conrado, es un sendero corto con vista a la Pedra da Gávea y a las playas de São Conrado y Barra." }
   },
   shoot: {
-    images: ["ensaio"],
+    images: ["g-ensaio-1", "g-ensaio-2", "g-ensaio-3", "ensaio", "g-ensaio-4", "g-ensaio-5"],
     price: 599.90,
     pt: { short: "Ensaio fotográfico", h1: "Ensaio fotográfico no Rio de Janeiro", title: "Ensaio fotográfico de casal no Rio de Janeiro | Ramon Guia RJ", desc: "Ensaio externo de 1 hora na Praia Vermelha ou em Ipanema, com planejamento, orientação de figurino e 20 fotos com edição premium. R$ 599,90.",
       intro: "Um ensaio externo de 1 hora em cenários como a Praia Vermelha e Ipanema. Antes da sessão a gente conversa pelo WhatsApp para planejar o ensaio e escolher o figurino.",
@@ -71,20 +71,29 @@ module.exports = {
   },
   transfer: {
     images: [],
+    // Valores por carro (tabela do Ramon, dez/2026)
+    price: 150,
+    rates: [
+      { ap: "Galeão (GIG)", rows: [["zs", 200, 225, 250], ["barra", 250, 275, 300], ["recreio", 300, 325, 350]] },
+      { ap: "Santos Dumont (SDU)", rows: [["zs", 150, 200, 250], ["barra", 200, 250, 300]] }
+    ],
     pt: { short: "Transfer", h1: "Transfer aeroporto ↔ hotel no Rio de Janeiro", title: "Transfer do aeroporto Galeão e Santos Dumont no Rio | Ramon Guia RJ", desc: "Transfer do Galeão (GIG) ou Santos Dumont (SDU) para hotéis no Centro, Zona Sul, Barra e Recreio, com motoristas de confiança. Bate e volta para Angra e Búzios.",
       intro: "Busca no Galeão (GIG) ou no Santos Dumont (SDU) com motoristas de confiança, até o seu hotel no Centro, na Zona Sul, na Barra ou no Recreio. Também fazemos bate e volta para Angra dos Reis, Arraial do Cabo, Cabo Frio e Búzios.",
-      cta: "Pedir valor pelo WhatsApp",
-      items: ["Carro executivo (até 4 pessoas), Spin (até 7) ou Doblò (até 8, com bagageiro)", "Espera inclusa: 1 h em voos nacionais e 1 h 30 em internacionais", "Receptivo com plaquinha no desembarque (opcional)", "Motoristas experientes, atendimento a brasileiros e estrangeiros"],
-      note: "O valor depende do trajeto, do número de pessoas e das malas. Envie os dados do voo pelo WhatsApp e receba o valor na hora.", msg: "Olá Ramon! Quero um transfer.\nTrajeto (ex.: Galeão → hotel): \nData e horário do voo: \nNúmero do voo: \nPessoas: \nMalas (quantidade e tamanho): \nHotel: " },
+      cta: "Reservar pelo WhatsApp", price: "A partir de <b>R$ 150</b> por carro",
+      tbl: { h: ["Destino", "Até 4 pessoas", "Até 6 pessoas", "7 pessoas"], per: "Valores por carro (total do grupo, não por pessoa)", zs: "Centro e Zona Sul", barra: "Barra da Tijuca", recreio: "Recreio" },
+      items: ["Receptivo com plaquinha: te espero no desembarque com o seu nome (+ R$ 100)", "Veículos: SUV ou executivo (até 4 pessoas), Spin (até 7) ou Doblò (até 8)", "Espera inclusa: 1 h em voo doméstico e 1 h 30 em internacional; depois, R$ 50 por hora", "Reserva: sinal de 30% e o restante no embarque", "Com 48 h de antecedência, dá para remarcar a data", "Bate e volta para Angra, Arraial, Cabo Frio e Búzios: valor sob consulta"],
+      note: "Informe o número e o tamanho das malas ao reservar.", msg: "Olá Ramon! Quero um transfer.\nTrajeto (ex.: Galeão → hotel): \nData e horário do voo: \nNúmero do voo: \nPessoas: \nMalas (quantidade e tamanho): \nHotel: " },
     en: { short: "Transfer", h1: "Airport ↔ hotel transfer in Rio de Janeiro", title: "Rio airport transfer (Galeão & Santos Dumont) | Ramon Guia RJ", desc: "Private transfer from Galeão (GIG) or Santos Dumont (SDU) to hotels Downtown, in the South Zone, Barra and Recreio. Day trips to Angra and Búzios.",
       intro: "Pick-up at Galeão (GIG) or Santos Dumont (SDU) airport with trusted drivers, to your hotel Downtown, in the South Zone, Barra or Recreio. We also do day trips to Angra dos Reis, Arraial do Cabo, Cabo Frio and Búzios.",
-      cta: "Get a quote on WhatsApp",
-      items: ["Executive car (up to 4 people), Spin (up to 7) or Doblò (up to 8, with roof rack)", "Waiting time included: 1 h for domestic and 1 h 30 for international flights", "Meet & greet with name sign at arrivals (optional)", "Experienced drivers, service for Brazilian and foreign travelers"],
-      note: "The price depends on the route, number of people and luggage. Send your flight details on WhatsApp and get a quote right away.", msg: "Hi Ramon! I'd like a transfer.\nRoute (e.g. Galeão → hotel): \nFlight date and time: \nFlight number: \nPeople: \nLuggage (number and size): \nHotel: " },
+      cta: "Book on WhatsApp", price: "From <b>R$ 150</b> per car",
+      tbl: { h: ["Destination", "Up to 4 people", "Up to 6 people", "7 people"], per: "Prices per car (whole group, not per person)", zs: "Downtown & South Zone", barra: "Barra da Tijuca", recreio: "Recreio" },
+      items: ["Meet & greet: I wait for you at arrivals with your name sign (+ R$ 100)", "Vehicles: SUV or executive car (up to 4 people), Spin (up to 7) or Doblò (up to 8)", "Waiting time included: 1 h for domestic and 1 h 30 for international flights; after that, R$ 50 per hour", "Booking: 30% deposit, the rest on pick-up", "You can reschedule with 48 h notice", "Day trips to Angra, Arraial, Cabo Frio and Búzios: price on request"],
+      note: "Please tell us the number and size of your bags when booking.", msg: "Hi Ramon! I'd like a transfer.\nRoute (e.g. Galeão → hotel): \nFlight date and time: \nFlight number: \nPeople: \nLuggage (number and size): \nHotel: " },
     es: { short: "Traslado", h1: "Traslado aeropuerto ↔ hotel en Río de Janeiro", title: "Traslado desde el aeropuerto Galeão y Santos Dumont en Río | Ramon Guia RJ", desc: "Traslado privado desde Galeão (GIG) o Santos Dumont (SDU) a hoteles en el Centro, Zona Sur, Barra y Recreio. Ida y vuelta a Angra y Búzios.",
       intro: "Te buscamos en el aeropuerto Galeão (GIG) o Santos Dumont (SDU) con choferes de confianza, hasta tu hotel en el Centro, la Zona Sur, Barra o Recreio. También hacemos ida y vuelta a Angra dos Reis, Arraial do Cabo, Cabo Frio y Búzios.",
-      cta: "Pedir precio por WhatsApp",
-      items: ["Auto ejecutivo (hasta 4 personas), Spin (hasta 7) o Doblò (hasta 8, con portaequipaje)", "Espera incluida: 1 h en vuelos nacionales y 1 h 30 en internacionales", "Recepción con cartel en la llegada (opcional)", "Choferes con experiencia, atención a brasileños y extranjeros"],
-      note: "El precio depende del recorrido, la cantidad de personas y el equipaje. Envía los datos del vuelo por WhatsApp y recibe el precio en el momento.", msg: "¡Hola Ramon! Quiero un traslado.\nRecorrido (ej.: Galeão → hotel): \nFecha y hora del vuelo: \nNúmero de vuelo: \nPersonas: \nEquipaje (cantidad y tamaño): \nHotel: " }
+      cta: "Reservar por WhatsApp", price: "Desde <b>R$ 150</b> por auto",
+      tbl: { h: ["Destino", "Hasta 4 personas", "Hasta 6 personas", "7 personas"], per: "Precios por auto (total del grupo, no por persona)", zs: "Centro y Zona Sur", barra: "Barra da Tijuca", recreio: "Recreio" },
+      items: ["Recepción con cartel: te espero en la llegada con tu nombre (+ R$ 100)", "Vehículos: SUV o ejecutivo (hasta 4 personas), Spin (hasta 7) o Doblò (hasta 8)", "Espera incluida: 1 h en vuelos nacionales y 1 h 30 en internacionales; después, R$ 50 por hora", "Reserva: seña del 30% y el resto al embarcar", "Con 48 h de anticipación, puedes cambiar la fecha", "Ida y vuelta a Angra, Arraial, Cabo Frio y Búzios: precio a consultar"],
+      note: "Indica la cantidad y el tamaño de las maletas al reservar.", msg: "¡Hola Ramon! Quiero un traslado.\nRecorrido (ej.: Galeão → hotel): \nFecha y hora del vuelo: \nNúmero de vuelo: \nPersonas: \nEquipaje (cantidad y tamaño): \nHotel: " }
   }
 };

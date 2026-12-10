@@ -75,7 +75,7 @@ for (const lang of LANGS) {
   R[lang] = {
     cards,
     pay: doc.querySelector(".pay").innerHTML,
-    cad: doc.querySelector(".about .cad").textContent,
+    cad: doc.querySelector(".about .cad").innerHTML.replace(/<br\s*\/?>/g, " · ").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&"),
     faq: [...doc.querySelectorAll(".faq details")].map(d => ({ "@type": "Question", name: d.querySelector("summary").textContent, acceptedAnswer: { "@type": "Answer", text: d.querySelector("p").textContent } }))
   };
   doc.querySelectorAll(".mq, .modal, .slides img:not(.on)").forEach(e => e.remove());
@@ -169,6 +169,7 @@ function simplePage(kind) {
       "<h1>" + esc(X.h1) + '</h1><p class="intro">' + esc(X.intro) + "</p>" +
       (X.price ? '<p class="price">' + X.price + "</p>" : "") +
       '<div class="row"><a class="btn" href="' + esc(wa(X.msg)) + '">' + waIcon + " " + X.cta + '</a><a class="btn ghost" href="https://g.co/kgs/GFY3wLH">' + L.reviews + "</a></div>" +
+      (C[kind].rates ? C[kind].rates.map(g => '<h2 style="font-size:22px;margin:22px 0 6px">' + esc(g.ap) + '</h2><table class="pr"><tr>' + X.tbl.h.map(x => "<th>" + esc(x) + "</th>").join("") + "</tr>" + g.rows.map(r => "<tr><td>" + esc(X.tbl[r[0]]) + "</td>" + r.slice(1).map(v => '<td class="v">' + money(v) + "</td>").join("") + "</tr>").join("") + "</table>").join("") + '<p class="info" style="color:var(--muted);font-size:14px">' + esc(X.tbl.per) + "</p>" : "") +
       '<ul class="incl">' + X.items.map(i => "<li>" + esc(i) + "</li>").join("") + "</ul>" +
       (imgs ? '<div class="gal">' + imgs + "</div>" : "") +
       (X.note ? '<div class="pay">' + esc(X.note) + "<br><br>" + esc(R[lang].cad) + "</div>" : "") +

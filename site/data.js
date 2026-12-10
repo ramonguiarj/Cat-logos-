@@ -132,7 +132,7 @@ window.RG_DATA = {
     { name: "Davi Santos", stars: 5, text: "Experiência excelente, uma das coisas que acertei pra viagem pro Rio, foi contratar o Ramon como guia, nós buscou e deixou no app, comprou os ingressos, deu dicas de poses paras as fotos, que aliás, ficaram muito boas, recomendo demais, com certeza, quando voltar ao Rio, contratarei novamente." }
   ],
   // Fotos suas na seção "Me chamo Ramon Viana" (arquivos em img/, sem .jpg)
-  aboutPhotos: ["ramon-cristo", "ramon-studio", "ramon-por-do-sol", "ramon"],
+  aboutPhotos: ["ramon-cristo", "ramon-studio", "ramon-pao", "ramon-por-do-sol", "ramon"],
   // Vídeo do topo (arquivo .mp4 no GitHub, pasta img). Deixe "" para usar as fotos.
   heroVideo: "hero.mp4",
   // Números reais para a faixa de confiança, ex.: { pt: "+500 clientes", en: "500+ guests", es: "+500 clientes" }
