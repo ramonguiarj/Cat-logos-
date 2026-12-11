@@ -8,7 +8,7 @@
     pt: {
       vCam: "📷 Câmera", vCel: "📱 Celular", g_passeios: "Passeios", g_pacotes: "Pacotes", g_trilhas: "Trilhas", optPasS: "Um ponto turístico, câmera ou celular", optPacS: "Vários pontos em um dia", how: "Como funciona", howS: ["Escolha o passeio", "Envie o pedido pelo WhatsApp", "Garanta com 40% de sinal no Pix", "Receba o voucher e curta o Rio"],
       howD: ["Compare roteiros, fotos e valores no catálogo.", "Data, pessoas e hotel já vão prontos na mensagem.", "O restante você paga no dia do passeio.", "Busco você no hotel e cuido das fotos."],
-      moments: "Momentos reais dos nossos passeios", badges: { breakfast: "☕ Café da manhã", cristoVan: "🎟️ Ingresso do Cristo", camPhotos: "📷 Câmera profissional", sunrise: "🌅 Nascer do sol", iphonePhotos: "📱 iPhone 17 Pro Max", transfer: "🚐 Busca no hotel" },
+      moments: "Momentos reais dos nossos passeios", badges: { breakfast: "☕ Café da manhã", cristoVan: "🎟️ Ingresso do Cristo", camPhotos: "📷 Câmera profissional", sunrise: "🌅 Nascer do sol", iphonePhotos: "📱 iPhone 17 Pro Max", transfer: "🚐 Busca no hotel (Centro e Zona Sul)" },
       fromShort: "a partir de", seeTours: "Ver passeios",
       tagline: "Tours privativos com guia credenciado e fotos profissionais no Rio de Janeiro",
       trust: ["✅ Guia credenciado no Ministério do Turismo", "🎓 Formado em guia de turismo pelo Cieth", "📸 Fotografando desde 2008", "🚐 Busca no hotel (Centro e Zona Sul)"],
@@ -50,6 +50,7 @@
       est: "Estimativa", estNote: "Valor final confirmado pelo Ramon no WhatsApp.", send: "Enviar pedido no WhatsApp",
       waHi: "Olá Ramon! Quero reservar:", waTour: "Passeio", waDate: "Data", waPeople: "Pessoas", waAd: "adulto(s)", waKid: "criança(s)/idoso(s)", waHotel: "Hospedagem", waEst: "Estimativa vista no site", waObs: "Obs.", waName: "Nome",
       ensaioMsg: "Olá Ramon! Quero saber sobre os ensaios fotográficos.", hiMsg: "Olá Ramon! Quero saber mais sobre os passeios.",
+      trfNote: "Transporte incluso só para hotéis no Centro e na Zona Sul. Em bairros mais distantes o valor muda: consulte a disponibilidade.",
       notes: { bondinho: "Ingresso do bondinho à parte (promo Brasil R$155 · meia R$97 · estrangeiros R$194).", ticketApart: "Ingresso à parte.", weather: "O roteiro pode mudar por condições do tempo, para a segurança de todos.", cristoNotIncluded: "Não incluso: ingresso do Cristo (van R$87, meia R$60; trem R$134, meia R$107 — confira o site oficial)." },
       extras: { rappel: "Adicional de rapel: + R$50 por pessoa", transport100: "Transporte: + R$100 por pessoa" },
       spots: "Pontos à escolha: Cristo Redentor, Escadaria Selarón, Museu do Amanhã, Mirante Dona Marta, Jardim Botânico, Bondinho Pão de Açúcar, AquaRio e Maracanã."
@@ -57,7 +58,7 @@
     en: {
       vCam: "📷 Camera", vCel: "📱 Phone", g_passeios: "Tours", g_pacotes: "Packages", g_trilhas: "Hikes", optPasS: "One attraction, camera or phone photos", optPacS: "Several spots in one day", how: "How it works", howS: ["Pick your tour", "Send your request on WhatsApp", "Secure it with a 40% Pix deposit", "Get your voucher and enjoy Rio"],
       howD: ["Compare itineraries, photos and prices.", "Date, group and hotel go ready in the message.", "Pay the rest on the day of the tour.", "Hotel pick-up and I take care of the photos."],
-      moments: "Real moments from our tours", badges: { breakfast: "☕ Breakfast", cristoVan: "🎟️ Christ ticket", camPhotos: "📷 Pro camera", sunrise: "🌅 Sunrise", iphonePhotos: "📱 iPhone 17 Pro Max", transfer: "🚐 Hotel pick-up" },
+      moments: "Real moments from our tours", badges: { breakfast: "☕ Breakfast", cristoVan: "🎟️ Christ ticket", camPhotos: "📷 Pro camera", sunrise: "🌅 Sunrise", iphonePhotos: "📱 iPhone 17 Pro Max", transfer: "🚐 Hotel pick-up (Downtown & South Zone)" },
       fromShort: "from", seeTours: "See tours",
       tagline: "Private tours with a licensed guide and professional photos in Rio de Janeiro",
       trust: ["✅ Licensed by Brazil's Ministry of Tourism", "🎓 Certified tour guide (Cieth)", "📸 Photographer since 2008", "🚐 Hotel pick-up (Downtown & South Zone)"],
@@ -99,6 +100,7 @@
       est: "Estimate", estNote: "Final price confirmed by Ramon on WhatsApp.", send: "Send request on WhatsApp",
       waHi: "Hi Ramon! I'd like to book:", waTour: "Tour", waDate: "Date", waPeople: "People", waAd: "adult(s)", waKid: "child(ren)/senior(s)", waHotel: "Staying at", waEst: "Estimate seen on the website", waObs: "Notes", waName: "Name",
       ensaioMsg: "Hi Ramon! I'd like to know about photo shoots.", hiMsg: "Hi Ramon! I'd like to know more about your tours.",
+      trfNote: "Transport included only for hotels Downtown and in the South Zone. Farther neighborhoods cost more: please check availability.",
       notes: { bondinho: "Sugarloaf cable car ticket not included (foreigners R$194).", ticketApart: "Entrance ticket not included.", weather: "Itinerary may change due to weather, for everyone's safety.", cristoNotIncluded: "Not included: Christ the Redeemer ticket (van R$87; train R$134 — check the official website)." },
       extras: { rappel: "Rappel add-on: + R$50 per person", transport100: "Transport: + R$100 per person" },
       spots: "Spots to choose from: Christ the Redeemer, Selarón Steps, Museum of Tomorrow, Dona Marta lookout, Botanical Garden, Sugarloaf cable car, AquaRio and Maracanã."
@@ -106,7 +108,7 @@
     es: {
       vCam: "📷 Cámara", vCel: "📱 Celular", g_passeios: "Paseos", g_pacotes: "Paquetes", g_trilhas: "Senderos", optPasS: "Un punto turístico, cámara o celular", optPacS: "Varios puntos en un día", how: "Cómo funciona", howS: ["Elige el paseo", "Envía el pedido por WhatsApp", "Asegura con 40% de seña por Pix", "Recibe el voucher y disfruta Río"],
       howD: ["Compara itinerarios, fotos y precios.", "Fecha, personas y hotel van listos en el mensaje.", "El resto lo pagas el día del paseo.", "Te busco en el hotel y me encargo de las fotos."],
-      moments: "Momentos reales de nuestros paseos", badges: { breakfast: "☕ Desayuno", cristoVan: "🎟️ Entrada al Cristo", camPhotos: "📷 Cámara profesional", sunrise: "🌅 Amanecer", iphonePhotos: "📱 iPhone 17 Pro Max", transfer: "🚐 Te busco en el hotel" },
+      moments: "Momentos reales de nuestros paseos", badges: { breakfast: "☕ Desayuno", cristoVan: "🎟️ Entrada al Cristo", camPhotos: "📷 Cámara profesional", sunrise: "🌅 Amanecer", iphonePhotos: "📱 iPhone 17 Pro Max", transfer: "🚐 Te busco en el hotel (Centro y Zona Sur)" },
       fromShort: "desde", seeTours: "Ver paseos",
       tagline: "Tours privados con guía acreditado y fotos profesionales en Río de Janeiro",
       trust: ["✅ Guía acreditado por el Ministerio de Turismo", "🎓 Guía de turismo formado en Cieth", "📸 Fotógrafo desde 2008", "🚐 Te busco en el hotel (Centro y Zona Sur)"],
@@ -148,6 +150,7 @@
       est: "Estimación", estNote: "Precio final confirmado por Ramon en WhatsApp.", send: "Enviar pedido por WhatsApp",
       waHi: "¡Hola Ramon! Quiero reservar:", waTour: "Paseo", waDate: "Fecha", waPeople: "Personas", waAd: "adulto(s)", waKid: "niño(s)/mayor(es)", waHotel: "Alojamiento", waEst: "Estimación vista en el sitio", waObs: "Obs.", waName: "Nombre",
       ensaioMsg: "¡Hola Ramon! Quiero saber sobre las sesiones de fotos.", hiMsg: "¡Hola Ramon! Quiero saber más sobre los paseos.",
+      trfNote: "Transporte incluido solo para hoteles en el Centro y la Zona Sur. En barrios más lejanos el precio cambia: consulta la disponibilidad.",
       notes: { bondinho: "Entrada del teleférico Pan de Azúcar aparte (extranjeros R$194).", ticketApart: "Entrada aparte.", weather: "El itinerario puede cambiar por el clima, por la seguridad de todos.", cristoNotIncluded: "No incluido: entrada al Cristo (van R$87; tren R$134 — consulta el sitio oficial)." },
       extras: { rappel: "Adicional de rapel: + R$50 por persona", transport100: "Transporte: + R$100 por persona" },
       spots: "Puntos a elegir: Cristo Redentor, Escalera Selarón, Museo del Mañana, Mirador Dona Marta, Jardín Botánico, Teleférico Pan de Azúcar, AquaRio y Maracanã."
@@ -260,6 +263,7 @@
     if (tr.variants) tr.variants.forEach(function (v) { h += '<div class="vlabel">' + esc(L(v.label)) + "</div>" + priceTable(v.rows, false); });
     else h += priceTable(tr.rows, hasChild);
     if (tr.extra) h += '<p class="info">' + t("extras")[tr.extra] + "</p>";
+    if (tr.inc.indexOf("transfer") >= 0) h += '<p class="note">' + t("trfNote") + "</p>";
     if (tr.note) h += '<p class="note">' + t("notes")[tr.note] + "</p>";
     h += '<div class="row"><button class="btn sm" data-book="' + tr.id + '">' + t("book") + "</button></div></div>" + (fam ? "</div>" : "</article>");
     return h;
