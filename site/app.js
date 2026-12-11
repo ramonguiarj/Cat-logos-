@@ -27,7 +27,7 @@
         ["Dá para garantir céu azul e lugares vazios?", "Não. É um serviço ao ar livre: não dá para garantir céu azul, nascer do sol perfeito ou pontos turísticos vazios."],
         ["Vocês usam as minhas fotos?", "Posso usar no meu portfólio. Se preferir que não, é só avisar antes do passeio."]],
       pp: "por pessoa", ppShort: "/pessoa", vpp: "Valores por pessoa", total: "Total do grupo",
-      h1: 'Já pensou<br><em>aproveitar o máximo</em><br>da sua viagem?', insta: "Instagram", reviews: "Avaliações no Google",
+      h1: '<span class="kw">Guia de turismo e fotógrafo no Rio de Janeiro</span>Já pensou<br><em>aproveitar o máximo</em><br>da sua viagem?', insta: "Instagram", reviews: "Avaliações no Google",
       opts: "Conheça as opções disponíveis", optsLead: "Toque para ver roteiros, valores e reservar.",
       optCam: "Rio Premium Tour", optCamS: "Fotos com câmera profissional",
       optTr: "Tour de Aventura", optTrS: "Trilhas com fotos de celular",
@@ -77,7 +77,7 @@
         ["Can you guarantee blue skies and empty spots?", "No — it's an outdoor service, so blue skies, a perfect sunrise or empty attractions can't be guaranteed."],
         ["Do you use my photos?", "I may use them in my portfolio. If you'd rather I didn't, just tell me before the tour."]],
       pp: "per person", ppShort: "/person", vpp: "Prices per person", total: "Group total",
-      h1: 'Ready to make<br><em>the most</em><br>of your trip?', insta: "Instagram", reviews: "Google reviews",
+      h1: '<span class="kw">Tour guide &amp; photographer in Rio de Janeiro</span>Ready to make<br><em>the most</em><br>of your trip?', insta: "Instagram", reviews: "Google reviews",
       opts: "Choose your experience", optsLead: "Tap to see itineraries, prices and book.",
       optCam: "Rio Premium Tour", optCamS: "Professional camera photos",
       optTr: "Adventure Tour", optTrS: "Hikes with phone photos",
@@ -127,7 +127,7 @@
         ["¿Pueden garantizar cielo azul y lugares vacíos?", "No: es un servicio al aire libre y no se puede garantizar cielo azul, amanecer perfecto ni lugares vacíos."],
         ["¿Usan mis fotos?", "Puedo usarlas en mi portafolio. Si prefieres que no, avísame antes del paseo."]],
       pp: "por persona", ppShort: "/persona", vpp: "Precios por persona", total: "Total del grupo",
-      h1: '¿Ya pensaste en<br><em>aprovechar al máximo</em><br>tu viaje?', insta: "Instagram", reviews: "Reseñas en Google",
+      h1: '<span class="kw">Guía de turismo y fotógrafo en Río de Janeiro</span>¿Ya pensaste en<br><em>aprovechar al máximo</em><br>tu viaje?', insta: "Instagram", reviews: "Reseñas en Google",
       opts: "Conoce las opciones", optsLead: "Toca para ver itinerarios, precios y reservar.",
       optCam: "Rio Premium Tour", optCamS: "Fotos con cámara profesional",
       optTr: "Tour de Aventura", optTrS: "Senderos con fotos de celular",
@@ -280,13 +280,13 @@
 
     document.getElementById("app").innerHTML =
       '<div class="lang">' + ["pt", "en", "es"].map(function (l) { return '<button data-lang="' + l + '" class="' + (l === lang ? "on" : "") + '">' + l.toUpperCase() + "</button>"; }).join("") + "</div>" +
-      '<header class="hero">' + (D.heroVideo && matchMedia("(max-width:720px)").matches ? '<video class="hv" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="' + IMG + 'ramon-cristo.jpg"><source src="' + VCDN + D.heroVideo + '" type="video/mp4"></video>' : "") + '<div class="slides">' + D.heroSlides.map(function (x, i) { return '<img class="' + (i ? "" : "on") + '" ' + (i ? 'loading="lazy" ' : "") + 'src="' + IMG + x + '.jpg" alt="">'; }).join("") + '</div><div class="wrap"><img class="logo" src="' + IMG + 'logo.png" alt="Ramon Guia RJ"><h1>' + t("h1") + '</h1><p class="tagline">' + t("tagline") + '</p><a class="btn" href="' + wa(t("hiMsg")) + '">' + waIcon + ' (21) 96662-6398</a><div class="social"><a href="https://www.instagram.com/ramonguiarj/">' + t("insta") + '</a><a href="https://g.co/kgs/GFY3wLH">' + t("reviews") + "</a></div></div></header>" + extras() +
+      '<header class="hero">' + (D.heroVideo && matchMedia("(max-width:720px)").matches ? '<video class="hv" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="' + IMG + 'ramon-cristo.jpg"><source src="' + VCDN + D.heroVideo + '" type="video/mp4"></video>' : "") + '<div class="slides">' + D.heroSlides.map(function (x, i) { return '<img class="' + (i ? "" : "on") + '" ' + (i ? 'loading="lazy" ' : "") + 'src="' + IMG + x + '.jpg" alt="Passeio com Ramon Guia RJ no Rio de Janeiro">'; }).join("") + '</div><div class="wrap"><img class="logo" src="' + IMG + 'logo.png" alt="Ramon Guia RJ"><h1>' + t("h1") + '</h1><p class="tagline">' + t("tagline") + '</p><a class="btn" href="' + wa(t("hiMsg")) + '">' + waIcon + ' (21) 96662-6398</a><div class="social"><a href="https://www.instagram.com/ramonguiarj/">' + t("insta") + '</a><a href="https://www.tiktok.com/@ramonguirj">TikTok</a><a href="https://g.co/kgs/GFY3wLH">' + t("reviews") + "</a></div></div></header>" + extras() +
       '<section><div class="wrap"><h2>' + t("opts") + '</h2><p class="lead">' + t("optsLead") + '</p><div class="opts">' +
-      '<a class="opt" href="#catalogo" data-tab="passeios"><img loading="lazy" src="' + IMG + 'favela.jpg" alt=""><span>' + t("g_passeios") + "<small>" + t("optPasS") + "</small></span></a>" +
-      '<a class="opt" href="#catalogo" data-tab="pacotes"><img loading="lazy" src="' + IMG + 'umdia.jpg" alt=""><span>' + t("g_pacotes") + "<small>" + t("optPacS") + "</small></span></a>" +
-      '<a class="opt" href="#catalogo" data-tab="trilhas"><img loading="lazy" src="' + IMG + 'aventura.jpg" alt=""><span>' + t("optTr") + "<small>" + t("optTrS") + "</small></span></a>" +
-      '<a class="opt" href="' + P("shoot") + '"><img loading="lazy" src="' + IMG + 'ensaio.jpg" alt=""><span>' + t("optEn") + "<small>" + t("optEnS") + "</small></span></a>" +
-      '<a class="opt" href="' + P("transfer") + '"><img loading="lazy" src="' + IMG + (D.transferImg || "g-descubra-1") + '.jpg" alt=""><span>Transfer<small>' + t("optTrfS") + "</small></span></a>" +
+      '<a class="opt" href="#catalogo" data-tab="passeios"><img loading="lazy" src="' + IMG + 'favela.jpg" alt="' + t("g_passeios") + '"><span>' + t("g_passeios") + "<small>" + t("optPasS") + "</small></span></a>" +
+      '<a class="opt" href="#catalogo" data-tab="pacotes"><img loading="lazy" src="' + IMG + 'umdia.jpg" alt="' + t("g_pacotes") + '"><span>' + t("g_pacotes") + "<small>" + t("optPacS") + "</small></span></a>" +
+      '<a class="opt" href="#catalogo" data-tab="trilhas"><img loading="lazy" src="' + IMG + 'aventura.jpg" alt="' + t("optTr") + '"><span>' + t("optTr") + "<small>" + t("optTrS") + "</small></span></a>" +
+      '<a class="opt" href="' + P("shoot") + '"><img loading="lazy" src="' + IMG + 'ensaio.jpg" alt="' + t("optEn") + '"><span>' + t("optEn") + "<small>" + t("optEnS") + "</small></span></a>" +
+      '<a class="opt" href="' + P("transfer") + '"><img loading="lazy" src="' + IMG + (D.transferImg || "g-descubra-1") + '.jpg" alt="Transfer"><span>Transfer<small>' + t("optTrfS") + "</small></span></a>" +
       "</div></div></section>" +
       '<section class="how"><div class="wrap"><h2>' + t("how") + '</h2><div class="steps">' + t("howS").map(function (x, i) { return '<div class="step rv"><b>' + (i + 1) + "</b><h4>" + x + "</h4><p>" + t("howD")[i] + "</p></div>"; }).join("") + "</div></div></section>" +
       compareSection() + combosSection() +
@@ -294,10 +294,10 @@
       '<section id="catalogo"><div class="wrap"><h2>' + t("catalog") + '</h2><p class="lead">' + t("catalogLead") + '</p><div class="tabs">' + tabs + '</div><div class="grid-t">' + cards + "</div>" +
       '<div class="pay">' + t("pay") + "<br><br>" + t("payNote") + '</div><p class="pdfs">' + t("pdfs") + ' <a href="/tour-camera">' + L(D.cats.camera) + '</a> · <a href="/tour-celular">' + L(D.cats.celular) + '</a> · <a href="/trilhas-celular">' + L(D.cats.trilhas) + "</a></p></div></section>" +
       baSection() +
-      '<section class="mq"><div class="wrap"><h2>' + t("moments") + '</h2></div><div class="track">' + (function () { var a = ["g-premium-1", "g-dmarta-2", "g-telegrafo-2", "g-cristo-2", "g-selaron-1", "g-arraial-1", "g-bonita-3", "g-jb-2", "g-angra-2", "g-doisirmaos-1", "g-pao-2", "g-gavea-2"]; return a.concat(a).map(function (x) { return '<img loading="lazy" src="' + IMG + x + '.jpg" alt="">'; }).join(""); })() + "</div></section>" +
+      '<section class="mq"><div class="wrap"><h2>' + t("moments") + '</h2></div><div class="track">' + (function () { var a = ["g-premium-1", "g-dmarta-2", "g-telegrafo-2", "g-cristo-2", "g-selaron-1", "g-arraial-1", "g-bonita-3", "g-jb-2", "g-angra-2", "g-doisirmaos-1", "g-pao-2", "g-gavea-2"]; return a.concat(a).map(function (x) { return '<img loading="lazy" src="' + IMG + x + '.jpg" alt="' + t("moments") + '">'; }).join(""); })() + "</div></section>" +
       '<section class="about"><div class="wrap grid"><div class="pic">' + (function () { var p = D.aboutPhotos || ["ramon"]; return '<div class="car" data-car>' + p.map(function (x) { return '<img loading="lazy" src="' + IMG + x + '.jpg" alt="Ramon Viana">'; }).join("") + "</div>" + (p.length > 1 ? '<div class="dots">' + p.map(function (_, i) { return "<i" + (i ? "" : ' class="on"') + "></i>"; }).join("") + "</div>" : ""); })() + '</div><div><h2>' + t("aboutT") + "</h2><p>" + t("about1") + "</p><p>" + t("about2") + '</p><div class="safe"><b>' + t("safeT") + "</b><p>" + t("safeD") + '</p><p class="cad">' + t("cad") + "<br>" + t("safeN") + ': Ramon Viana Barbosa Moura</p><p class="cad">' + t("safeV") + '</p><a class="btn ghost sm" href="https://cadastur.turismo.gov.br/" target="_blank" rel="noopener">' + t("safeB") + " ↗</a></div></div></div></section>" +
       reviewsSection() + faqSection() +
-      '<footer><img src="' + IMG + 'logo.png" alt=""><p>Ramon Guia RJ · Rio de Janeiro<br><a href="https://www.instagram.com/ramonguiarj/">@ramonguiarj</a> · <a href="' + wa(t("hiMsg")) + '">(21) 96662-6398</a></p><nav class="flinks">' + D.tours.filter(function (x, i, a) { return a.map(function (y) { return y.name; }).indexOf(x.name) === i; }).map(function (x) { return '<a href="' + tourUrl(x.name) + '">' + esc(x.name) + "</a>"; }).join("") + '<a href="' + P("shoot") + '">' + t("optEn") + '</a><a href="' + P("transfer") + '">Transfer</a></nav></footer>' +
+      '<footer><img src="' + IMG + 'logo.png" alt=""><p>Ramon Guia RJ · Rio de Janeiro<br><a href="https://www.instagram.com/ramonguiarj/">Instagram @ramonguiarj</a> · <a href="https://www.tiktok.com/@ramonguirj">TikTok @ramonguirj</a> · <a href="' + wa(t("hiMsg")) + '">(21) 96662-6398</a></p><nav class="flinks">' + D.tours.filter(function (x, i, a) { return a.map(function (y) { return y.name; }).indexOf(x.name) === i; }).map(function (x) { return '<a href="' + tourUrl(x.name) + '">' + esc(x.name) + "</a>"; }).join("") + '<a href="' + P("shoot") + '">' + t("optEn") + '</a><a href="' + P("transfer") + '">Transfer</a></nav></footer>' +
       '<div class="sbar"><a class="btn" href="#catalogo">' + t("seeTours") + '</a><a class="btn wa" href="' + wa(t("hiMsg")) + '">' + waIcon + ' WhatsApp</a></div>' +
       '<a class="wa-float" href="' + wa(t("hiMsg")) + '" aria-label="WhatsApp">' + waIcon.replace(/22/g, "30") + "</a>" +
       '<div class="modal" id="m"><div class="sheet" id="sheet"></div></div>';
@@ -324,7 +324,7 @@
   function combosSection() {
     var c = D.combos || []; if (!c.length) return "";
     return '<section><div class="wrap"><h2>' + t("combosT") + '</h2><div class="grid-t">' + c.map(function (x, i) {
-      return '<article class="tc rv"><div class="ph"><img loading="lazy" src="' + IMG + x.img + '.jpg" alt=""><div class="pt"><b>' + money(x.price) + "</b> " + t("perPerson") + '</div></div><div class="bd"><h3>' + esc(L(x.name)) + "</h3><ul>" + x.ids.map(function (id) { return "<li>" + esc(byId(id).name) + "</li>"; }).join("") + '</ul><div class="row"><button class="btn sm" data-combo="' + i + '">' + t("book") + "</button></div></div></article>";
+      return '<article class="tc rv"><div class="ph"><img loading="lazy" src="' + IMG + x.img + '.jpg" alt="' + esc(L(x.name)) + '"><div class="pt"><b>' + money(x.price) + "</b> " + t("perPerson") + '</div></div><div class="bd"><h3>' + esc(L(x.name)) + "</h3><ul>" + x.ids.map(function (id) { return "<li>" + esc(byId(id).name) + "</li>"; }).join("") + '</ul><div class="row"><button class="btn sm" data-combo="' + i + '">' + t("book") + "</button></div></div></article>";
     }).join("") + "</div></div></section>";
   }
   function baSection() {
