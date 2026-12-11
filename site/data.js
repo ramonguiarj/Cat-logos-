@@ -17,7 +17,7 @@ window.RG_DATA = {
       rows: [["1", 599.90, null], ["2-3", 539.90, 399.90], ["4-6", 489.90, 349.90]] },
     { id: "umdia", cat: "camera", gal: "umdia", name: "Um dia no Rio", img: "t-umdia2",
       sub: { pt: "Monte seu tour com 2 pontos pelo Rio", en: "Build your tour with 2 spots in Rio", es: "Arma tu tour con 2 puntos en Río" },
-      inc: ["transfer", "breakfast", "briefing", "cristoVan", "planning", "guide", "camPhotos", "iphoneVideo", "edited"],
+      inc: ["transfer", "briefing", "cristoVan", "planning", "guide", "camPhotos", "iphoneVideo", "edited"],
       spots: true,
       rows: [["1", 499.90, null], ["2-3", 479.90, 349.90], ["4-6", 449.90, 299.90]] },
     { id: "dmarta", cat: "camera", gal: "dmarta", name: "Mirante Dona Marta", img: "dmarta",
@@ -49,7 +49,7 @@ window.RG_DATA = {
       inc: ["guidePhoto", "hotelTransfer", "photosVideos"], note: "weather",
       variants: [
         { label: { pt: "Lancha exclusiva", en: "Private boat", es: "Lancha exclusiva" },
-          rows: [["1", null, null], ["2", 1449.90, null], ["3", 1049.90, null], ["4+", 775.90, null]] },
+          rows: [["1", null, null], ["2", 1449.90, null], ["3", 1049.90, null], ["4+", 799.80, null]] },
         { label: { pt: "Lancha compartilhada", en: "Shared boat", es: "Lancha compartida" },
           rows: [["1", null, null], ["2", 949.90, null], ["3", 799.90, null], ["4+", 629.90, null]] }
       ] },
@@ -65,7 +65,7 @@ window.RG_DATA = {
       rows: [["1", 499.90, null], ["2-3", 449.90, 249.90], ["4-6", 399.90, 199.90]] },
     { id: "umdia-cel", cat: "celular", gal: "umdia-cel", name: "Um dia no Rio", img: "t-umdia2",
       sub: { pt: "Monte seu tour com 2 pontos pelo Rio", en: "Build your tour with 2 spots in Rio", es: "Arma tu tour con 2 puntos en Río" },
-      inc: ["transfer", "breakfast", "cristoVan", "guide", "iphonePhotos", "iphoneVideo"], spots: true,
+      inc: ["transfer", "cristoVan", "guide", "iphonePhotos", "iphoneVideo"], spots: true,
       rows: [["1", 399.80, null], ["2-3", 349.80, 149.90], ["4-6", 299.80, 119.90]] },
     { id: "dmarta-cel", cat: "celular", gal: "dmarta-cel", name: "Mirante Dona Marta", img: "t-dmarta2",
       sub: { pt: "Nascer do sol", en: "Sunrise", es: "Amanecer" },
@@ -73,7 +73,7 @@ window.RG_DATA = {
       rows: [["1", 299.90, null], ["2-3", 249.90, 129.90], ["4-6", 199.90, 129.90]] },
     { id: "lage-cel", cat: "celular", gal: "lage-cel", name: "Parque Lage", img: "t-jb",
       inc: ["guide", "photosVideos", "transfer"],
-      rows: [["1", 349.90, null], ["2-3", 279.90, 179.90], ["4-6", 229.90, 129.90]] },
+      rows: [["1", 299.90, null], ["2-3", 249.90, 129.90], ["4-6", 199.90, 129.90]] },
     { id: "pao-cel", cat: "celular", gal: "pao-cel", name: "Pão de Açúcar", img: "t-pao",
       inc: ["guide", "photosVideos", "transfer"], note: "bondinho",
       rows: [["1", 299.90, null], ["2-3", 249.90, 129.90], ["4-6", 199.90, 99.90]] },
@@ -94,7 +94,7 @@ window.RG_DATA = {
       rows: [["1", 249.90, null], ["2-3", 229.90, 179.90], ["4-6", 199.90, 129.90]] },
     { id: "rocinha-cel", cat: "celular", gal: "rocinha-cel", name: "Favela Tour Rocinha", img: "t-rocinha",
       inc: ["guide", "photosVideos"],
-      rows: [["1", 249.90, null], ["2-3", 249.90, 179.90], ["4", 249.90, 129.90]] },
+      rows: [["1", 249.90, null], ["2-3", 229.90, 179.90], ["4-6", 249.90, 129.90]] },
 
     // ---------- TRILHAS ----------
     { id: "doisirmaos", cat: "trilhas", gal: "doisirmaos", name: "Morro Dois Irmãos", img: "doisirmaos",
@@ -153,7 +153,7 @@ window.RG_DATA = {
   featured: [
     { ids: ["umdia", "umdia-cel", "premium", "essencial"], gal: "umdia", name: "Um dia no Rio", img: "umdia",
       sub: { pt: "Monte seu tour: escolha 2 ou 3 pontos para curtir o seu dia!", en: "Build your tour: pick 2 or 3 spots for your day!", es: "Arma tu tour: elige 2 o 3 puntos para tu día!" },
-      inc: ["breakfast", "proMedia", "transfer", "cristoVan"], open: "umdia" },
+      inc: ["proMedia", "transfer", "cristoVan"], open: "umdia" },
     { ids: ["dmarta", "dmarta-cel"], gal: "dmarta", name: "Mirante Dona Marta", img: "dmarta",
       sub: { pt: "Nascer do sol", en: "Sunrise", es: "Amanecer" },
       inc: ["proMedia", "transfer"], open: "dmarta" },
