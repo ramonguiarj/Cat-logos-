@@ -186,5 +186,8 @@ simplePage("transfer");
 const today = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(path.join(OUT, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls.map(u => "<url><loc>" + SITE + u + "</loc><lastmod>" + today + "</lastmod></url>").join("\n") + "\n</urlset>\n");
 fs.writeFileSync(path.join(OUT, "robots.txt"), "User-agent: *\nAllow: /\n\nSitemap: " + SITE + "/sitemap.xml\n");
+// app.js e data.js da mesma versão (arquivos no out/ têm prioridade sobre os rewrites do vercel.json)
+fs.writeFileSync(path.join(OUT, "app.js"), appJs);
+fs.writeFileSync(path.join(OUT, "data.js"), dataJs);
 console.log("ok", urls.length, "páginas");
 process.exit(0);
