@@ -45,7 +45,7 @@ const business = {
   address: { "@type": "PostalAddress", addressLocality: "Rio de Janeiro", addressRegion: "RJ", addressCountry: "BR" },
   areaServed: "Rio de Janeiro", availableLanguage: ["Portuguese", "English", "Spanish"],
   founder: { "@type": "Person", name: "Ramon Viana", jobTitle: "Guia de turismo e fotógrafo" },
-  sameAs: ["https://www.instagram.com/ramonguiarj/", "https://www.tiktok.com/@ramonguirj", "https://g.co/kgs/GFY3wLH"]
+  sameAs: ["https://www.instagram.com/ramonguiarj/", "https://www.tiktok.com/@ramonguiarj", "https://g.co/kgs/GFY3wLH"]
 };
 const provider = { "@type": "TravelAgency", "@id": SITE + "/#empresa", name: "Ramon Guia RJ", url: SITE, telephone: "+55 21 96662-6398" };
 
@@ -99,7 +99,7 @@ function footer(lang, msg) {
   const L = C.ui[lang];
   const links = Object.keys(groups).map(k => '<a href="' + PATHS[lang].tour + k + '/">' + esc(name(k, lang)) + "</a>").join("") +
     '<a href="' + PATHS[lang].shoot + '">' + esc(C.shoot[lang].short) + '</a><a href="' + PATHS[lang].transfer + '">Transfer</a>';
-  return '<footer><img src="/img/logo.png" alt=""><p>Ramon Guia RJ · Rio de Janeiro<br><a href="https://www.instagram.com/ramonguiarj/">Instagram @ramonguiarj</a> · <a href="https://www.tiktok.com/@ramonguirj">TikTok @ramonguirj</a> · <a href="' + esc(wa(L.hi)) + '">(21) 96662-6398</a></p><nav class="flinks">' + links + "</nav></footer>" +
+  return '<footer><img src="/img/logo.png" alt=""><p>Ramon Guia RJ · Rio de Janeiro<br><a href="https://www.instagram.com/ramonguiarj/">Instagram @ramonguiarj</a> · <a href="https://www.tiktok.com/@ramonguiarj">TikTok @ramonguiarj</a> · <a href="' + esc(wa(L.hi)) + '">(21) 96662-6398</a></p><nav class="flinks">' + links + "</nav></footer>" +
     '<div class="sbar"><a class="btn" href="' + PATHS[lang].home + '#catalogo">' + L.seeTours + '</a><a class="btn wa" href="' + esc(wa(msg)) + '">' + waIcon + " WhatsApp</a></div>";
 }
 const crumbs = (lang, label, url) => ({ "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: C.ui[lang].home, item: SITE + PATHS[lang].home }, { "@type": "ListItem", position: 2, name: label, item: url }] });
