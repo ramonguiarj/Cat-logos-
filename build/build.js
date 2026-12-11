@@ -54,7 +54,7 @@ function page({ lang, title, desc, canonical, image, head, body, scripts }) {
   return '<!DOCTYPE html><html lang="' + HTML_LANG[lang] + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n' +
     "<title>" + esc(title) + '</title>\n<meta name="description" content="' + esc(desc) + '">\n<link rel="canonical" href="' + canonical + '">' +
     '<meta property="og:type" content="website"><meta property="og:site_name" content="Ramon Guia RJ"><meta property="og:title" content="' + esc(title) + '"><meta property="og:description" content="' + esc(desc) + '"><meta property="og:url" content="' + canonical + '"><meta property="og:image" content="' + image + '"><meta property="og:locale" content="' + LOCALE[lang] + '"><meta name="twitter:card" content="summary_large_image">\n' +
-    '<meta name="theme-color" content="#0a2620"><link rel="icon" href="/img/logo.png"><link rel="apple-touch-icon" href="/img/logo.png"><link rel="stylesheet" href="/app.css">\n' + (head || "") +
+    '<meta name="theme-color" content="#0a2620"><link rel="icon" href="/img/logo.png"><link rel="apple-touch-icon" href="/img/logo.png"><link rel="stylesheet" href="/app.css"><style>.hero h1 .kw{display:block;font-size:15px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-style:normal;color:var(--lime,#9bff1f);margin-bottom:10px;line-height:1.3}</style>\n' + (head || "") +
     "</head><body>" + body + (scripts || "") + '<script defer src="/_vercel/insights/script.js"></script></body></html>\n';
 }
 function write(p, html) { const dir = path.join(OUT, p); fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(path.join(dir, "index.html"), html); }
