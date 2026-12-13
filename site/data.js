@@ -94,7 +94,7 @@ window.RG_DATA = {
       rows: [["1", 249.90, null], ["2-3", 229.90, 179.90], ["4-6", 199.90, 129.90]] },
     { id: "rocinha-cel", cat: "celular", gal: "rocinha-cel", name: "Favela Tour Rocinha", img: "t-rocinha",
       inc: ["guide", "photosVideos"],
-      rows: [["1", 249.90, null], ["2-3", 229.90, 179.90], ["4-6", 249.90, 129.90]] },
+      rows: [["1", 249.90, null], ["2-3", 249.90, 179.90], ["4-6", 249.90, 129.90]] },
 
     // ---------- TRILHAS ----------
     { id: "doisirmaos", cat: "trilhas", gal: "doisirmaos", name: "Morro Dois Irmãos", img: "doisirmaos",
