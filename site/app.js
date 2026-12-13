@@ -20,7 +20,7 @@
         ["Como faço para reservar?", "Envie o pedido pelo WhatsApp e confirme com 40% de sinal no Pix (ou pagamento integral). O restante é pago no dia. Você recebe o voucher por e-mail."],
         ["Qual é a política de cancelamento?", "Mais de 30 dias antes: 90% de reembolso. De 21 a 30 dias: 50%. De 7 a 21 dias: 30%. Menos de 7 dias ou não comparecimento: sem reembolso. Remarcação sujeita à disponibilidade."],
         ["Quantas fotos eu recebo?", "Não há um número fixo: depende da luz e das condições do dia (não é um ensaio fotográfico). As fotos são entregues editadas, sem arquivos RAW, em até 7 dias úteis, com link de download disponível por 3 dias."],
-        ["Os ingressos estão inclusos?", "Só o do Cristo Redentor (de van), nos passeios em que isso aparece. Os outros ingressos são comprados à parte, no horário que eu indicar."],
+        ["Os ingressos estão inclusos?", "Só o do Cristo Redentor (de van), nos passeios em que isso aparece. O do bondinho do Pão de Açúcar não está incluso em nenhum roteiro. Os outros ingressos são comprados à parte, no horário que eu indicar."],
         ["Vocês buscam no hotel?", "Sim, nos passeios com transporte, para hospedagem no Centro ou na Zona Sul. Para bairros mais distantes, consulte o valor."],
         ["Quem conduz o passeio?", "Eu ou outro profissional qualificado da minha equipe, mantendo o mesmo padrão."],
         ["E se eu me atrasar?", "Há 15 minutos de tolerância. Depois disso, o passeio pode ser reduzido ou cancelado sem reembolso."],
@@ -51,9 +51,9 @@
       waHi: "Olá Ramon! Quero reservar:", waTour: "Passeio", waDate: "Data", waPeople: "Pessoas", waAd: "adulto(s)", waKid: "criança(s)/idoso(s)", waHotel: "Hospedagem", waEst: "Estimativa vista no site", waObs: "Obs.", waName: "Nome",
       ensaioMsg: "Olá Ramon! Quero saber sobre os ensaios fotográficos.", hiMsg: "Olá Ramon! Quero saber mais sobre os passeios.",
       trfNote: "Transporte incluso só para hotéis no Centro e na Zona Sul. Em bairros mais distantes o valor muda: consulte a disponibilidade.",
-      notes: { bondinho: "Ingresso do bondinho à parte (promo Brasil R$155 · meia R$97 · estrangeiros R$194).", ticketApart: "Ingresso à parte.", weather: "O roteiro pode mudar por condições do tempo, para a segurança de todos.", cristoNotIncluded: "Não incluso: ingresso do Cristo (van R$87, meia R$60; trem R$134, meia R$107 — confira o site oficial)." },
+      notes: { bondinho: "Ingresso do bondinho não incluso: estrangeiros R$210 · promoção para brasileiros R$165 · meia (estudantes e idosos) R$105.", ticketApart: "Ingresso à parte.", weather: "O roteiro pode mudar por condições do tempo, para a segurança de todos.", cristoNotIncluded: "Não incluso: ingresso do Cristo (van R$87, meia R$60; trem R$134, meia R$107 — confira o site oficial)." },
       extras: { rappel: "Adicional de rapel: + R$50 por pessoa", transport100: "Transporte: + R$100 por pessoa" },
-      spots: "Pontos à escolha: Cristo Redentor, Escadaria Selarón, Museu do Amanhã, Mirante Dona Marta, Jardim Botânico, Bondinho Pão de Açúcar, AquaRio e Maracanã."
+      spots: "Pontos à escolha: Cristo Redentor, Escadaria Selarón, Museu do Amanhã, Mirante Dona Marta, Jardim Botânico, Bondinho Pão de Açúcar (ingresso não incluso), AquaRio e Maracanã."
     },
     en: {
       vCam: "📷 Camera", vCel: "📱 Phone", g_passeios: "Tours", g_pacotes: "Packages", g_trilhas: "Hikes", optPasS: "One attraction, camera or phone photos", optPacS: "Several spots in one day", how: "How it works", howS: ["Pick your tour", "Send your request on WhatsApp", "Secure it with a 40% Pix deposit", "Get your voucher and enjoy Rio"],
@@ -70,7 +70,7 @@
         ["How do I book?", "Send your request on WhatsApp and confirm with a 40% Pix deposit (or full payment). The rest is paid on the day. You get a voucher by email."],
         ["What is the cancellation policy?", "More than 30 days before: 90% refund. 21–30 days: 50%. 7–21 days: 30%. Less than 7 days or no-show: no refund. Rescheduling subject to availability."],
         ["How many photos do I get?", "There's no fixed number — it depends on light and conditions (it's not a photo shoot). Photos are delivered edited, no RAW files, within 7 business days, with a download link valid for 3 days."],
-        ["Are tickets included?", "Only Christ the Redeemer (by van), on tours that say so. Other tickets are bought separately, at the time I indicate."],
+        ["Are tickets included?", "Only Christ the Redeemer (by van), on tours that say so. The Sugarloaf cable car ticket is not included in any tour. Other tickets are bought separately, at the time I indicate."],
         ["Do you pick up at the hotel?", "Yes, on tours with transport, for stays Downtown or in the South Zone. Farther areas on request."],
         ["Who leads the tour?", "Me or another qualified professional from my team, with the same standard."],
         ["What if I'm late?", "There's a 15-minute tolerance. After that the tour may be shortened or cancelled without refund."],
@@ -101,9 +101,9 @@
       waHi: "Hi Ramon! I'd like to book:", waTour: "Tour", waDate: "Date", waPeople: "People", waAd: "adult(s)", waKid: "child(ren)/senior(s)", waHotel: "Staying at", waEst: "Estimate seen on the website", waObs: "Notes", waName: "Name",
       ensaioMsg: "Hi Ramon! I'd like to know about photo shoots.", hiMsg: "Hi Ramon! I'd like to know more about your tours.",
       trfNote: "Transport included only for hotels Downtown and in the South Zone. Farther neighborhoods cost more: please check availability.",
-      notes: { bondinho: "Sugarloaf cable car ticket not included (foreigners R$194).", ticketApart: "Entrance ticket not included.", weather: "Itinerary may change due to weather, for everyone's safety.", cristoNotIncluded: "Not included: Christ the Redeemer ticket (van R$87; train R$134 — check the official website)." },
+      notes: { bondinho: "Sugarloaf cable car ticket not included (foreigners R$210).", ticketApart: "Entrance ticket not included.", weather: "Itinerary may change due to weather, for everyone's safety.", cristoNotIncluded: "Not included: Christ the Redeemer ticket (van R$87; train R$134 — check the official website)." },
       extras: { rappel: "Rappel add-on: + R$50 per person", transport100: "Transport: + R$100 per person" },
-      spots: "Spots to choose from: Christ the Redeemer, Selarón Steps, Museum of Tomorrow, Dona Marta lookout, Botanical Garden, Sugarloaf cable car, AquaRio and Maracanã."
+      spots: "Spots to choose from: Christ the Redeemer, Selarón Steps, Museum of Tomorrow, Dona Marta lookout, Botanical Garden, Sugarloaf cable car (ticket not included), AquaRio and Maracanã."
     },
     es: {
       vCam: "📷 Cámara", vCel: "📱 Celular", g_passeios: "Paseos", g_pacotes: "Paquetes", g_trilhas: "Senderos", optPasS: "Un punto turístico, cámara o celular", optPacS: "Varios puntos en un día", how: "Cómo funciona", howS: ["Elige el paseo", "Envía el pedido por WhatsApp", "Asegura con 40% de seña por Pix", "Recibe el voucher y disfruta Río"],
@@ -120,7 +120,7 @@
         ["¿Cómo reservo?", "Envía el pedido por WhatsApp y confirma con una seña del 40% por Pix (o pago total). El resto se paga el día. Recibes el voucher por e-mail."],
         ["¿Cuál es la política de cancelación?", "Más de 30 días antes: 90% de reembolso. De 21 a 30 días: 50%. De 7 a 21 días: 30%. Menos de 7 días o no presentarse: sin reembolso. Reprogramación sujeta a disponibilidad."],
         ["¿Cuántas fotos recibo?", "No hay un número fijo: depende de la luz y las condiciones del día (no es una sesión de fotos). Se entregan editadas, sin RAW, en hasta 7 días hábiles, con enlace de descarga por 3 días."],
-        ["¿Las entradas están incluidas?", "Solo la del Cristo Redentor (en van), en los paseos que lo indican. Las demás se compran aparte, en el horario que yo indique."],
+        ["¿Las entradas están incluidas?", "Solo la del Cristo Redentor (en van), en los paseos que lo indican. La del teleférico Pan de Azúcar no está incluida en ningún paseo. Las demás se compran aparte, en el horario que yo indique."],
         ["¿Me buscan en el hotel?", "Sí, en los paseos con transporte, para alojamiento en el Centro o la Zona Sur. Barrios más lejanos, consultar."],
         ["¿Quién guía el paseo?", "Yo u otro profesional calificado de mi equipo, con el mismo estándar."],
         ["¿Y si llego tarde?", "Hay 15 minutos de tolerancia. Después, el paseo puede acortarse o cancelarse sin reembolso."],
@@ -151,9 +151,9 @@
       waHi: "¡Hola Ramon! Quiero reservar:", waTour: "Paseo", waDate: "Fecha", waPeople: "Personas", waAd: "adulto(s)", waKid: "niño(s)/mayor(es)", waHotel: "Alojamiento", waEst: "Estimación vista en el sitio", waObs: "Obs.", waName: "Nombre",
       ensaioMsg: "¡Hola Ramon! Quiero saber sobre las sesiones de fotos.", hiMsg: "¡Hola Ramon! Quiero saber más sobre los paseos.",
       trfNote: "Transporte incluido solo para hoteles en el Centro y la Zona Sur. En barrios más lejanos el precio cambia: consulta la disponibilidad.",
-      notes: { bondinho: "Entrada del teleférico Pan de Azúcar aparte (extranjeros R$194).", ticketApart: "Entrada aparte.", weather: "El itinerario puede cambiar por el clima, por la seguridad de todos.", cristoNotIncluded: "No incluido: entrada al Cristo (van R$87; tren R$134 — consulta el sitio oficial)." },
+      notes: { bondinho: "Entrada del teleférico Pan de Azúcar no incluida (extranjeros R$210).", ticketApart: "Entrada aparte.", weather: "El itinerario puede cambiar por el clima, por la seguridad de todos.", cristoNotIncluded: "No incluido: entrada al Cristo (van R$87; tren R$134 — consulta el sitio oficial)." },
       extras: { rappel: "Adicional de rapel: + R$50 por persona", transport100: "Transporte: + R$100 por persona" },
-      spots: "Puntos a elegir: Cristo Redentor, Escalera Selarón, Museo del Mañana, Mirador Dona Marta, Jardín Botánico, Teleférico Pan de Azúcar, AquaRio y Maracanã."
+      spots: "Puntos a elegir: Cristo Redentor, Escalera Selarón, Museo del Mañana, Mirador Dona Marta, Jardín Botánico, Teleférico Pan de Azúcar (entrada no incluida), AquaRio y Maracanã."
     }
   };
   var INC = {
