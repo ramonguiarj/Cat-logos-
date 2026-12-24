@@ -108,19 +108,19 @@ window.RG_DATA = {
               en: "Meet at Point da Meire (Estrada Sorimã 936, Barra) · 7:30 am · 7.5 km round trip · ~6 h hike · moderate-plus with scrambling · ~8 h tour. Not recommended for people who don't exercise.",
               es: "Encuentro en Point da Meire (Estrada Sorimã 936, Barra) · 07:30 · 7,5 km ida y vuelta · ~6 h de sendero · moderado+ con escalada · paseo de ~8 h. No recomendado para quien no hace actividad física." },
       inc: ["guide", "insurance", "firstAid", "photoCoverage"],
-      rows: [["1", 249.90, null], ["2-3", 229.90, null], ["4-6", 199.90, null]] },
+      rows: [["1", 249.90, null], ["2-3", 249.90, null], ["4-6", 249.90, null]] },
     { id: "telegrafo", cat: "trilhas", gal: "telegrafo", name: "Pedra do Telégrafo", img: "t-telegrafo",
       info: { pt: "Guaratiba (em frente à Escola Municipal Ana Nery) · nascer do sol (a combinar) ou 07:30 · 1,5 km (ida) · ~60 min de trilha · leve superior · passeio de ~3 h",
               en: "Guaratiba (in front of Ana Nery school) · sunrise (to arrange) or 7:30 am · 1.5 km one way · ~60 min hike · easy-plus · ~3 h tour",
               es: "Guaratiba (frente a la Escuela Ana Nery) · amanecer (a coordinar) o 07:30 · 1,5 km (ida) · ~60 min · fácil+ · paseo de ~3 h" },
       inc: ["guide", "insurance", "firstAid", "safetyGear", "photoCoverage"], extra: "transport100",
-      rows: [["1", 249.90, null], ["2-3", 229.90, null], ["4-6", 199.90, null]] },
+      rows: [["1", 249.90, null], ["2-3", 249.90, null], ["4-6", 249.90, null]] },
     { id: "bonita", cat: "trilhas", gal: "bonita", name: "Pedra Bonita", img: "t-bonita",
       info: { pt: "Estrada da Pedra Bonita, 755 – São Conrado · 07:30 · 2,5 km (ida e volta) · ~90 min de trilha · leve superior · passeio de ~3 h",
               en: "Estrada da Pedra Bonita, 755 – São Conrado · 7:30 am · 2.5 km round trip · ~90 min hike · easy-plus · ~3 h tour",
               es: "Estrada da Pedra Bonita, 755 – São Conrado · 07:30 · 2,5 km ida y vuelta · ~90 min · fácil+ · paseo de ~3 h" },
       inc: ["guide", "insurance", "firstAid", "safetyGear", "photoCoverage"], extra: "rappel",
-      rows: [["1", 249.90, null], ["2-3", 189.90, null], ["4-6", 149.90, null]] }
+      rows: [["1", 249.90, null], ["2-3", 249.90, null], ["4-6", 249.90, null]] }
   ],
 
   // ===== Seções que aparecem sozinhas quando tiverem conteúdo =====
