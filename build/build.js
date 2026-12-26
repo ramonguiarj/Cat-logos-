@@ -182,6 +182,9 @@ function simplePage(kind) {
 simplePage("shoot");
 simplePage("transfer");
 
+// ---------- página de links do chaveiro NFC ----------
+if (C.linksPage) write("/links/", C.linksPage);
+
 // ---------- sitemap e robots ----------
 const today = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(path.join(OUT, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls.map(u => "<url><loc>" + SITE + u + "</loc><lastmod>" + today + "</lastmod></url>").join("\n") + "\n</urlset>\n");

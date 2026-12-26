@@ -97,3 +97,190 @@ module.exports = {
       note: "Indica la cantidad y el tamaño de las maletas al reservar.", msg: "¡Hola Ramon! Quiero un traslado.\nRecorrido (ej.: Galeão → hotel): \nFecha y hora del vuelo: \nNúmero de vuelo: \nPersonas: \nEquipaje (cantidad y tamaño): \nHotel: " }
   }
 };
+
+// Página de links do chaveiro NFC (ramonguiarj.com/links)
+module.exports.linksPage = String.raw`<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ramon Guia RJ · Links</title>
+<meta name="claude:search" content="Página de links do Ramon Guia RJ, guia de turismo e fotógrafo no Rio de Janeiro. O visitante toca em botões para abrir o site, o Instagram, deixar uma avaliação no Google, ver a chave Pix e outros atalhos. Visual verde-escuro com destaque verde-limão, foto no Cristo Redentor no topo, como um link na bio ou cartão digital.">
+<meta name="theme-color" content="#0a2620">
+<meta name="description" content="Site, Instagram, avaliações no Google, Pix e contato do Ramon Guia RJ, guia de turismo e fotógrafo no Rio.">
+<link rel="canonical" href="https://ramonguiarj.com/links/">
+<meta property="og:title" content="Ramon Guia RJ · Links"><meta property="og:image" content="https://ramonguiarj.com/img/ramon-cristo.jpg"><link rel="apple-touch-icon" href="/img/logo.png">
+<link rel="icon" href="/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a2620;--bg2:#0f332b;--card:#123a31;--line:#1f5446;--cream:#f2ecd6;--lime:#9bff1f;--muted:#b9c7bd;--ink:#06241c}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--cream);font:16px/1.5 Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+.page{max-width:480px;margin:0 auto;min-height:100vh;display:flex;flex-direction:column}
+.preview{background:var(--cream);color:var(--ink);font-size:14px;font-weight:600;padding:12px 16px;line-height:1.4}
+.hero{position:relative;height:46vh;min-height:330px;max-height:470px;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 62%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,38,32,0) 35%,rgba(10,38,32,.7) 72%,var(--bg) 100%)}
+.lang{position:absolute;top:14px;right:14px;z-index:2;display:flex;gap:2px;background:rgba(6,36,28,.72);backdrop-filter:blur(6px);padding:4px;border-radius:999px}
+.lang button{background:none;border:0;font-size:13px;font-weight:700;padding:8px 11px;border-radius:999px;min-height:36px}
+.lang button.on{background:var(--cream);color:var(--ink)}
+.id{position:relative;z-index:1;margin-top:-118px;padding:0 20px;text-align:center}
+.id img{width:132px;margin:0 auto 6px}
+h1{font-size:32px;line-height:1.05;margin:0 0 6px;font-weight:800}
+.tag{margin:0;color:var(--muted);font-size:15px}
+.links{padding:24px 18px 8px;display:grid;gap:12px}
+.l{display:flex;align-items:center;gap:14px;width:100%;min-height:60px;padding:10px 18px 10px 12px;border-radius:18px;background:var(--card);border:1px solid var(--line);text-align:left;font-weight:700;font-size:16px;transition:transform .15s,border-color .15s}
+.l:active{transform:scale(.98)}
+.l:hover,.l:focus-visible{border-color:var(--cream);outline:none}
+.l .ic{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--bg2);color:var(--lime)}
+.l .ic svg{width:22px;height:22px}
+.l .tx{flex:1}
+.l small{display:block;font-weight:500;font-size:13px;color:var(--muted);margin-top:1px}
+.l.main{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.l.main .ic{background:var(--ink);color:var(--lime)}
+.l.main small{color:#4d5f55}
+.opt{font-size:11px;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 8px;flex:none}
+.sec{margin:14px 4px 0;font-size:14px;font-weight:700;color:var(--muted)}
+footer{margin-top:auto;padding:28px 20px 34px;text-align:center;color:var(--muted);font-size:13px}
+footer b{color:var(--cream)}
+.sheet{position:fixed;inset:0;z-index:10;display:none;align-items:flex-end;justify-content:center;background:rgba(3,18,14,.66)}
+.sheet.open{display:flex}
+.box{width:100%;max-width:480px;max-height:92vh;overflow-y:auto;background:var(--bg2);border-radius:24px 24px 0 0;padding:22px 20px 28px;border-top:3px solid var(--cream)}
+.box h2{margin:0 0 4px;font-size:22px}
+.box p{margin:0 0 14px;color:var(--muted);font-size:14px}
+.key{background:var(--bg);border:1px dashed var(--cream);border-radius:14px;padding:14px;font-weight:700;font-size:17px;overflow-wrap:anywhere;text-align:center}
+.who{font-size:14px;color:var(--muted);text-align:center;margin:8px 0 16px}
+.qr{width:170px;height:170px;margin:0 auto 12px;border-radius:12px;background:#fff;padding:6px}
+.col{display:grid;gap:10px}
+.btn{min-height:50px;border-radius:999px;border:0;font-weight:800;background:var(--cream);color:var(--ink)}
+.btn.g{background:none;border:2px solid var(--line);color:var(--cream)}
+.ok{text-align:center;font-size:14px;color:var(--cream);min-height:21px;margin-top:10px}
+@media(prefers-reduced-motion:reduce){.l{transition:none}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="preview" id="preview">Prévia para você escolher. Os 4 botões creme são os que você pediu. Os marcados "opcional" você escolhe se ficam.</div>
+  <header class="hero">
+    <img src="/img/ramon-cristo.jpg" alt="Ramon com a câmera em frente ao Cristo Redentor">
+    <div class="lang" id="lang"><button data-l="pt">PT</button><button data-l="en">EN</button><button data-l="es">ES</button></div>
+  </header>
+  <div class="id">
+    <img src="/img/logo.png" alt="Ramon Guia RJ">
+    <h1>Ramon Guia RJ</h1>
+    <p class="tag" id="tag"></p>
+  </div>
+  <nav class="links" id="links"></nav>
+  <footer><b>Ramon Viana</b> · <span id="foot"></span></footer>
+</div>
+
+<div class="sheet" id="pix" role="dialog" aria-modal="true" aria-labelledby="pixT">
+  <div class="box">
+    <h2 id="pixT"></h2>
+    <p id="pixP"></p>
+    <img class="qr" src="data:image/png;base64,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" alt="QR code Pix">
+    <div class="key" id="pixK"></div>
+    <div class="who" id="pixW"></div>
+    <div class="col"><button class="btn" id="pixCode"></button><button class="btn g" id="pixC"></button><button class="btn g" id="pixX"></button></div>
+    <div class="ok" id="pixOk" aria-live="polite"></div>
+  </div>
+</div>
+
+<script>
+{
+const PREVIEW = false;
+const PIX = { key: "fa217e55-f0b8-4890-aa63-09fcdcaa6d4b", name: "Ramon Viana Barbosa Moura", code: "00020126580014BR.GOV.BCB.PIX0136fa217e55-f0b8-4890-aa63-09fcdcaa6d4b5204000053039865802BR5925RAMON VIANA BARBOSA MOURA6014RIO DE JANEIRO62070503***6304D051" };
+const WA = "5521966626398";
+
+const T = {
+  pt: { tag: "Guia de turismo e fotógrafo no Rio", foot: "Obrigado por passear comigo!", opt: "opcional", more: "Mais atalhos",
+    site: ["Site", "Passeios, ensaios e transfer"], ig: ["Instagram", "@ramonguiarj"], rev: ["Avaliar no Google", "Conta como foi o seu passeio"], pix: ["Pix", "Ver e copiar a chave"],
+    wa: ["WhatsApp", "Fale comigo"], book: ["Reservar passeio", "Escolha roteiro e data"], tt: ["TikTok", "@ramonguiarj"], tips: ["Dicas do Rio", "Restaurantes, praias e roteiros"], vcf: ["Salvar contato", "Guarde meu número no celular"],
+    pixT: "Pagar com Pix", pixP: "Copie o código e cole no app do seu banco, em Pix copia e cola. Ou escaneie o QR de outro celular.", pixW: "Em nome de ", code: "Copiar código Pix", copy: "Copiar chave", close: "Fechar", copied: "Copiado! Agora é só colar no app do banco.", fail: "Não deu para copiar. Toque e segure a chave para copiar.",
+    waMsg: "Olá Ramon!" },
+  en: { tag: "Tour guide and photographer in Rio", foot: "Thanks for touring with me!", opt: "optional", more: "More",
+    site: ["Website", "Tours, photo shoots and transfers"], ig: ["Instagram", "@ramonguiarj"], rev: ["Review on Google", "Tell others about your tour"], pix: ["Pix", "See and copy the key"],
+    wa: ["WhatsApp", "Message me"], book: ["Book a tour", "Pick a tour and a date"], tt: ["TikTok", "@ramonguiarj"], tips: ["Rio tips", "Restaurants, beaches and itineraries"], vcf: ["Save contact", "Keep my number on your phone"],
+    pixT: "Pay with Pix", pixP: "Copy the code and paste it in your Brazilian bank app under Pix copia e cola. Or scan the QR code from another phone.", pixW: "Account name: ", code: "Copy Pix code", copy: "Copy key", close: "Close", copied: "Copied! Now paste it in your bank app.", fail: "Couldn't copy. Press and hold the key to copy it.",
+    waMsg: "Hi Ramon!" },
+  es: { tag: "Guía de turismo y fotógrafo en Río", foot: "¡Gracias por pasear conmigo!", opt: "opcional", more: "Más atajos",
+    site: ["Sitio web", "Paseos, sesiones de fotos y traslados"], ig: ["Instagram", "@ramonguiarj"], rev: ["Opinar en Google", "Cuenta cómo fue tu paseo"], pix: ["Pix", "Ver y copiar la clave"],
+    wa: ["WhatsApp", "Escríbeme"], book: ["Reservar paseo", "Elige paseo y fecha"], tt: ["TikTok", "@ramonguiarj"], tips: ["Tips de Río", "Restaurantes, playas y paseos"], vcf: ["Guardar contacto", "Guarda mi número en el celular"],
+    pixT: "Pagar con Pix", pixP: "Copia el código y pégalo en la app de tu banco brasileño, en Pix copia e cola. O escanea el QR desde otro celular.", pixW: "A nombre de ", code: "Copiar código Pix", copy: "Copiar clave", close: "Cerrar", copied: "¡Copiado! Ahora pégalo en la app del banco.", fail: "No se pudo copiar. Mantén presionada la clave para copiarla.",
+    waMsg: "¡Hola Ramon!" }
+};
+
+const I = {
+  site: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>',
+  ig: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
+  rev: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg>',
+  pix: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 3l4.2 4.2-4.2 4.2-4.2-4.2zM12 12.6l4.2 4.2L12 21l-4.2-4.2zM3 12l4.2-4.2 4.2 4.2-4.2 4.2zM12.6 12l4.2-4.2L21 12l-4.2 4.2z"/></svg>',
+  wa: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.8z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8c-1-.5-2-1.5-2.4-2.5l.8-1-1-2z" fill="currentColor" stroke="none"/></svg>',
+  book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg>',
+  tt: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 3h3c.3 2 1.6 3.4 3.6 3.7v3a7 7 0 0 1-3.6-1.1v6.3A5.9 5.9 0 1 1 11 9v3.1a2.9 2.9 0 1 0 3 2.9z"/></svg>',
+  tips: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
+  vcf: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="8" r="4"/><path d="M2.5 20a7.5 7.5 0 0 1 13.7-4.2M19 14v6M16 17h6"/></svg>'
+};
+
+const VCF = "data:text/vcard;charset=utf-8," + encodeURIComponent("BEGIN:VCARD\nVERSION:3.0\nN:Viana;Ramon;;;\nFN:Ramon Guia RJ\nORG:Ramon Guia RJ\nTEL;TYPE=CELL:+5521966626398\nURL:https://ramonguiarj.com\nEND:VCARD\n");
+
+const L = [
+  { id: "site", main: 1, href: { pt: "https://ramonguiarj.com/", en: "https://ramonguiarj.com/en/", es: "https://ramonguiarj.com/es/" } },
+  { id: "ig", main: 1, href: "https://www.instagram.com/ramonguiarj/" },
+  { id: "rev", main: 1, href: "https://g.co/kgs/GFY3wLH" },
+  { id: "pix", main: 1, pix: 1 },
+  { id: "wa", href: l => "https://wa.me/" + WA + "?text=" + encodeURIComponent(T[l].waMsg) },
+  { id: "book", href: "https://reservasfluida.com.br/g/ramonguiarj" },
+  { id: "tt", href: "https://www.tiktok.com/@ramonguiarj" },
+  { id: "tips", href: "https://dicas.ramonguiarj.com/" },
+  { id: "vcf", href: VCF }
+];
+
+const $ = i => document.getElementById(i);
+let lang = "pt";
+try { lang = localStorage.getItem("rg-lang") || ""; } catch (e) {}
+if (!T[lang]) { const n = (navigator.language || "pt").slice(0, 2); lang = T[n] ? n : "en"; }
+if (!PREVIEW) $("preview").remove();
+
+const item = (x, t) => {
+  const h = typeof x.href === "function" ? x.href(lang) : (x.href && x.href[lang]) || x.href;
+  const inner = '<span class="ic">' + I[x.id] + '</span><span class="tx">' + t[x.id][0] + "<small>" + t[x.id][1] + "</small></span>" + (PREVIEW && !x.main ? '<span class="opt">' + t.opt + "</span>" : "");
+  const cls = "l" + (x.main ? " main" : "");
+  return x.pix ? '<button class="' + cls + '" id="pixB">' + inner + "</button>"
+    : '<a class="' + cls + '" href="' + h + '"' + (x.id === "vcf" ? ' download="ramon-guia-rj.vcf"' : ' target="_blank" rel="noopener"') + ">" + inner + "</a>";
+};
+
+function render() {
+  const t = T[lang];
+  document.documentElement.lang = lang === "pt" ? "pt-BR" : lang;
+  $("tag").textContent = t.tag; $("foot").textContent = t.foot;
+  const main = L.filter(x => x.main), rest = L.filter(x => !x.main);
+  $("links").innerHTML = main.map(x => item(x, t)).join("") + (rest.length ? '<div class="sec">' + t.more + "</div>" + rest.map(x => item(x, t)).join("") : "");
+  document.querySelectorAll("#lang button").forEach(b => b.classList.toggle("on", b.dataset.l === lang));
+  $("pixT").textContent = t.pixT; $("pixP").textContent = t.pixP; $("pixK").textContent = PIX.key;
+  $("pixW").textContent = t.pixW + PIX.name; $("pixC").textContent = t.copy; $("pixCode").textContent = t.code; $("pixX").textContent = t.close;
+  $("pixB").onclick = () => { $("pixOk").textContent = ""; $("pix").classList.add("open"); $("pixCode").focus(); };
+}
+
+$("lang").onclick = e => { const l = e.target.dataset && e.target.dataset.l; if (!l) return; lang = l; try { localStorage.setItem("rg-lang", l); } catch (er) {} render(); };
+const close = () => $("pix").classList.remove("open");
+$("pixX").onclick = close;
+$("pix").onclick = e => { if (e.target === $("pix")) close(); };
+document.addEventListener("keydown", e => { if (e.key === "Escape") close(); });
+const copy = async txt => {
+  try { await navigator.clipboard.writeText(txt); $("pixOk").textContent = T[lang].copied; }
+  catch (e) { $("pixOk").textContent = T[lang].fail; const r = document.createRange(); r.selectNodeContents($("pixK")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+};
+$("pixC").onclick = () => copy(PIX.key);
+$("pixCode").onclick = () => copy(PIX.code);
+render();
+}
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
+`;
