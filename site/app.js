@@ -9,7 +9,7 @@
       vCam: "📷 Câmera", vCel: "📱 Celular", g_passeios: "Passeios", g_pacotes: "Pacotes", g_trilhas: "Trilhas", optPasS: "Um ponto turístico, com câmera profissional", optPacS: "Vários pontos em um dia", how: "Como funciona", howS: ["Escolha o passeio", "Envie o pedido pelo WhatsApp", "Garanta com 40% de sinal no Pix", "Receba o voucher e curta o Rio"],
       howD: ["Compare roteiros, fotos e valores no catálogo.", "Data, pessoas e hotel já vão prontos na mensagem.", "O restante você paga no dia do passeio.", "Busco você no hotel e cuido das fotos."],
       moments: "Momentos reais dos nossos passeios", badges: { breakfast: "☕ Café da manhã", cristoVan: "🎟️ Ingresso do Cristo", camPhotos: "📷 Câmera profissional", sunrise: "🌅 Nascer do sol", iphonePhotos: "📱 iPhone 17 Pro Max", transfer: "🚐 Busca no hotel (Centro e Zona Sul)" },
-      fromShort: "a partir de", seeTours: "Ver passeios",
+      fromShort: "a partir de", seeTours: "Ver passeios", ctaWa: "Reservar pelo WhatsApp", featT: "Os mais procurados", seePrices: "Ver valores", perShoot: "por ensaio (casal)", shootSee: "Ver o ensaio",
       tagline: "Tours privativos com guia credenciado e fotos profissionais no Rio de Janeiro",
       trust: ["✅ Guia credenciado no Ministério do Turismo", "🎓 Formado em guia de turismo pelo Cieth", "📸 Fotografando desde 2008", "🚐 Busca no hotel (Centro e Zona Sul)"],
       cmpT: "Câmera ou celular?", cmpL: "Nos pacotes, mesmo roteiro com dois estilos de foto. Valores por pessoa para grupos de 2 a 3 pessoas.",
@@ -59,7 +59,7 @@
       vCam: "📷 Camera", vCel: "📱 Phone", g_passeios: "Tours", g_pacotes: "Packages", g_trilhas: "Hikes", optPasS: "One attraction, professional camera photos", optPacS: "Several spots in one day", how: "How it works", howS: ["Pick your tour", "Send your request on WhatsApp", "Secure it with a 40% Pix deposit", "Get your voucher and enjoy Rio"],
       howD: ["Compare itineraries, photos and prices.", "Date, group and hotel go ready in the message.", "Pay the rest on the day of the tour.", "Hotel pick-up and I take care of the photos."],
       moments: "Real moments from our tours", badges: { breakfast: "☕ Breakfast", cristoVan: "🎟️ Christ ticket", camPhotos: "📷 Pro camera", sunrise: "🌅 Sunrise", iphonePhotos: "📱 iPhone 17 Pro Max", transfer: "🚐 Hotel pick-up (Downtown & South Zone)" },
-      fromShort: "from", seeTours: "See tours",
+      fromShort: "from", seeTours: "See tours", ctaWa: "Book on WhatsApp", featT: "Most booked", seePrices: "See prices", perShoot: "per shoot (couple)", shootSee: "See the shoot",
       tagline: "Private tours with a licensed guide and professional photos in Rio de Janeiro",
       trust: ["✅ Licensed by Brazil's Ministry of Tourism", "🎓 Certified tour guide (Cieth)", "📸 Photographer since 2008", "🚐 Hotel pick-up (Downtown & South Zone)"],
       cmpT: "Camera or phone?", cmpL: "On packages, same itinerary with two photo styles. Prices per person for groups of 2–3.",
@@ -109,7 +109,7 @@
       vCam: "📷 Cámara", vCel: "📱 Celular", g_passeios: "Paseos", g_pacotes: "Paquetes", g_trilhas: "Senderos", optPasS: "Un punto turístico, con cámara profesional", optPacS: "Varios puntos en un día", how: "Cómo funciona", howS: ["Elige el paseo", "Envía el pedido por WhatsApp", "Asegura con 40% de seña por Pix", "Recibe el voucher y disfruta Río"],
       howD: ["Compara itinerarios, fotos y precios.", "Fecha, personas y hotel van listos en el mensaje.", "El resto lo pagas el día del paseo.", "Te busco en el hotel y me encargo de las fotos."],
       moments: "Momentos reales de nuestros paseos", badges: { breakfast: "☕ Desayuno", cristoVan: "🎟️ Entrada al Cristo", camPhotos: "📷 Cámara profesional", sunrise: "🌅 Amanecer", iphonePhotos: "📱 iPhone 17 Pro Max", transfer: "🚐 Te busco en el hotel (Centro y Zona Sur)" },
-      fromShort: "desde", seeTours: "Ver paseos",
+      fromShort: "desde", seeTours: "Ver paseos", ctaWa: "Reservar por WhatsApp", featT: "Los más reservados", seePrices: "Ver precios", perShoot: "por sesión (pareja)", shootSee: "Ver la sesión",
       tagline: "Tours privados con guía acreditado y fotos profesionales en Río de Janeiro",
       trust: ["✅ Guía acreditado por el Ministerio de Turismo", "🎓 Guía de turismo formado en Cieth", "📸 Fotógrafo desde 2008", "🚐 Te busco en el hotel (Centro y Zona Sur)"],
       cmpT: "¿Cámara o celular?", cmpL: "En los paquetes, mismo itinerario con dos estilos de foto. Precios por persona para grupos de 2 a 3.",
@@ -260,27 +260,32 @@
     if (tr.info) h += '<p class="info">' + esc(L(tr.info)) + "</p>";
     h += "<ul>" + tr.inc.map(function (k) { return "<li>" + INC[k][LI[lang]] + "</li>"; }).join("") + "</ul>";
     if (tr.spots) h += '<p class="info">' + t("spots") + "</p>";
+    h += '<div class="det">';
     if (tr.variants) tr.variants.forEach(function (v) { h += '<div class="vlabel">' + esc(L(v.label)) + "</div>" + priceTable(v.rows, false); });
     else h += priceTable(tr.rows, hasChild);
     if (tr.extra) h += '<p class="info">' + t("extras")[tr.extra] + "</p>";
     if (tr.inc.indexOf("transfer") >= 0) h += '<p class="note">' + t("trfNote") + "</p>";
     if (tr.note) h += '<p class="note">' + t("notes")[tr.note] + "</p>";
-    h += '<div class="row"><button class="btn sm" data-book="' + tr.id + '">' + t("book") + "</button></div></div>" + (fam ? "</div>" : "</article>");
+    h += "</div>";
+    h += '<div class="row"><button class="btn sm" data-book="' + tr.id + '">' + t("book") + '</button><a class="btn ghost sm tv" href="' + tourUrl(tr.name) + '">' + t("seePrices") + "</a></div></div>" + (fam ? "</div>" : "</article>");
     return h;
   }
 
   function render() { setTimeout(function () { if (typeof effects === "function") effects(); }, 0);
     document.documentElement.lang = lang === "pt" ? "pt-BR" : lang;
-    var feat = D.featured.map(function (f) {
+    var feat = '<h2>' + t("featT") + '</h2>' + D.featured.map(function (f) {
+      if (f.shoot) return '<div class="feat rv"><div class="pic">' + gallery(f.gal, L(f.name)) + '</div><div><h3>' + esc(L(f.name)) + '</h3><p class="sub">' + esc(L(f.sub)) + "</p><ul>" +
+        L(f.items).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + '</ul><p class="price"><b>' + money(f.price) + "</b> " + t("perShoot") + '</p><div class="row"><a class="btn" data-wa="ensaio" href="' + wa(t("ensaioMsg") + REF) + '">' + t("book") + '</a><a class="btn ghost" href="' + P("shoot") + '">' + t("shootSee") + "</a></div></div></div>";
       return '<div class="feat rv"><div class="pic">' + gallery(f.gal, f.name) + '</div><div><h3>' + esc(f.name) + '</h3><p class="sub">' + esc(L(f.sub)) + "</p><ul>" +
-        f.inc.map(function (k) { return "<li>" + INC[k][LI[lang]] + "</li>"; }).join("") + '</ul><p class="price">' + t("from") + " <b>" + money(minPrice(f.ids)) + "</b> " + t("perPerson") + '</p><div class="row"><button class="btn" data-book="' + f.open + '">' + t("book") + '</button><a class="btn ghost" href="#t-' + f.open + '" data-tabfor="' + f.open + '">' + t("more") + "</a></div></div></div>";
+        f.inc.map(function (k) { return "<li>" + INC[k][LI[lang]] + "</li>"; }).join("") + '</ul><p class="price">' + t("from") + " <b>" + money(minPrice(f.ids)) + "</b> " + t("perPerson") + '</p><div class="row"><button class="btn" data-book="' + f.open + '">' + t("book") + '</button><a class="btn ghost" href="' + tourUrl(byId(f.open).name) + '">' + t("more") + "</a></div></div></div>";
     }).join("");
     var tabs = GROUPS.map(function (c) { return '<button data-tab="' + c + '" class="' + (c === tab ? "on" : "") + '">' + t("g_" + c) + "</button>"; }).join("");
     var cards = families(tab).map(famCard).join("");
 
     document.getElementById("app").innerHTML =
       '<div class="lang">' + ["pt", "en", "es"].map(function (l) { return '<button data-lang="' + l + '" class="' + (l === lang ? "on" : "") + '">' + l.toUpperCase() + "</button>"; }).join("") + "</div>" +
-      '<header class="hero">' + (D.heroVideo && matchMedia("(max-width:720px)").matches ? '<video class="hv" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="' + IMG + 'ramon-cristo.jpg"><source src="' + VCDN + D.heroVideo + '" type="video/mp4"></video>' : "") + '<div class="slides">' + D.heroSlides.map(function (x, i) { return '<img class="' + (i ? "" : "on") + '" ' + (i ? 'loading="lazy" ' : "") + 'src="' + IMG + x + '.jpg" alt="Passeio com Ramon Guia RJ no Rio de Janeiro">'; }).join("") + '</div><div class="wrap"><img class="logo" src="' + IMG + 'logo.png" alt="Ramon Guia RJ"><h1>' + t("h1") + '</h1><p class="tagline">' + t("tagline") + '</p><a class="btn" href="' + wa(t("hiMsg")) + '">' + waIcon + ' (21) 96662-6398</a><div class="social"><a href="https://www.instagram.com/ramonguiarj/">' + t("insta") + '</a><a href="https://www.tiktok.com/@ramonguiarj">TikTok</a><a href="https://g.co/kgs/GFY3wLH">' + t("reviews") + "</a></div></div></header>" + extras() +
+      '<header class="hero">' + (D.heroVideo && matchMedia("(max-width:720px)").matches ? '<video class="hv" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="' + IMG + 'ramon-cristo.jpg"><source src="' + VCDN + D.heroVideo + '" type="video/mp4"></video>' : "") + '<div class="slides">' + D.heroSlides.map(function (x, i) { return '<img class="' + (i ? "" : "on") + '" ' + (i ? 'loading="lazy" ' : "") + 'src="' + IMG + x + '.jpg" alt="Passeio com Ramon Guia RJ no Rio de Janeiro">'; }).join("") + '</div><div class="wrap"><img class="logo" src="' + IMG + 'logo.png" alt="Ramon Guia RJ"><h1>' + t("h1") + '</h1><p class="tagline">' + t("tagline") + '</p><a class="btn" data-wa="topo" href="' + wa(t("hiMsg") + REF) + '">' + waIcon + " " + t("ctaWa") + '</a><div class="social"><a href="https://www.instagram.com/ramonguiarj/">' + t("insta") + '</a><a href="https://www.tiktok.com/@ramonguiarj">TikTok</a><a href="https://g.co/kgs/GFY3wLH">' + t("reviews") + "</a></div></div></header>" + extras() +
+      '<section class="featw"><div class="wrap">' + feat + "</div></section>" +
       '<section><div class="wrap"><h2>' + t("opts") + '</h2><p class="lead">' + t("optsLead") + '</p><div class="opts">' +
       '<a class="opt" href="#catalogo" data-tab="passeios"><img loading="lazy" src="' + IMG + 'favela.jpg" alt="' + t("g_passeios") + '"><span>' + t("g_passeios") + "<small>" + t("optPasS") + "</small></span></a>" +
       '<a class="opt" href="#catalogo" data-tab="pacotes"><img loading="lazy" src="' + IMG + 'umdia.jpg" alt="' + t("g_pacotes") + '"><span>' + t("g_pacotes") + "<small>" + t("optPacS") + "</small></span></a>" +
@@ -290,16 +295,15 @@
       "</div></div></section>" +
       '<section class="how"><div class="wrap"><h2>' + t("how") + '</h2><div class="steps">' + t("howS").map(function (x, i) { return '<div class="step rv"><b>' + (i + 1) + "</b><h4>" + x + "</h4><p>" + t("howD")[i] + "</p></div>"; }).join("") + "</div></div></section>" +
       compareSection() + combosSection() +
-      '<section><div class="wrap">' + feat + "</div></section>" +
-      '<section id="catalogo"><div class="wrap"><h2>' + t("catalog") + '</h2><p class="lead">' + t("catalogLead") + '</p><div class="tabs">' + tabs + '</div><div class="grid-t">' + cards + "</div>" +
+      '<section id="catalogo" class="cmpct"><div class="wrap"><h2>' + t("catalog") + '</h2><p class="lead">' + t("catalogLead") + '</p><div class="tabs">' + tabs + '</div><div class="grid-t">' + cards + "</div>" +
       '<div class="pay">' + t("pay") + "<br><br>" + t("payNote") + '</div><p class="pdfs">' + t("pdfs") + ' <a href="/tour-camera">' + L(D.cats.camera) + '</a> · <a href="/tour-celular">' + L(D.cats.celular) + '</a> · <a href="/trilhas-celular">' + L(D.cats.trilhas) + "</a></p></div></section>" +
       baSection() +
       '<section class="mq"><div class="wrap"><h2>' + t("moments") + '</h2></div><div class="track">' + (function () { var a = ["g-premium-1", "g-dmarta-2", "g-telegrafo-2", "g-cristo-2", "g-selaron-1", "g-arraial-1", "g-bonita-3", "g-jb-2", "g-angra-2", "g-doisirmaos-1", "g-pao-2", "g-gavea-2"]; return a.concat(a).map(function (x) { return '<img loading="lazy" src="' + IMG + x + '.jpg" alt="' + t("moments") + '">'; }).join(""); })() + "</div></section>" +
       '<section class="about"><div class="wrap grid"><div class="pic">' + (function () { var p = D.aboutPhotos || ["ramon"]; return '<div class="car" data-car>' + p.map(function (x) { return '<img loading="lazy" src="' + IMG + x + '.jpg" alt="Ramon Viana">'; }).join("") + "</div>" + (p.length > 1 ? '<div class="dots">' + p.map(function (_, i) { return "<i" + (i ? "" : ' class="on"') + "></i>"; }).join("") + "</div>" : ""); })() + '</div><div><h2>' + t("aboutT") + "</h2><p>" + t("about1") + "</p><p>" + t("about2") + '</p><div class="safe"><b>' + t("safeT") + "</b><p>" + t("safeD") + '</p><p class="cad">' + t("cad") + "<br>" + t("safeN") + ': Ramon Viana Barbosa Moura</p><p class="cad">' + t("safeV") + '</p><a class="btn ghost sm" href="https://cadastur.turismo.gov.br/" target="_blank" rel="noopener">' + t("safeB") + " ↗</a></div></div></div></section>" +
       reviewsSection() + faqSection() +
-      '<footer><img src="' + IMG + 'logo.png" alt=""><p>Ramon Guia RJ · Rio de Janeiro<br><a href="https://www.instagram.com/ramonguiarj/">Instagram @ramonguiarj</a> · <a href="https://www.tiktok.com/@ramonguiarj">TikTok @ramonguiarj</a> · <a href="' + wa(t("hiMsg")) + '">(21) 96662-6398</a></p><nav class="flinks">' + D.tours.filter(function (x, i, a) { return a.map(function (y) { return y.name; }).indexOf(x.name) === i; }).map(function (x) { return '<a href="' + tourUrl(x.name) + '">' + esc(x.name) + "</a>"; }).join("") + '<a href="' + P("shoot") + '">' + t("optEn") + '</a><a href="' + P("transfer") + '">Transfer</a></nav></footer>' +
-      '<div class="sbar"><a class="btn" href="#catalogo">' + t("seeTours") + '</a><a class="btn wa" href="' + wa(t("hiMsg")) + '">' + waIcon + ' WhatsApp</a></div>' +
-      '<a class="wa-float" href="' + wa(t("hiMsg")) + '" aria-label="WhatsApp">' + waIcon.replace(/22/g, "30") + "</a>" +
+      '<footer><img src="' + IMG + 'logo.png" alt=""><p>Ramon Guia RJ · Rio de Janeiro<br><a href="https://www.instagram.com/ramonguiarj/">Instagram @ramonguiarj</a> · <a href="https://www.tiktok.com/@ramonguiarj">TikTok @ramonguiarj</a> · <a data-wa="rodape" href="' + wa(t("hiMsg") + REF) + '">(21) 96662-6398</a></p><nav class="flinks">' + D.tours.filter(function (x, i, a) { return a.map(function (y) { return y.name; }).indexOf(x.name) === i; }).map(function (x) { return '<a href="' + tourUrl(x.name) + '">' + esc(x.name) + "</a>"; }).join("") + '<a href="' + P("shoot") + '">' + t("optEn") + '</a><a href="' + P("transfer") + '">Transfer</a></nav></footer>' +
+      '<div class="sbar"><a class="btn" href="#catalogo">' + t("seeTours") + '</a><a class="btn wa" data-wa="barra" href="' + wa(t("hiMsg") + REF) + '">' + waIcon + ' WhatsApp</a></div>' +
+      '<a class="wa-float" data-wa="flutuante" href="' + wa(t("hiMsg") + REF) + '" aria-label="WhatsApp">' + waIcon.replace(/22/g, "30") + "</a>" +
       '<div class="modal" id="m"><div class="sheet" id="sheet"></div></div>';
   }
 
@@ -413,6 +417,7 @@
         v("fh") ? t("waHotel") + ": " + v("fh") : "", e != null ? t("waEst") + ": " + pp(e) + " — " + t("total").toLowerCase() + " " + money(e.total) : "",
         v("fo") ? t("waObs") + ": " + v("fo") : "", v("fn") ? t("waName") + ": " + v("fn") : ""].filter(Boolean).join("\n") + REF;
       try { if (window.va) window.va("event", { name: "reserva_whatsapp", data: { tour: tr.id } }); } catch (x) {}
+      if (window.rgClick) window.rgClick("reserva-" + tr.id);
       location.href = wa(msg);
     };
   }

@@ -54,8 +54,8 @@ function page({ lang, title, desc, canonical, image, head, body, scripts }) {
   return '<!DOCTYPE html><html lang="' + HTML_LANG[lang] + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n' +
     "<title>" + esc(title) + '</title>\n<meta name="description" content="' + esc(desc) + '">\n<link rel="canonical" href="' + canonical + '">' +
     '<meta property="og:type" content="website"><meta property="og:site_name" content="Ramon Guia RJ"><meta property="og:title" content="' + esc(title) + '"><meta property="og:description" content="' + esc(desc) + '"><meta property="og:url" content="' + canonical + '"><meta property="og:image" content="' + image + '"><meta property="og:locale" content="' + LOCALE[lang] + '"><meta name="twitter:card" content="summary_large_image">\n' +
-    '<meta name="theme-color" content="#0a2620"><link rel="icon" href="/img/logo.png"><link rel="apple-touch-icon" href="/img/logo.png"><link rel="stylesheet" href="/app.css"><style>.hero h1 .kw{display:block;font-size:15px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-style:normal;color:var(--lime,#9bff1f);margin-bottom:10px;line-height:1.3}</style>\n' + (head || "") +
-    "</head><body>" + body + (scripts || "") + '<script defer src="/_vercel/insights/script.js"></script></body></html>\n';
+    '<meta name="theme-color" content="#0a2620"><link rel="icon" href="/img/logo.png"><link rel="apple-touch-icon" href="/img/logo.png"><link rel="stylesheet" href="/app.css"><style>.hero h1 .kw{display:block;font-size:15px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-style:normal;color:var(--lime,#9bff1f);margin-bottom:10px;line-height:1.3}.cmpct .det{display:none}.featw h2{margin-bottom:18px}</style>\n' + (head || "") +
+    "</head><body>" + body + (scripts || "") + '<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};window.rgClick=function(k){try{var r="/clique/whatsapp-"+String(k).replace(/[^a-z0-9-]/gi,"").slice(0,40);window.va("pageview",{route:r,path:r})}catch(e){}};document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest(\'a[href^="https://wa.me/"]\');if(!a)return;var k=a.getAttribute("data-wa")||(location.pathname.split("/").filter(Boolean).pop()||"inicio");window.rgClick(k)},true);</script><script defer src="/_vercel/insights/script.js"></script></body></html>\n';
 }
 function write(p, html) { const dir = path.join(OUT, p); fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(path.join(dir, "index.html"), html); }
 
@@ -134,6 +134,7 @@ for (const [s, tours] of Object.entries(groups)) {
       return (R[lang].cards[t.id] || "")
         .replace(/<div class="ph">[\s\S]*?<div class="bd">/, '<div class="bd">')
         .replace(/<h3><a class="tl"[^>]*>[^<]*<\/a><\/h3>/, () => "<h2>" + esc(nm + label) + "</h2>")
+        .replace(/<a class="btn ghost sm tv"[^>]*>[^<]*<\/a>/, "")
         .replace(/<button class="btn sm" data-book="[^"]*">[^<]*<\/button>/, () => '<a class="btn sm" href="' + esc(wa(L.bookMsg.replace("{n}", nm + label.replace(" — ", " · ")))) + '">' + waIcon + " " + L.book + "</a>");
     }).join("");
     let gal = "";

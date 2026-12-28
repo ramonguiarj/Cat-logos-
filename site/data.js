@@ -124,7 +124,7 @@ window.RG_DATA = {
   // Fotos de cada galeria (arquivos img/g-NOME-1.jpg, -2, -3)
   galleries: { premium: 3, umdia: 2, dmarta: 2, pao: 2, cristo: 3, jb: 2, aquario: 2, selaron: 2, vidigal: 2, rocinha: 2, arraial: 2, angra: 2, doisirmaos: 3, gavea: 3, telegrafo: 3, bonita: 3, descubra: 3,
     // fotos de iPhone dos passeios de celular
-    "essencial-cel": 3, "umdia-cel": 4, "pao-cel": 4, "aqua-cel": 3, "lage-cel": 1, "dmarta-cel": 2, "cristo-cel": 4, "selaron-cel": 3, "vidigal-cel": 3, "rocinha-cel": 4 },
+    ensaio: 5, "essencial-cel": 3, "umdia-cel": 4, "pao-cel": 4, "aqua-cel": 3, "lage-cel": 1, "dmarta-cel": 2, "cristo-cel": 4, "selaron-cel": 3, "vidigal-cel": 3, "rocinha-cel": 4 },
   // Fotos que passam no topo da página
   heroSlides: ["hero", "ramon-cristo", "g-dmarta-2", "g-cristo-1", "g-telegrafo-1", "g-selaron-1", "g-arraial-1"],
   // Destaques da landing: o "a partir de" é calculado sozinho a partir dos passeios listados.
@@ -132,11 +132,17 @@ window.RG_DATA = {
     { ids: ["umdia", "umdia-cel", "premium", "essencial"], gal: "umdia", name: "Um dia no Rio", img: "umdia",
       sub: { pt: "Monte seu tour: escolha 2 ou 3 pontos para curtir o seu dia!", en: "Build your tour: pick 2 or 3 spots for your day!", es: "Arma tu tour: elige 2 o 3 puntos para tu día!" },
       inc: ["proMedia", "transfer", "cristoVan"], open: "umdia" },
+    { ids: ["cristo"], gal: "cristo", name: "Cristo Redentor", img: "t-cristo",
+      sub: { pt: "Uma das Sete Maravilhas do Mundo", en: "One of the New Seven Wonders of the World", es: "Una de las Siete Maravillas del Mundo" },
+      inc: ["proMedia", "transfer", "cristoVan"], open: "cristo" },
     { ids: ["dmarta"], gal: "dmarta", name: "Mirante Dona Marta", img: "dmarta",
       sub: { pt: "Nascer do sol", en: "Sunrise", es: "Amanecer" },
       inc: ["proMedia", "transfer"], open: "dmarta" },
-    { ids: ["doisirmaos"], gal: "doisirmaos", name: "Morro Dois Irmãos", img: "doisirmaos",
-      sub: { pt: "Trilha", en: "Hike", es: "Sendero" },
-      inc: ["guide", "insurance", "photoCoverage", "firstAid"], open: "doisirmaos" }
+    { shoot: true, gal: "ensaio", price: 599.90,
+      name: { pt: "Ensaio fotográfico", en: "Photo shoot", es: "Sesión de fotos" },
+      sub: { pt: "1 hora na Praia Vermelha ou em Ipanema", en: "1 hour at Praia Vermelha or Ipanema", es: "1 hora en Praia Vermelha o Ipanema" },
+      items: { pt: ["Planejamento e dicas de looks", "20 fotos com edição premium", "50 a 100 fotos em digital"],
+               en: ["Planning and outfit guidance", "20 photos with premium editing", "50 to 100 photos delivered digitally"],
+               es: ["Planificación y consejos de looks", "20 fotos con edición premium", "50 a 100 fotos en digital"] } }
   ]
 };
