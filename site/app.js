@@ -346,7 +346,8 @@
     timers.forEach(clearInterval); timers = [];
     // vídeo do topo: se o celular não deixar tocar (ex.: modo economia), volta para as fotos
     var v = document.querySelector(".hv");
-    if (v) {
+    if (v && !v._rg) {
+      v._rg = 1;
       var fallback = function () { if (v.parentNode) v.parentNode.removeChild(v); };
       v.muted = true;
       var pr = v.play(); if (pr && pr.catch) pr.catch(fallback);
@@ -359,7 +360,8 @@
     // carrosséis com bolinhas e troca automática
     document.querySelectorAll("[data-car]").forEach(function (c, idx) {
       var dots = c.parentNode.querySelectorAll(".dots i"); if (!dots.length) return;
-      c.addEventListener("scroll", function () { var i = Math.round(c.scrollLeft / c.clientWidth); dots.forEach(function (d, j) { d.classList.toggle("on", j === i); }); }, { passive: true });
+      if (!c._rg) c.addEventListener("scroll", function () { var i = Math.round(c.scrollLeft / c.clientWidth); dots.forEach(function (d, j) { d.classList.toggle("on", j === i); }); }, { passive: true });
+      c._rg = 1;
       timers.push(setInterval(function () {
         var r = c.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight || c.matches(":hover")) return;
         var n = c.children.length, i = Math.round(c.scrollLeft / c.clientWidth);
@@ -422,6 +424,23 @@
     };
   }
 
+  // Troca a aba do catálogo sem refazer a página inteira (no iPhone, refazer tudo fazia a tela pular para longe do catálogo)
+  function showTab(c) {
+    if (GROUPS.indexOf(c) < 0) return;
+    tab = c;
+    var cat = document.getElementById("catalogo"); if (!cat) { render(); return; }
+    cat.querySelectorAll("[data-tab]").forEach(function (b) { b.classList.toggle("on", b.dataset.tab === c); });
+    var g = cat.querySelector(".grid-t");
+    g.innerHTML = families(c).map(famCard).join("");
+    g.querySelectorAll(".rv").forEach(function (e) { e.classList.add("in"); });
+    effects();
+  }
+  function toCatalog() {
+    var cat = document.getElementById("catalogo"); if (!cat) return;
+    var y = cat.getBoundingClientRect().top + (window.pageYOffset || document.documentElement.scrollTop) - 10;
+    try { window.scrollTo({ top: y, behavior: "smooth" }); } catch (x) { window.scrollTo(0, y); }
+  }
+
   document.addEventListener("click", function (ev) {
     var vb = ev.target.closest("[data-var]");
     if (vb) { var card = vb.closest(".fam"); card.querySelectorAll(".vv").forEach(function (v) { v.classList.toggle("off", v.id !== "t-" + vb.dataset.var); }); return; }
@@ -432,13 +451,13 @@
     if (el.dataset.lang) { lang = el.dataset.lang; window.RG_LANG = lang; try { localStorage.setItem("rg-lang", lang); history.replaceState(null, "", P("home") + location.hash); } catch (x) {} render(); return; }
     if (el.dataset.book) { openBook(el.dataset.book); return; }
     if (el.dataset.combo) { var cb = D.combos[+el.dataset.combo]; location.href = wa(t("waHi") + "\n\n" + L(cb.name) + " (" + cb.ids.map(function (i) { return byId(i).name; }).join(" + ") + ")" + REF); return; }
-    if (el.dataset.tab) { tab = el.dataset.tab; render(); ev.preventDefault(); document.getElementById("catalogo").scrollIntoView({ behavior: "smooth" }); return; }
-    if (el.dataset.tabfor) { var tr = byId(el.dataset.tabfor); tab = groupOf(tr); render(); ev.preventDefault(); var c = document.getElementById("t-" + tr.id); if (c && c.classList.contains("off")) { var b = c.closest(".fam").querySelector('[data-var="' + tr.id + '"]'); if (b) b.click(); c = c.closest(".fam"); } if (c) c.scrollIntoView({ behavior: "smooth", block: "center" }); }
+    if (el.dataset.tab) { ev.preventDefault(); showTab(el.dataset.tab); if (!el.closest("#catalogo")) toCatalog(); return; }
+    if (el.dataset.tabfor) { var tr = byId(el.dataset.tabfor); ev.preventDefault(); showTab(groupOf(tr)); var c = document.getElementById("t-" + tr.id); if (c && c.classList.contains("off")) { var b = c.closest(".fam").querySelector('[data-var="' + tr.id + '"]'); if (b) b.click(); c = c.closest(".fam"); } if (c) c.scrollIntoView({ behavior: "smooth", block: "center" }); }
   });
 
   render(); effects();
   // Atalhos: /catalogo, /catalogo?cat=trilhas, #catalogo
   var p = new URLSearchParams(location.search).get("cat");
-  if (p === "trilhas" || p === "pacotes" || p === "passeios") { tab = p; render(); } else if (p === "camera" || p === "celular") { tab = "passeios"; render(); }
+  if (p === "trilhas" || p === "pacotes" || p === "passeios") showTab(p); else if (p === "camera" || p === "celular") showTab("passeios");
   if (/catalogo/.test(location.pathname) || location.hash === "#catalogo" || p) setTimeout(function () { document.getElementById("catalogo").scrollIntoView(); }, 50);
 })();
