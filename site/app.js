@@ -394,7 +394,10 @@
       ptsBox = "<label>" + t("ptsHow") + '</label><div class="vtog pseg">' + pair.map(function (x) { return '<button type="button" data-book="' + x.id + '" class="' + (x.id === tr.id ? "on" : "") + '">' + t("ptsN").replace("{n}", x.pts) + "<small>" + esc(x.name) + "</small></button>"; }).join("") + "</div>" +
         '<label>' + t("ptsPick").replace("{n}", tr.pts) + ' <span class="cad" id="fpc"></span></label><div class="chips pick" id="fsp">' + t("spotList").map(function (x, i) { return '<button type="button" data-spot="' + i + '">' + esc(x) + "</button>"; }).join("") + "</div>";
     }
-    s.innerHTML = '<button class="x" aria-label="X" data-close>×</button><h3>' + esc(tr.name) + ptsTag(tr) + '</h3><p class="sub">' + L(D.cats[tr.cat]) + "</p>" + ptsBox +
+    // mesmo passeio em câmera e em celular: deixa trocar aqui mesmo
+    var twins = D.tours.filter(function (x) { return x.name === tr.name; });
+    var camBox = twins.length > 1 ? '<div class="vtog">' + twins.map(function (x) { return '<button type="button" data-book="' + x.id + '" class="' + (x.id === tr.id ? "on" : "") + '">' + t(x.cat === "camera" ? "vCam" : "vCel") + "<small>" + t("fromShort") + " " + money(minPrice([x.id])) + "</small></button>"; }).join("") + "</div>" : "";
+    s.innerHTML = '<button class="x" aria-label="X" data-close>×</button><h3>' + esc(tr.name) + ptsTag(tr) + '</h3><p class="sub">' + L(D.cats[tr.cat]) + "</p>" + camBox + ptsBox +
       (opts ? "<label>" + t("fOpt") + '</label><select id="fv">' + opts + "</select>" : "") +
       "<label>" + t("fName") + '</label><input id="fn" autocomplete="name">' +
       "<label>" + t("fDate") + '</label><input id="fd" type="date" min="' + today + '">' +
