@@ -8,6 +8,8 @@ const SITE = "https://ramonguiarj.com";
 const OUT = path.join(process.cwd(), "out");
 const appJs = fs.readFileSync("src/app.js", "utf8");
 const dataJs = fs.readFileSync("src/data.js", "utf8");
+// Versão nos endereços dos scripts: o navegador que guardou um app.js antigo busca o novo
+const VER = require("crypto").createHash("sha1").update(appJs + dataJs).digest("hex").slice(0, 10);
 const LANGS = ["pt", "en", "es"];
 const PATHS = {
   pt: { tour: "/passeios/", shoot: "/ensaio-fotografico/", transfer: "/transfer/", home: "/" },
@@ -112,7 +114,7 @@ for (const lang of LANGS) {
     lang, title: h.title, desc: h.desc, canonical: SITE + PATHS[lang].home, image: SITE + "/img/ramon-cristo.jpg",
     head: '<link rel="preload" as="image" href="/img/hero.jpg">' + alternates(home) + ld({ "@graph": [business, { "@type": "WebSite", name: "Ramon Guia RJ", url: SITE + PATHS[lang].home, inLanguage: HTML_LANG[lang] }, { "@type": "FAQPage", mainEntity: R[lang].faq }] }),
     body: '<div id="app">' + R[lang].home + "</div>",
-    scripts: (lang === "pt" ? "" : '<script>window.RG_LANG="' + lang + '";try{if(!/[?&]lang=/.test(location.search))localStorage.setItem("rg-lang","' + lang + '")}catch(e){}</script>') + '<script src="/data.js"></script><script src="/app.js"></script>'
+    scripts: (lang === "pt" ? "" : '<script>window.RG_LANG="' + lang + '";try{if(!/[?&]lang=/.test(location.search))localStorage.setItem("rg-lang","' + lang + '")}catch(e){}</script>') + '<script src="/data.js?v=' + VER + '"></script><script src="/app.js?v=' + VER + '"></script>'
   }));
 }
 
