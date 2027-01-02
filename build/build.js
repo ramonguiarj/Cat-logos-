@@ -128,14 +128,15 @@ for (const [s, tours] of Object.entries(groups)) {
     const L = C.ui[lang], nm = name(s, lang), intro = (C.intro[s] || {})[lang] || "";
     const title = (isTrail ? L.trailTitle : L.tourTitle).replace("{n}", nm) + " | Ramon Guia RJ";
     const desc = (isTrail ? L.trailDesc : L.tourDesc).replace("{n}", nm).replace("{p}", money(low));
-    const msg = L.bookMsg.replace("{n}", nm);
+    const ptsTxt = tours[0].pts ? " (" + tours[0].pts + " " + { pt: "pontos", en: "spots", es: "puntos" }[lang] + ")" : "";
+    const msg = L.bookMsg.replace("{n}", nm + ptsTxt);
     const cardsHtml = tours.map(t => {
       const label = tours.length > 1 ? " — " + (D.cats[t.cat][lang] || D.cats[t.cat].pt) : "";
       return (R[lang].cards[t.id] || "")
         .replace(/<div class="ph">[\s\S]*?<div class="bd">/, '<div class="bd">')
         .replace(/<h3><a class="tl"[^>]*>[^<]*<\/a><\/h3>/, () => "<h2>" + esc(nm + label) + "</h2>")
         .replace(/<a class="btn ghost sm tv"[^>]*>[^<]*<\/a>/, "")
-        .replace(/<button class="btn sm" data-book="[^"]*">[^<]*<\/button>/, () => '<a class="btn sm" href="' + esc(wa(L.bookMsg.replace("{n}", nm + label.replace(" — ", " · ")))) + '">' + waIcon + " " + L.book + "</a>");
+        .replace(/<button class="btn sm" data-book="[^"]*">[^<]*<\/button>/, () => '<a class="btn sm" href="' + esc(wa(L.bookMsg.replace("{n}", nm + ptsTxt + label.replace(" — ", " · ")))) + '">' + waIcon + " " + L.book + "</a>");
     }).join("");
     let gal = "";
     let k = 0;
