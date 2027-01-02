@@ -192,3 +192,19 @@ header.hero h1{animation-delay:.15s}header.hero .btn{animation-delay:.3s}
 .vtog button.on{background:var(--lime);color:var(--ink)}
 .vtog small{display:block;font-weight:500;font-size:12px;opacity:.85}
 .safe{margin-top:16px;background:var(--card);border:1px solid rgba(155,255,31,.35);border-radius:16px;padding:16px}.safe b{color:var(--lime);font-size:17px}.safe p{margin:8px 0}.safe .btn{margin-top:6px}
+
+/* pacotes de 2 e 3 pontos */
+.pts{display:inline-block;font-size:12px;font-weight:800;background:var(--lime);color:#0a2620;padding:3px 10px;border-radius:999px;margin:4px 0 2px;letter-spacing:.02em;vertical-align:middle}
+h3 .pts,td .pts{margin-left:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 14px}
+.chips span,.chips button{font-size:12px;background:rgba(242,236,214,.08);color:var(--cream);border:1px solid rgba(242,236,214,.18);padding:5px 10px;border-radius:999px;font-weight:600}
+.chips.pick button{font-size:13px;padding:7px 11px;cursor:pointer}
+.chips.pick button.on{background:var(--lime);color:#0a2620;border-color:var(--lime)}
+.chips.pick button:disabled{opacity:.35}
+.pkopts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pko{border:2px solid rgba(155,255,31,.5);border-radius:16px;padding:14px}
+.pkn b{display:block;font-size:24px;color:var(--lime);line-height:1.1}
+.pkn span{font-size:14px;font-weight:700}
+.pkp{margin:6px 0 10px;font-size:14px}
+.pko .row{flex-wrap:wrap;gap:6px}
+@media (max-width:420px){.pkopts{grid-template-columns:1fr}}

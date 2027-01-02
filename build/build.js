@@ -143,7 +143,7 @@ for (const [s, tours] of Object.entries(groups)) {
     const canonical = SITE + paths[lang];
     const body = topbar(lang, paths) +
       '<section class="page" style="padding-top:20px"><div class="wrap"><p class="crumb"><a href="' + PATHS[lang].home + '">' + L.home + '</a> › <a href="' + PATHS[lang].home + '#catalogo">' + L.tours + "</a> › " + esc(nm) + "</p>" +
-      "<h1>" + esc(nm) + '</h1><p class="intro">' + esc(intro) + "</p>" +
+      "<h1>" + esc(nm) + (tours[0].pts ? ' <span class="pts">' + tours[0].pts + " " + { pt: "pontos", en: "spots", es: "puntos" }[lang] + "</span>" : "") + '</h1><p class="intro">' + esc(intro) + "</p>" +
       '<p class="price">' + L.from + " <b>" + money(low) + "</b> " + L.pp + "</p>" +
       '<div class="row"><a class="btn" href="' + esc(wa(msg)) + '">' + waIcon + " " + L.bookWa + '</a><a class="btn ghost" href="https://g.co/kgs/GFY3wLH">' + L.reviews + "</a></div>" +
       '<div class="gal">' + gal + "</div>" +
